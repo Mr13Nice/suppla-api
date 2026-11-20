@@ -1,0 +1,190 @@
+{
+  "checkedAt": "2026-11-16T11:43:30.959Z",
+  "stockSource": "suppla-oferta.csv",
+  "rejectedInStock": 250,
+  "alreadyPublishedDuplicates": 242,
+  "descriptionRepairProductIds": [
+    "14916",
+    "14932",
+    "15011",
+    "15057"
+  ],
+  "deliveryInvestigationProductIds": [
+    "1175",
+    "1181"
+  ],
+  "candidates": [
+    {
+      "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+      "externalId": "15057",
+      "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+      "ean": "3522930004349",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "stock": 6,
+      "csvStock": "6",
+      "csvCategory": "",
+      "errors": [],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Maseczka detoksykująca”, a opis podaje kategorię „Balsamy do paznokci” — różne rodzaje produktu."
+        }
+      ]
+    },
+    {
+      "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+      "externalId": "15011",
+      "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+      "ean": "3522930004400",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "stock": 8,
+      "csvStock": "8",
+      "csvCategory": "Dermokosmetyki > do Ciała > Balsamy do paznokci, Dermokosmetyki > do Włosów > Bloker, Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Kremy na dzień, Dermokosmetyki > do Twarzy > Kremy na noc, Maści, Dermokosmetyki > do Ciała > Serum do paznokci",
+      "errors": [],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis podaje kategorię „Balsamy do paznokci”."
+        }
+      ]
+    },
+    {
+      "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+      "externalId": "14932",
+      "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+      "ean": "3522930004356",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "stock": 7,
+      "csvStock": "7",
+      "csvCategory": "Dermokosmetyki > do Ciała > Balsamy do paznokci, Dermokosmetyki > do Włosów > Bloker, Dermokosmetyki, Dermokosmetyki > do Twarzy > Kremy na dzień, Dermokosmetyki > do Twarzy > Kremy na noc, Maści, Dermokosmetyki > do Ciała > Serum do paznokci",
+      "errors": [],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis przypisuje produkt do kategorii „Balsamy do paznokci” — sprzeczność co do rodzaju produktu."
+        }
+      ]
+    },
+    {
+      "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+      "externalId": "14916",
+      "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+      "ean": "3522930004325",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "stock": 17,
+      "csvStock": "17",
+      "csvCategory": "Dermokosmetyki > do Ciała > Balsamy do paznokci, Dermokosmetyki > do Włosów > Bloker, Dermokosmetyki, Dermokosmetyki > do Twarzy, Maści, Dermokosmetyki > do Ciała > Serum do paznokci, Dermokosmetyki > do Twarzy > Serum do twarzy",
+      "errors": [],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Serum rozjaśniające przebarwienia”, a opis podaje kategorię „Balsamy do paznokci”."
+        }
+      ]
+    },
+    {
+      "id": "614ccd60-1e4a-4347-bdea-4b1a65e34746",
+      "externalId": "1181",
+      "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+      "ean": "3264680024771",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "stock": 1,
+      "csvStock": "1",
+      "csvCategory": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Olejki do mycia i pielęgnacji twarzy",
+      "errors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "id": "72e416a0-0267-4f89-b277-e8b7c476c39c",
+      "externalId": "1175",
+      "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+      "ean": "3264680024757",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "stock": 1,
+      "csvStock": "1",
+      "csvCategory": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Kremy na noc, Dermokosmetyki > do Twarzy > Kremy pod oczy",
+      "errors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "id": "fd756136-42b0-45b8-816e-986dd98190ef",
+      "externalId": "1181",
+      "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+      "ean": "3264680024771",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "stock": 1,
+      "csvStock": "1",
+      "csvCategory": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Olejki do mycia i pielęgnacji twarzy",
+      "errors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "id": "31894314-64af-4e38-bdf2-bf90b3098731",
+      "externalId": "1175",
+      "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+      "ean": "3264680024757",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "stock": 1,
+      "csvStock": "1",
+      "csvCategory": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Kremy na noc, Dermokosmetyki > do Twarzy > Kremy pod oczy",
+      "errors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "activeDuplicate": false,
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-02T13:41:59.929Z",
-  "updatedAt": "2026-10-02T13:42:00.470Z",
+  "generatedAt": "2026-11-19T11:45:05.123Z",
+  "updatedAt": "2026-11-19T11:45:05.803Z",
   "status": "complete",
   "files": {
     "csvFile": "suppla-oferta.csv",
@@ -21,17 +21,17 @@
     "saveEvery": 25
   },
   "totals": {
-    "offers": 1552,
-    "processedOffers": 1552,
-    "codes": 1541,
+    "offers": 1563,
+    "processedOffers": 1563,
+    "codes": 1550,
     "knownBeforeLookup": 75,
     "lookedUp": 0,
     "addedToMap": 0,
     "changedNames": 48,
-    "overriddenNames": 8,
+    "overriddenNames": 10,
     "alreadyHadBrandInName": 27,
     "missingBrand": 0,
-    "skippedOffline": 1466,
+    "skippedOffline": 1475,
     "skippedLookupLimit": 0,
     "skippedOtherCode": 0
   },
@@ -525,6 +525,18 @@
       "newName": "N Magni-Capilaril Aktywny krem przeciwzmarszczkowy"
     },
     {
+      "externalId": "1866",
+      "code": "5900717164017",
+      "oldName": "A Sensireneal Regenerujący krem przeciw­zmarszczkowy",
+      "newName": "Pharmaceris A CERAMIDOWY KREM PRZECIWZMARSZCZKOWY do twarzy, szyi i dekoltu SENSIRENEAL 30 ml"
+    },
+    {
+      "externalId": "1892",
+      "code": "5900717164314",
+      "oldName": "A Opti-sensilium Duoaktywny krem przeciw­zmarszczkowy",
+      "newName": "Pharmaceris A REGENERUJĄCY KREM PRZECIWZMARSZCZKOWY pod oczy OPTI-SENSILIUM 15 ml"
+    },
+    {
       "externalId": "4076",
       "code": "5907377136736",
       "oldName": "Silica",
@@ -872,6 +884,11 @@
     {
       "externalId": "283",
       "code": "5903263242185",
+      "reason": "offline-no-map-entry"
+    },
+    {
+      "externalId": "293",
+      "code": "3504105036546",
       "reason": "offline-no-map-entry"
     },
     {
@@ -1735,6 +1752,11 @@
       "reason": "offline-no-map-entry"
     },
     {
+      "externalId": "1704",
+      "code": "5902502246724",
+      "reason": "offline-no-map-entry"
+    },
+    {
       "externalId": "1718",
       "code": "5900717150812",
       "reason": "offline-no-map-entry"
@@ -1845,11 +1867,6 @@
       "reason": "offline-no-map-entry"
     },
     {
-      "externalId": "1866",
-      "code": "5900717164017",
-      "reason": "offline-no-map-entry"
-    },
-    {
       "externalId": "1874",
       "code": "5900717163416",
       "reason": "offline-no-map-entry"
@@ -1857,11 +1874,6 @@
     {
       "externalId": "1878",
       "code": "3264680014888",
-      "reason": "offline-no-map-entry"
-    },
-    {
-      "externalId": "1892",
-      "code": "5900717164314",
       "reason": "offline-no-map-entry"
     },
     {
@@ -2565,6 +2577,11 @@
       "reason": "offline-no-map-entry"
     },
     {
+      "externalId": "2837",
+      "code": "3499320012119",
+      "reason": "offline-no-map-entry"
+    },
+    {
       "externalId": "2840",
       "code": "3499320012089",
       "reason": "offline-no-map-entry"
@@ -2657,6 +2674,11 @@
     {
       "externalId": "2933",
       "code": "5901986060741",
+      "reason": "offline-no-map-entry"
+    },
+    {
+      "externalId": "2937",
+      "code": "3701129800553",
       "reason": "offline-no-map-entry"
     },
     {
@@ -3310,6 +3332,11 @@
       "reason": "offline-no-map-entry"
     },
     {
+      "externalId": "3511",
+      "code": "3337872413025",
+      "reason": "offline-no-map-entry"
+    },
+    {
       "externalId": "3514",
       "code": "3337875583626",
       "reason": "offline-no-map-entry"
@@ -3322,6 +3349,11 @@
     {
       "externalId": "3524",
       "code": "3337875760201",
+      "reason": "offline-no-map-entry"
+    },
+    {
+      "externalId": "3527",
+      "code": "3337875583589",
       "reason": "offline-no-map-entry"
     },
     {
@@ -3452,6 +3484,11 @@
     {
       "externalId": "3748",
       "code": "3337872419621",
+      "reason": "offline-no-map-entry"
+    },
+    {
+      "externalId": "3755",
+      "code": "3337875791885",
       "reason": "offline-no-map-entry"
     },
     {
@@ -3955,6 +3992,11 @@
       "reason": "offline-no-map-entry"
     },
     {
+      "externalId": "4215",
+      "code": "5904960019247",
+      "reason": "offline-no-map-entry"
+    },
+    {
       "externalId": "4219",
       "code": "5907559279152",
       "reason": "offline-no-map-entry"
@@ -4390,6 +4432,11 @@
       "reason": "offline-no-map-entry"
     },
     {
+      "externalId": "4614",
+      "code": "8032472018735",
+      "reason": "offline-no-map-entry"
+    },
+    {
       "externalId": "4616",
       "code": "8032472018742",
       "reason": "offline-no-map-entry"
@@ -4757,6 +4804,11 @@
     {
       "externalId": "4866",
       "code": "7640153060839",
+      "reason": "offline-no-map-entry"
+    },
+    {
+      "externalId": "4870",
+      "code": "5903546006701",
       "reason": "offline-no-map-entry"
     },
     {
@@ -7395,6 +7447,11 @@
       "reason": "offline-no-map-entry"
     },
     {
+      "externalId": "15340",
+      "code": "3522930004035",
+      "reason": "offline-no-map-entry"
+    },
+    {
       "externalId": "15349",
       "code": "3522931003655",
       "reason": "offline-no-map-entry"
@@ -8094,17 +8151,17 @@
   "lastProgress": {
     "reason": "offline-no-map-entry",
     "totals": {
-      "offers": 1552,
+      "offers": 1563,
       "processedOffers": 1550,
-      "codes": 1539,
+      "codes": 1537,
       "knownBeforeLookup": 75,
       "lookedUp": 0,
       "addedToMap": 0,
       "changedNames": 48,
-      "overriddenNames": 8,
+      "overriddenNames": 10,
       "alreadyHadBrandInName": 27,
       "missingBrand": 0,
-      "skippedOffline": 1464,
+      "skippedOffline": 1462,
       "skippedLookupLimit": 0,
       "skippedOtherCode": 0
     }

@@ -1,0 +1,802 @@
+[
+  {
+    "offerId": "c1b96630-8c34-426b-844a-a29cda84bdd1",
+    "externalId": "4614",
+    "name": "Immunomix Plus Kapsułki",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "policy-rejection-no-supported-alternative",
+    "peer": null,
+    "hintCategoryIds": [
+      "2527c48c-f25e-50c0-b2bf-3dc6500af8e6"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+    "externalId": "3905",
+    "name": "Biphase Lipo alcoolique",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Balsamy, masła, kremy do ciała' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+    "externalId": "16180",
+    "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+    "externalId": "16152",
+    "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "07021f7a-3b18-4872-b170-3f751939c7ac",
+    "externalId": "15057",
+    "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+    "status": "REJECTED",
+    "stock": 6,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    ],
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Maseczka detoksykująca”, a opis podaje kategorię „Balsamy do paznokci” — różne rodzaje produktu."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "9595181d-c892-4af3-9474-3a11d5605564",
+    "externalId": "4943",
+    "name": "Detramax Plus - 60szt",
+    "status": "PENDING",
+    "stock": 1,
+    "decision": "policy-rejection-no-supported-alternative",
+    "peer": null,
+    "hintCategoryIds": [
+      "57b658fb-51b5-5632-9a0c-f4aaaf0f06f5"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+    "externalId": "3058",
+    "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+    "externalId": "15149",
+    "name": "Caudalie - Woda winogronowa",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "62956cbc-da18-436f-8163-b8704859c7b8",
+    "externalId": "5014",
+    "name": "Mbrace Good Night",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "policy-rejection-no-supported-alternative",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "1c139f53-d33c-4875-8d0b-c7bcca2d2ab9",
+    "externalId": "4616",
+    "name": "Immunomix Plus Syrop",
+    "status": "PENDING",
+    "stock": 0,
+    "decision": "policy-rejection-no-supported-alternative",
+    "peer": null,
+    "hintCategoryIds": [
+      "43684d3f-c3c7-5a80-a5f2-023dc79cbd09"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "03e03e0e-49e3-4a88-b3af-314d446fa1f9",
+    "externalId": "2027",
+    "name": "Men Żel do golenia, gęsta, kremowa pianka",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Pozostałe produkty zdrowotne' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "31f3194b-3e22-4151-808c-4b4379214cdc",
+    "externalId": "15011",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "status": "REJECTED",
+    "stock": 8,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis podaje kategorię „Balsamy do paznokci”."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+    "externalId": "14932",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "status": "REJECTED",
+    "stock": 7,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis przypisuje produkt do kategorii „Balsamy do paznokci” — sprzeczność co do rodzaju produktu."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "e8cab518-2378-4994-9932-a42d1f029c79",
+    "externalId": "14916",
+    "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+    "status": "REJECTED",
+    "stock": 17,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Serum rozjaśniające przebarwienia”, a opis podaje kategorię „Balsamy do paznokci”."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+    "externalId": "5873",
+    "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+    "status": "PENDING",
+    "stock": 2,
+    "decision": "repair",
+    "peer": null,
+    "hintCategoryIds": [
+      "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+      "a9af4c99-7e14-5884-a731-55cb40b241ed"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "6549d999-10a0-40fe-82fd-dd7b7c8a7554",
+    "externalId": "2303",
+    "name": "Very Rose Balsam do ust różany",
+    "status": "CLOSED",
+    "stock": 1,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "0e60b48b-bc74-42ba-b59d-efb464a42b1c",
+      "status": "PUBLISHED",
+      "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+    },
+    "hintCategoryIds": [
+      "1563b6f0-b584-57d4-a677-49cca69bddfb",
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy do twarzy' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "7b1fa924-ebf1-4d7c-b05b-203605c6f4fb",
+    "externalId": "4490",
+    "name": "Litorsal Slim",
+    "status": "REJECTED",
+    "stock": 0,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "87e2c474-30bc-465e-89bc-c79ac9d5a7da",
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334"
+    },
+    "hintCategoryIds": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Medycyna naturalna > Preparaty medycyny naturalnej' jest nieprawidłowa."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "09cbde2e-fa36-410a-baae-72bae5a0367f",
+    "externalId": "4080",
+    "name": "Beta-karoten + E",
+    "status": "REJECTED",
+    "stock": 2,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "5bd319da-c4c5-49b8-aca2-bd12306f840e",
+      "status": "PUBLISHED",
+      "categoryId": "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    },
+    "hintCategoryIds": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Medycyna naturalna > Preparaty medycyny naturalnej' jest nieprawidłowa."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "82333083-822e-4959-b4ac-f4d40e18e2cf",
+    "externalId": "4074",
+    "name": "Potas organiczny",
+    "status": "REJECTED",
+    "stock": 2,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "5ee4e5a0-005c-48e0-99b0-711bd647903b",
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "hintCategoryIds": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Medycyna naturalna > Preparaty medycyny naturalnej' jest nieprawidłowa."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "2debd0a1-5319-4c87-8137-3b2b4e535543",
+    "externalId": "4003",
+    "name": "Witamina C Kids",
+    "status": "REJECTED",
+    "stock": 2,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "04f3b349-2cf9-4a90-ac44-b937fa77f071",
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "hintCategoryIds": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "39091cd2-cb9c-5bd4-b2c3-3001cc1e60bc"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria o identyfikatorze 39091cd2-cb9c-5bd4-b2c3-3001cc1e60bc nie jest liściem w drzewie kategorii."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "06dffa07-56fd-409f-bc34-d4c7ccc3e4e0",
+    "externalId": "4000",
+    "name": "Immuno Kids",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "06580ad5-4491-5e61-b375-0fe06d98b09e"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Artykuły higieniczne dla dzieci > Pozostałe artykuły higieniczne dla dzieci' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "ccaa5214-5921-41c7-836f-e4515b74232d",
+    "externalId": "3998",
+    "name": "Immuno Hot",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "3e36271b-8d83-4006-b5bc-0cb5c81f525a",
+    "externalId": "3994",
+    "name": "Witamina B Complex Forte",
+    "status": "REJECTED",
+    "stock": 5,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "57eb1a4d-66b4-4984-9aa6-1507da370260",
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "hintCategoryIds": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Medycyna naturalna > Preparaty medycyny naturalnej' jest nieprawidłowa."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "313b0234-96fc-48a7-80aa-d2d8a81f5421",
+    "externalId": "3487",
+    "name": "Effaclar Skoncentrowane serum przeciw niedoskonałościom",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Uroda > Pielęgnacja > Zestawy kosmetyków' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "989a9117-1a3b-4c64-ab9b-05fd017baf2d",
+    "externalId": "3424",
+    "name": "La Roche-Posay Cicaplast Levres Balsam do ust",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+      "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "1d2dbb57-8965-44fb-b3da-9cbb672039d4",
+    "externalId": "3415",
+    "name": "La roche posay Cicaplast B5 Żel wspierający regenerację naskórka",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+      "27631b8e-3574-5ffc-883b-6418dfd4f631"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy do twarzy' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "037c7812-a9cc-49e9-86b1-eb7d6edf2937",
+    "externalId": "3405",
+    "name": "Vitella Zn Krem witaminowy",
+    "status": "REJECTED",
+    "stock": 2,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+      "status": "PUBLISHED",
+      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    },
+    "hintCategoryIds": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy' jest nieprawidłowa."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "87aa1fdc-115b-47d8-8dea-8ce2860f973c",
+    "externalId": "3350",
+    "name": "CeraVe Krem odbudowujący pod oczy",
+    "status": "CLOSED",
+    "stock": 4,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "dd339286-f292-46c8-a237-7c337fa90029",
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "hintCategoryIds": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "2d6928a4-c96c-4075-b467-40c30dfe2d88",
+    "externalId": "2044",
+    "name": "DS Octopirox Scalp-Tonicum Preparat zmniejszający łuszczenie i zaczerwienienie",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "27059afd-df03-563f-96c8-9d83a825573f"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Uroda > Pielęgnacja > Zestawy kosmetyków' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "54afe1c5-8a19-4761-b81f-c6854460a0e5",
+    "externalId": "2015",
+    "name": "T Sebo-Almond-Claris Oczyszczający płyn bakteriostatyczny",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "45627b4f-05c1-56b6-b814-85b444014da1",
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Uroda > Pielęgnacja > Higiena intymna > Płyny do higieny intymnej' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "38cafecd-44d1-4203-8246-6dea6450a9a1",
+    "externalId": "1794",
+    "name": "A Physiopuric-Gel Żel nawilżająco-fizjologiczny",
+    "status": "REJECTED",
+    "stock": 3,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "56e67263-65bb-4a35-8ef4-449cc42cbce1",
+      "status": "PUBLISHED",
+      "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    },
+    "hintCategoryIds": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "45627b4f-05c1-56b6-b814-85b444014da1"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Domowa apteczka > Preparaty medyczne' jest nieprawidłowa."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "3951d4d1-e5d9-47b9-b315-016723af4955",
+    "externalId": "1253",
+    "name": "Reve de Miel Zestaw z kosmetyczką, krem do rąk+ żel do twarzy+ balsam do ust",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "52d51048-37f4-4ce1-a3b1-774c117b2a46",
+      "status": "SOLDOUT",
+      "categoryId": "6ec86709-bd13-5454-8345-3ac543ebf480"
+    },
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "6f9c5462-8721-4e05-a428-7ef22ce28dab",
+    "externalId": "1304",
+    "name": "Cold Cream Nutrition Odżywcza pomadka do ust",
+    "status": "REJECTED",
+    "stock": 7,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "ee71c7d0-9395-48d6-99d6-20343bb98331",
+      "status": "PUBLISHED",
+      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+    },
+    "hintCategoryIds": [
+      "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria o identyfikatorze aaf70d45-42dd-508d-a8b8-d4e949e02812 nie jest liściem w drzewie kategorii."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "5ed35323-43bf-455f-8b55-625cd6731d27",
+    "externalId": "1280",
+    "name": "Prodigieux Eclat Puder brązujący w kompakcie",
+    "status": "CLOSED",
+    "stock": 0,
+    "decision": "canonical-offer-already-available",
+    "peer": {
+      "offerId": "bffd88a1-3ba9-4169-ad63-3290f5f33c12",
+      "status": "SOLDOUT",
+      "categoryId": "2ff58c98-b782-5e14-a26d-123c9dc7ea65"
+    },
+    "hintCategoryIds": [],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy do twarzy' jest nieprawidłowa."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "ef8bd443-37f3-465f-844d-703920671abd",
+    "externalId": "3918",
+    "name": "Eva/Qu czopki przeciw zaparciom, 6 czopków",
+    "status": "CLOSED",
+    "stock": 28,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "a0c03b04-541f-5fa3-ac68-45a8c8d82e56"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria o identyfikatorze 74a3e0c2-09c0-564d-b1a5-28317cf1d3a2 nie jest liściem w drzewie kategorii."
+        }
+      ]
+    }
+  },
+  {
+    "offerId": "7b4ca746-86c2-4924-9a2e-5cd3490b6960",
+    "externalId": "3918",
+    "name": "Eva/Qu czopki przeciw zaparciom, 6 czopków",
+    "status": "CLOSED",
+    "stock": 28,
+    "decision": "closed-offer-no-reopening",
+    "peer": null,
+    "hintCategoryIds": [
+      "a0c03b04-541f-5fa3-ac68-45a8c8d82e56"
+    ],
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    }
+  }
+]

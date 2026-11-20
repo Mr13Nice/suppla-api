@@ -1,0 +1,5 @@
+◇ injected env (8) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Serwer działa na porcie 3000
+Client ID: app-...5jbm
+API base: https://api.inpost-group.com/inpsa
+Scope: api:categories:read api:offers:read api:offers:write api:orders:read api:orders:write

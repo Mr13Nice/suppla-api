@@ -1,0 +1,24 @@
+[
+  {
+    "externalId": "2527",
+    "product": {
+      "name": "Mustela Skóra Normalna Woda oczyszczająca bez spłukiwania - 500ml",
+      "description": "Marka: Mustela. Kategoria produktu: Dermokosmetyki > dla Dziecka > Wody micelarne i termalne dla dzieci. Kod EAN: 3504105035426. SKU produktu: 3504105035426. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Mustela",
+      "categoryId": "e6ea2162-f632-5da8-a317-8b8da121a0cd",
+      "sku": "3504105035426",
+      "ean": "3504105035426"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 0.14,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  }
+]

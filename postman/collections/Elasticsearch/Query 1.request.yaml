@@ -1,0 +1,210 @@
+$kind: http-request
+url: http://10.8.251.17:9200/ps_cll_products_1_1_v1791813701/_search
+method: POST
+headers:
+  - key: Content-Type
+    value: application/json
+    disabled: true
+body:
+  type: json
+  content: "{\r
+
+    \  \"size\": 10,\r
+
+    \  \"_source\": [\r
+
+    \    \"id_product\",\r
+
+    \    \"name\",\r
+
+    \    \"categories\",\r
+
+    \    \"description_short\",\r
+
+    \    \"reference\",\r
+
+    \    \"ean13\",\r
+
+    \    \"active\",\r
+
+    \    \"visibility\",\r
+
+    \    \"available\",\r
+
+    \    \"quantity\"\r
+
+    \  ],\r
+
+    \  \"sort\": [\r
+
+    \    {\r
+
+    \      \"_script\": {\r
+
+    \        \"type\": \"number\",\r
+
+    \        \"script\": {\r
+
+    \          \"lang\": \"painless\",\r
+
+    \          \"source\": \"doc['quantity'].size() != 0 && doc['quantity'].value >= 1 ? 1 : 0\"\r
+
+    \        },\r
+
+    \        \"order\": \"desc\"\r
+
+    \      }\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"_score\": {\r
+
+    \        \"order\": \"desc\"\r
+
+    \      }\r
+
+    \    }\r
+
+    \  ],\r
+
+    \  \"query\": {\r
+
+    \    \"bool\": {\r
+
+    \      \"filter\": [\r
+
+    \        {\r
+
+    \          \"term\": {\r
+
+    \            \"active\": true\r
+
+    \          }\r
+
+    \        }\r
+
+    \      ],\r
+
+    \      \"must\": [\r
+
+    \        {\r
+
+    \          \"dis_max\": {\r
+
+    \            \"tie_breaker\": 0,\r
+
+    \            \"queries\": [\r
+
+    \              {\r
+
+    \                \"multi_match\": {\r
+
+    \                  \"query\": \"{{search_text}}\",\r
+
+    \                  \"type\": \"best_fields\",\r
+
+    \                  \"fields\": [\r
+
+    \                    \"name^8\",\r
+
+    \                    \"categories^5\",\r
+
+    \                    \"description_short^2\",\r
+
+    \                    \"description\"\r
+
+    \                  ],\r
+
+    \                  \"operator\": \"and\",\r
+
+    \                  \"boost\": 3\r
+
+    \                }\r
+
+    \              },\r
+
+    \              {\r
+
+    \                \"multi_match\": {\r
+
+    \                  \"query\": \"{{search_text}}\",\r
+
+    \                  \"type\": \"best_fields\",\r
+
+    \                  \"fields\": [\r
+
+    \                    \"name^8\",\r
+
+    \                    \"categories^5\",\r
+
+    \                    \"description_short^2\",\r
+
+    \                    \"description\"\r
+
+    \                  ],\r
+
+    \                  \"operator\": \"and\",\r
+
+    \                  \"fuzziness\": \"AUTO\",\r
+
+    \                  \"prefix_length\": 2,\r
+
+    \                  \"max_expansions\": 25,\r
+
+    \                  \"fuzzy_transpositions\": true\r
+
+    \                }\r
+
+    \              },\r
+
+    \              {\r
+
+    \                \"match\": {\r
+
+    \                  \"name\": {\r
+
+    \                    \"query\": \"{{search_text}}\",\r
+
+    \                    \"operator\": \"or\",\r
+
+    \                    \"minimum_should_match\": \"1<75%\",\r
+
+    \                    \"fuzziness\": \"AUTO\",\r
+
+    \                    \"prefix_length\": 2,\r
+
+    \                    \"max_expansions\": 25,\r
+
+    \                    \"fuzzy_transpositions\": true,\r
+
+    \                    \"boost\": 0.5\r
+
+    \                  }\r
+
+    \                }\r
+
+    \              }\r
+
+    \            ]\r
+
+    \          }\r
+
+    \        }\r
+
+    \      ]\r
+
+    \    }\r
+
+    \  }\r
+
+    }"
+auth:
+  type: basic
+  credentials:
+    username: medkon
+    password: avXit8rvJXA7VNhzvBTHVrji
+settings:
+  disabledSystemHeaders: []
+order: 1778675127039

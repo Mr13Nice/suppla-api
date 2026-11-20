@@ -1,0 +1,607 @@
+{
+  "date": "2026-10-19",
+  "workflowCompleted": true,
+  "preparedOffers": 1554,
+  "processedOffers": 1554,
+  "missing": [],
+  "totals": {
+    "offersInFile": 1554,
+    "existingItemsFetched": 1991,
+    "existingExternalIds": 1556,
+    "duplicateExternalIdsInInPost": 384,
+    "created": 0,
+    "patched": 1224,
+    "noChanges": 180,
+    "dryRunCreate": 0,
+    "dryRunPatch": 0,
+    "skippedExistingCreateOnly": 0,
+    "skippedTerminalDuplicates": 169,
+    "skippedNonCanonicalDuplicates": 392,
+    "skippedOnlyTerminalMatches": 129,
+    "inpostReferenceCategoryOverrides": 0,
+    "inpostCurrentCategoryPreserved": 0,
+    "postWriteValidationErrors": 21,
+    "errors": 21
+  },
+  "unresolvedCount": 20,
+  "unresolved": [
+    {
+      "offerId": "e4219815-dc8a-4eb2-95d2-7398e85a9a72",
+      "externalId": "5066",
+      "status": "PENDING",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu jest za krótka. Minimalna długość to 7 znaków."
+        }
+      ]
+    },
+    {
+      "offerId": "d6cacbb7-07e5-46d1-a3b7-b599b46fc938",
+      "externalId": "777",
+      "status": "REJECTED",
+      "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+      "externalId": "1866",
+      "status": "PENDING",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        }
+      ]
+    },
+    {
+      "offerId": "175c0b35-982e-44ed-980d-f421c4d473e8",
+      "externalId": "1892",
+      "status": "PENDING",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        }
+      ]
+    },
+    {
+      "offerId": "083d8a94-1606-4b7c-9b50-29e15e0a329a",
+      "externalId": "2110",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "2fd6de62-6c6f-439a-8561-e2eb8abac741",
+      "externalId": "2911",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+      "externalId": "3058",
+      "status": "PENDING",
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+        }
+      ]
+    },
+    {
+      "offerId": "af877280-27c6-40d3-a18e-69cb55e54e2e",
+      "externalId": "3152",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "5cdf0300-2da9-4777-b94c-eae3d5b49cc2",
+      "externalId": "3289",
+      "status": "PENDING",
+      "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_IDENTIFICATION_NOT_CORRECT",
+          "validationMessage": "Brak identyfikatorów produktu: podaj prawidłowy kod EAN/GTIN (8/12/13/14) lub kombinację numeru producenta oraz marki."
+        }
+      ]
+    },
+    {
+      "offerId": "6840c058-5849-4c42-88f5-033010c759c6",
+      "externalId": "4023",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "1c139f53-d33c-4875-8d0b-c7bcca2d2ab9",
+      "externalId": "4616",
+      "status": "PENDING",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "62956cbc-da18-436f-8163-b8704859c7b8",
+      "externalId": "5014",
+      "status": "PENDING",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+      "externalId": "5203",
+      "status": "PENDING",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "validationErrors": [
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ]
+    },
+    {
+      "offerId": "801d1784-727f-4bc6-a327-7e3dca08d875",
+      "externalId": "5879",
+      "status": "PENDING",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+      "externalId": "15149",
+      "status": "PENDING",
+      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+        }
+      ]
+    },
+    {
+      "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+      "externalId": "16152",
+      "status": "PENDING",
+      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+      "externalId": "16180",
+      "status": "PENDING",
+      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "d685536f-ba10-47b1-b214-8a6e31d023c0",
+      "externalId": "16276",
+      "status": "PENDING",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_PROHIBITED_BY_POLICY",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży. Grupa produktów: G5: Produkty lecznicze, wyroby medyczne (poza kat. I), substancje pseudomedyczne"
+        }
+      ]
+    },
+    {
+      "offerId": "daa6185e-5990-405e-9c13-0f3bcaa39fcf",
+      "externalId": "16596",
+      "status": "PENDING",
+      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_PROHIBITED_BY_POLICY",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży. Grupa produktów: G5: Produkty lecznicze, wyroby medyczne (poza kat. I)"
+        }
+      ]
+    },
+    {
+      "offerId": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+      "externalId": "17256",
+      "status": "PENDING",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ]
+    }
+  ],
+  "finalChecks": [
+    {
+      "offerId": "037c7812-a9cc-49e9-86b1-eb7d6edf2937",
+      "externalId": "3405",
+      "status": "REJECTED",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy' jest nieprawidłowa."
+        }
+      ]
+    },
+    {
+      "offerId": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+      "externalId": "3405",
+      "status": "PUBLISHED",
+      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+      "validationErrors": []
+    },
+    {
+      "offerId": "a1df9303-db3f-4b18-b136-714f92e49a57",
+      "externalId": "4226",
+      "status": "SOLDOUT",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": []
+    },
+    {
+      "offerId": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+      "externalId": "4227",
+      "status": "SOLDOUT",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": []
+    },
+    {
+      "offerId": "9ea5de41-a04f-4fd4-8c56-18dd6b6f2c5a",
+      "externalId": "4242",
+      "status": "SOLDOUT",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": []
+    },
+    {
+      "offerId": "9595181d-c892-4af3-9474-3a11d5605564",
+      "externalId": "4943",
+      "status": "PUBLISHED",
+      "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+      "validationErrors": []
+    },
+    {
+      "offerId": "e4219815-dc8a-4eb2-95d2-7398e85a9a72",
+      "externalId": "5066",
+      "status": "PENDING",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu jest za krótka. Minimalna długość to 7 znaków."
+        }
+      ]
+    },
+    {
+      "offerId": "23319503-385c-444e-9647-1d1b1a26c794",
+      "externalId": "5103",
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": []
+    },
+    {
+      "offerId": "547f66dc-95ba-40d9-aaf6-d4a8743791b9",
+      "externalId": "5866",
+      "status": "SOLDOUT",
+      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+      "validationErrors": []
+    },
+    {
+      "offerId": "321c594e-8b18-4579-a234-951b62133a2b",
+      "externalId": "16356",
+      "status": "PUBLISHED",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": []
+    },
+    {
+      "offerId": "9f99fad2-ee40-4fc7-a8fc-90c5ca3fa89e",
+      "externalId": "16358",
+      "status": "SOLDOUT",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": []
+    },
+    {
+      "offerId": "d6cacbb7-07e5-46d1-a3b7-b599b46fc938",
+      "externalId": "777",
+      "status": "REJECTED",
+      "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+      "externalId": "1866",
+      "status": "PENDING",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        }
+      ]
+    },
+    {
+      "offerId": "175c0b35-982e-44ed-980d-f421c4d473e8",
+      "externalId": "1892",
+      "status": "PENDING",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        }
+      ]
+    },
+    {
+      "offerId": "083d8a94-1606-4b7c-9b50-29e15e0a329a",
+      "externalId": "2110",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "2fd6de62-6c6f-439a-8561-e2eb8abac741",
+      "externalId": "2911",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+      "externalId": "3058",
+      "status": "PENDING",
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+        }
+      ]
+    },
+    {
+      "offerId": "af877280-27c6-40d3-a18e-69cb55e54e2e",
+      "externalId": "3152",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "5cdf0300-2da9-4777-b94c-eae3d5b49cc2",
+      "externalId": "3289",
+      "status": "PENDING",
+      "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_IDENTIFICATION_NOT_CORRECT",
+          "validationMessage": "Brak identyfikatorów produktu: podaj prawidłowy kod EAN/GTIN (8/12/13/14) lub kombinację numeru producenta oraz marki."
+        }
+      ]
+    },
+    {
+      "offerId": "6840c058-5849-4c42-88f5-033010c759c6",
+      "externalId": "4023",
+      "status": "REJECTED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    {
+      "offerId": "1c139f53-d33c-4875-8d0b-c7bcca2d2ab9",
+      "externalId": "4616",
+      "status": "PENDING",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "62956cbc-da18-436f-8163-b8704859c7b8",
+      "externalId": "5014",
+      "status": "PENDING",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+      "externalId": "5203",
+      "status": "PENDING",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "validationErrors": [
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ]
+    },
+    {
+      "offerId": "801d1784-727f-4bc6-a327-7e3dca08d875",
+      "externalId": "5879",
+      "status": "PENDING",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+      "externalId": "15149",
+      "status": "PENDING",
+      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+        }
+      ]
+    },
+    {
+      "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+      "externalId": "16152",
+      "status": "PENDING",
+      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+      "externalId": "16180",
+      "status": "PENDING",
+      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    {
+      "offerId": "d685536f-ba10-47b1-b214-8a6e31d023c0",
+      "externalId": "16276",
+      "status": "PENDING",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_PROHIBITED_BY_POLICY",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży. Grupa produktów: G5: Produkty lecznicze, wyroby medyczne (poza kat. I), substancje pseudomedyczne"
+        }
+      ]
+    },
+    {
+      "offerId": "daa6185e-5990-405e-9c13-0f3bcaa39fcf",
+      "externalId": "16596",
+      "status": "PENDING",
+      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_PROHIBITED_BY_POLICY",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży. Grupa produktów: G5: Produkty lecznicze, wyroby medyczne (poza kat. I)"
+        }
+      ]
+    },
+    {
+      "offerId": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+      "externalId": "17256",
+      "status": "PENDING",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ]
+    },
+    {
+      "offerId": "41e3a822-5681-4961-b5f8-736eb2a802e9",
+      "externalId": "17450",
+      "status": "PUBLISHED",
+      "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
+      "validationErrors": []
+    },
+    {
+      "offerId": "eb3b0640-35e4-4938-b8ff-aafd6c5e96b7",
+      "externalId": "17456",
+      "status": "PUBLISHED",
+      "categoryId": "03232868-0a32-5c66-a17a-cd51fc9e1630",
+      "validationErrors": []
+    },
+    {
+      "offerId": "e2626ea1-456b-48b8-84f3-75ce19801d57",
+      "externalId": "17462",
+      "status": "PUBLISHED",
+      "categoryId": "26b93d9e-7926-5018-ba32-1ccfbe717288",
+      "validationErrors": []
+    }
+  ]
+}

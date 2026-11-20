@@ -1,0 +1,327 @@
+[
+  {
+    "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+    "ean": "3264680024757",
+    "response": {
+      "ok": true,
+      "data": {
+        "metadata": {
+          "validationErrors": null,
+          "rejectionReasons": null
+        },
+        "offer": {
+          "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+          "status": "PENDING",
+          "product": {
+            "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+            "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+            "brand": "Nuxe",
+            "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+            "attributes": [],
+            "model": null,
+            "superModel": null,
+            "sku": "3264680024757",
+            "manufacturerProductNumber": null,
+            "ean": "3264680024757",
+            "dimension": {
+              "width": 50,
+              "height": 50,
+              "length": 120,
+              "weight": null
+            }
+          },
+          "stock": {
+            "quantity": 1,
+            "unit": "UNIT"
+          },
+          "price": {
+            "grossPrice": {
+              "amount": 164.99,
+              "currency": "PLN"
+            },
+            "taxRateInfo": "23%",
+            "promotionPrice": null,
+            "finalPrice": {
+              "amount": 164.99,
+              "currency": "PLN"
+            },
+            "deposits": []
+          },
+          "externalId": "1175",
+          "promotion": null,
+          "gpsr": null,
+          "shippingTime": null,
+          "affiliationProductUrl": null,
+          "images": null,
+          "postSale": null,
+          "features": {
+            "refundable": true
+          },
+          "priceProgram": null,
+          "createdAt": "2026-06-02T14:23:37.425Z",
+          "updatedAt": "2026-10-20T09:00:40.641248046Z"
+        }
+      }
+    }
+  },
+  {
+    "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+    "ean": "3264680024771",
+    "response": {
+      "ok": true,
+      "data": {
+        "metadata": {
+          "validationErrors": null,
+          "rejectionReasons": null
+        },
+        "offer": {
+          "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+          "status": "PENDING",
+          "product": {
+            "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+            "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+            "brand": "Nuxe",
+            "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+            "attributes": [],
+            "model": null,
+            "superModel": null,
+            "sku": "3264680024771",
+            "manufacturerProductNumber": null,
+            "ean": "3264680024771",
+            "dimension": {
+              "width": 50,
+              "height": 50,
+              "length": 120,
+              "weight": null
+            }
+          },
+          "stock": {
+            "quantity": 1,
+            "unit": "UNIT"
+          },
+          "price": {
+            "grossPrice": {
+              "amount": 219.99,
+              "currency": "PLN"
+            },
+            "taxRateInfo": "23%",
+            "promotionPrice": null,
+            "finalPrice": {
+              "amount": 219.99,
+              "currency": "PLN"
+            },
+            "deposits": []
+          },
+          "externalId": "1181",
+          "promotion": null,
+          "gpsr": null,
+          "shippingTime": null,
+          "affiliationProductUrl": null,
+          "images": null,
+          "postSale": null,
+          "features": {
+            "refundable": true
+          },
+          "priceProgram": null,
+          "createdAt": "2026-06-02T14:23:38.822Z",
+          "updatedAt": "2026-10-20T09:00:40.793121624Z"
+        }
+      }
+    }
+  },
+  {
+    "id": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+    "ean": "5900717164017",
+    "response": {
+      "ok": true,
+      "data": {
+        "metadata": {
+          "validationErrors": null,
+          "rejectionReasons": null
+        },
+        "offer": {
+          "id": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+          "status": "PENDING",
+          "product": {
+            "name": "Pharmaceris A CERAMIDOWY KREM PRZECIWZMARSZCZKOWY do twarzy, szyi i dekoltu SENSIRENEAL 30 ml",
+            "description": "Marka: A. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Kremy na dzień. Kod EAN: 5900717164017. SKU produktu: 5900717164017. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+            "brand": "A",
+            "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+            "attributes": [],
+            "model": null,
+            "superModel": null,
+            "sku": "5900717164017",
+            "manufacturerProductNumber": null,
+            "ean": "5900717164017",
+            "dimension": {
+              "width": null,
+              "height": null,
+              "length": null,
+              "weight": null
+            }
+          },
+          "stock": {
+            "quantity": 3,
+            "unit": "UNIT"
+          },
+          "price": {
+            "grossPrice": {
+              "amount": 57.65,
+              "currency": "PLN"
+            },
+            "taxRateInfo": "23%",
+            "promotionPrice": null,
+            "finalPrice": {
+              "amount": 57.65,
+              "currency": "PLN"
+            },
+            "deposits": []
+          },
+          "externalId": "1866",
+          "promotion": null,
+          "gpsr": null,
+          "shippingTime": null,
+          "affiliationProductUrl": null,
+          "images": null,
+          "postSale": null,
+          "features": {
+            "refundable": true
+          },
+          "priceProgram": null,
+          "createdAt": "2026-05-25T13:23:27.929Z",
+          "updatedAt": "2026-10-20T09:00:40.880186093Z"
+        }
+      }
+    }
+  },
+  {
+    "id": "175c0b35-982e-44ed-980d-f421c4d473e8",
+    "ean": "5900717164314",
+    "response": {
+      "ok": true,
+      "data": {
+        "metadata": {
+          "validationErrors": null,
+          "rejectionReasons": null
+        },
+        "offer": {
+          "id": "175c0b35-982e-44ed-980d-f421c4d473e8",
+          "status": "PENDING",
+          "product": {
+            "name": "Pharmaceris A REGENERUJĄCY KREM PRZECIWZMARSZCZKOWY pod oczy OPTI-SENSILIUM 15 ml",
+            "description": "Marka: A. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Kremy na dzień. Kod EAN: 5900717164314. SKU produktu: 5900717164314. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+            "brand": "A",
+            "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+            "attributes": [],
+            "model": null,
+            "superModel": null,
+            "sku": "5900717164314",
+            "manufacturerProductNumber": null,
+            "ean": "5900717164314",
+            "dimension": {
+              "width": null,
+              "height": null,
+              "length": null,
+              "weight": null
+            }
+          },
+          "stock": {
+            "quantity": 3,
+            "unit": "UNIT"
+          },
+          "price": {
+            "grossPrice": {
+              "amount": 57.76,
+              "currency": "PLN"
+            },
+            "taxRateInfo": "23%",
+            "promotionPrice": null,
+            "finalPrice": {
+              "amount": 57.76,
+              "currency": "PLN"
+            },
+            "deposits": []
+          },
+          "externalId": "1892",
+          "promotion": null,
+          "gpsr": null,
+          "shippingTime": null,
+          "affiliationProductUrl": null,
+          "images": null,
+          "postSale": null,
+          "features": {
+            "refundable": true
+          },
+          "priceProgram": null,
+          "createdAt": "2026-05-25T13:23:31.383Z",
+          "updatedAt": "2026-10-20T09:00:40.969454851Z"
+        }
+      }
+    }
+  },
+  {
+    "id": "e4219815-dc8a-4eb2-95d2-7398e85a9a72",
+    "ean": "5903031284218",
+    "response": {
+      "ok": true,
+      "data": {
+        "metadata": {
+          "validationErrors": null,
+          "rejectionReasons": null
+        },
+        "offer": {
+          "id": "e4219815-dc8a-4eb2-95d2-7398e85a9a72",
+          "status": "PENDING",
+          "product": {
+            "name": "Jasnum, kapsułki, 30 szt. na dzień + 30 szt. na noc",
+            "description": "Marka: Jasnum. Kategoria produktu: Suplementy Diety &gt; Samopoczucie i energia &gt; Bezsenność. Kod EAN: 5903031284218. SKU produktu: 5903031284218. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+            "brand": "Jasnum",
+            "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+            "attributes": [],
+            "model": null,
+            "superModel": null,
+            "sku": "5903031284218",
+            "manufacturerProductNumber": null,
+            "ean": "5903031284218",
+            "dimension": {
+              "width": null,
+              "height": null,
+              "length": null,
+              "weight": null
+            }
+          },
+          "stock": {
+            "quantity": 3,
+            "unit": "UNIT"
+          },
+          "price": {
+            "grossPrice": {
+              "amount": 72.59,
+              "currency": "PLN"
+            },
+            "taxRateInfo": "23%",
+            "promotionPrice": null,
+            "finalPrice": {
+              "amount": 72.59,
+              "currency": "PLN"
+            },
+            "deposits": []
+          },
+          "externalId": "5066",
+          "promotion": null,
+          "gpsr": null,
+          "shippingTime": null,
+          "affiliationProductUrl": null,
+          "images": null,
+          "postSale": null,
+          "features": {
+            "refundable": true
+          },
+          "priceProgram": null,
+          "createdAt": "2026-05-25T13:27:39.603Z",
+          "updatedAt": "2026-10-20T09:00:41.04443561Z"
+        }
+      }
+    }
+  }
+]

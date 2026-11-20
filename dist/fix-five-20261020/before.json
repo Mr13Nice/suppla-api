@@ -1,0 +1,573 @@
+[
+  {
+    "id": "72e416a0-0267-4f89-b277-e8b7c476c39c",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "72e416a0-0267-4f89-b277-e8b7c476c39c",
+      "status": "REJECTED",
+      "externalId": "1175",
+      "product": {
+        "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+        "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+        "brand": "Nuxe",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "attributes": [],
+        "sku": "3264680024757",
+        "ean": "3264680024757",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 164.99,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 164.99,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-25T13:22:30.135Z",
+      "updatedAt": "2026-10-12T11:10:01.979Z"
+    }
+  },
+  {
+    "id": "31894314-64af-4e38-bdf2-bf90b3098731",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "31894314-64af-4e38-bdf2-bf90b3098731",
+      "status": "REJECTED",
+      "externalId": "1175",
+      "product": {
+        "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+        "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+        "brand": "Nuxe",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "attributes": [],
+        "sku": "3264680024757",
+        "ean": "3264680024757",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 164.99,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 164.99,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:46:30.915Z",
+      "updatedAt": "2026-10-12T11:10:01.979Z"
+    }
+  },
+  {
+    "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ]
+    },
+    "offer": {
+      "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+      "status": "PENDING",
+      "externalId": "1175",
+      "product": {
+        "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+        "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+        "brand": "Nuxe",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "attributes": [],
+        "sku": "3264680024757",
+        "ean": "3264680024757",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 164.99,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 164.99,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-06-02T14:23:37.425Z",
+      "updatedAt": "2026-10-12T14:13:04.421Z"
+    }
+  },
+  {
+    "id": "614ccd60-1e4a-4347-bdea-4b1a65e34746",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "614ccd60-1e4a-4347-bdea-4b1a65e34746",
+      "status": "REJECTED",
+      "externalId": "1181",
+      "product": {
+        "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+        "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+        "brand": "Nuxe",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "attributes": [],
+        "sku": "3264680024771",
+        "ean": "3264680024771",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 219.99,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 219.99,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-25T13:22:31.157Z",
+      "updatedAt": "2026-10-11T12:07:04.654Z"
+    }
+  },
+  {
+    "id": "fd756136-42b0-45b8-816e-986dd98190ef",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        },
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "fd756136-42b0-45b8-816e-986dd98190ef",
+      "status": "REJECTED",
+      "externalId": "1181",
+      "product": {
+        "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+        "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+        "brand": "Nuxe",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "attributes": [],
+        "sku": "3264680024771",
+        "ean": "3264680024771",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 219.99,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 219.99,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:46:32.421Z",
+      "updatedAt": "2026-10-11T12:07:04.660Z"
+    }
+  },
+  {
+    "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "DELIVERY_METHOD_NOT_VALID",
+          "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+        }
+      ]
+    },
+    "offer": {
+      "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+      "status": "PENDING",
+      "externalId": "1181",
+      "product": {
+        "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+        "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+        "brand": "Nuxe",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "attributes": [],
+        "sku": "3264680024771",
+        "ean": "3264680024771",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 219.99,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 219.99,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-06-02T14:23:38.822Z",
+      "updatedAt": "2026-10-11T16:54:00.113Z"
+    }
+  },
+  {
+    "id": "ad459b9e-b293-4785-9379-5bd5db85263e",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        },
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "ad459b9e-b293-4785-9379-5bd5db85263e",
+      "status": "REJECTED",
+      "externalId": "1866",
+      "product": {
+        "name": "A Sensireneal Regenerujący krem przeciw­zmarszczkowy",
+        "description": "Marka: A. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Kremy na dzień. Kod EAN: 5900717164017. SKU produktu: 5900717164017. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "A",
+        "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+        "attributes": [],
+        "sku": "5900717164017",
+        "ean": "5900717164017",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 75.89,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 75.89,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:48:11.841Z",
+      "updatedAt": "2026-10-09T02:34:45.205Z"
+    }
+  },
+  {
+    "id": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        }
+      ]
+    },
+    "offer": {
+      "id": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+      "status": "PENDING",
+      "externalId": "1866",
+      "product": {
+        "name": "A Sensireneal Regenerujący krem przeciw­zmarszczkowy",
+        "description": "Marka: A. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Kremy na dzień. Kod EAN: 5900717164017. SKU produktu: 5900717164017. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "A",
+        "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+        "attributes": [],
+        "sku": "5900717164017",
+        "ean": "5900717164017",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 3,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 57.65,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 57.65,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-25T13:23:27.929Z",
+      "updatedAt": "2026-10-02T13:49:05.498Z"
+    }
+  },
+  {
+    "id": "63ff2271-7891-494e-95de-00e21e84c3ac",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        },
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "63ff2271-7891-494e-95de-00e21e84c3ac",
+      "status": "REJECTED",
+      "externalId": "1892",
+      "product": {
+        "name": "A Opti-sensilium Duoaktywny krem przeciw­zmarszczkowy",
+        "description": "Marka: A. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Kremy na dzień. Kod EAN: 5900717164314. SKU produktu: 5900717164314. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "A",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "attributes": [],
+        "sku": "5900717164314",
+        "ean": "5900717164314",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 57.76,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 57.76,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:48:15.780Z",
+      "updatedAt": "2026-10-09T02:34:41.764Z"
+    }
+  },
+  {
+    "id": "175c0b35-982e-44ed-980d-f421c4d473e8",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu zawiera niedozwolone znaki (sterujące lub niewidoczne)."
+        }
+      ]
+    },
+    "offer": {
+      "id": "175c0b35-982e-44ed-980d-f421c4d473e8",
+      "status": "PENDING",
+      "externalId": "1892",
+      "product": {
+        "name": "A Opti-sensilium Duoaktywny krem przeciw­zmarszczkowy",
+        "description": "Marka: A. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Kremy na dzień. Kod EAN: 5900717164314. SKU produktu: 5900717164314. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "A",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "attributes": [],
+        "sku": "5900717164314",
+        "ean": "5900717164314",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 3,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 57.76,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 57.76,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-25T13:23:31.383Z",
+      "updatedAt": "2026-10-02T13:49:11.739Z"
+    }
+  },
+  {
+    "id": "e4219815-dc8a-4eb2-95d2-7398e85a9a72",
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_NAME_NOT_VALID",
+          "validationMessage": "Nazwa produktu jest za krótka. Minimalna długość to 7 znaków."
+        }
+      ]
+    },
+    "offer": {
+      "id": "e4219815-dc8a-4eb2-95d2-7398e85a9a72",
+      "status": "PENDING",
+      "externalId": "5066",
+      "product": {
+        "name": "Jasnum",
+        "description": "Marka: Jasnum. Kategoria produktu: Suplementy Diety &gt; Samopoczucie i energia &gt; Bezsenność. Kod EAN: 5903031284218. SKU produktu: 5903031284218. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Jasnum",
+        "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+        "attributes": [],
+        "sku": "5903031284218",
+        "ean": "5903031284218",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 3,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 72.59,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 72.59,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-25T13:27:39.603Z",
+      "updatedAt": "2026-10-19T10:37:01.274Z"
+    }
+  }
+]

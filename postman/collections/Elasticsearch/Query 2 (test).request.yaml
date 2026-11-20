@@ -1,0 +1,198 @@
+$kind: http-request
+url: http://10.8.251.17:9200/ps_cll_products_1_1_v1791813701/_search
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"from\": 0,\r
+
+    \  \"size\": 24,\r
+
+    \  \"track_total_hits\": true,\r
+
+    \  \"_source\": [\r
+
+    \    \"id_product\",\r
+
+    \    \"name\",\r
+
+    \    \"categories\",\r
+
+    \    \"description_short\",\r
+
+    \    \"reference\",\r
+
+    \    \"ean13\",\r
+
+    \    \"active\",\r
+
+    \    \"visibility\",\r
+
+    \    \"available\",\r
+
+    \    \"quantity\"\r
+
+    \  ],\r
+
+    \  \"sort\": [\r
+
+    \    {\r
+
+    \      \"_script\": {\r
+
+    \        \"type\": \"number\",\r
+
+    \        \"script\": {\r
+
+    \          \"lang\": \"painless\",\r
+
+    \          \"source\": \"doc['quantity'].size() != 0 && doc['quantity'].value >= 1 ? 1 : 0\"\r
+
+    \        },\r
+
+    \        \"order\": \"desc\"\r
+
+    \      }\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"_score\": {\r
+
+    \        \"order\": \"desc\"\r
+
+    \      }\r
+
+    \    },\r
+
+    \    {\r
+
+    \      \"id\": {\r
+
+    \        \"order\": \"asc\"\r
+
+    \      }\r
+
+    \    }\r
+
+    \  ],\r
+
+    \  \"query\": {\r
+
+    \    \"bool\": {\r
+
+    \      \"must\": [\r
+
+    \        {\r
+
+    \          \"dis_max\": {\r
+
+    \            \"tie_breaker\": 0,\r
+
+    \            \"queries\": [\r
+
+    \              {\r
+
+    \                \"multi_match\": {\r
+
+    \                  \"query\": \"{{search_text}}\",\r
+
+    \                  \"type\": \"best_fields\",\r
+
+    \                  \"fields\": [\r
+
+    \                    \"name^8\",\r
+
+    \                    \"categories^5\",\r
+
+    \                    \"description_short^2\",\r
+
+    \                    \"description\"\r
+
+    \                  ],\r
+
+    \                  \"operator\": \"and\",\r
+
+    \                  \"boost\": 3\r
+
+    \                }\r
+
+    \              },\r
+
+    \              {\r
+
+    \                \"multi_match\": {\r
+
+    \                  \"query\": \"{{search_text}}\",\r
+
+    \                  \"type\": \"best_fields\",\r
+
+    \                  \"fields\": [\r
+
+    \                    \"name^8\",\r
+
+    \                    \"categories^5\",\r
+
+    \                    \"description_short^2\",\r
+
+    \                    \"description\"\r
+
+    \                  ],\r
+
+    \                  \"operator\": \"and\",\r
+
+    \                  \"fuzziness\": \"AUTO\",\r
+
+    \                  \"prefix_length\": 2,\r
+
+    \                  \"max_expansions\": 25,\r
+
+    \                  \"fuzzy_transpositions\": true\r
+
+    \                }\r
+
+    \              },\r
+
+    \              {\r
+
+    \                \"match\": {\r
+
+    \                  \"name\": {\r
+
+    \                    \"query\": \"{{search_text}}\",\r
+
+    \                    \"analyzer\": \"cll_search_joined\",\r
+
+    \                    \"operator\": \"or\",\r
+
+    \                    \"minimum_should_match\": 1,\r
+
+    \                    \"boost\": 4\r
+
+    \                  }\r
+
+    \                }\r
+
+    \              }\r
+
+    \            ]\r
+
+    \          }\r
+
+    \        }\r
+
+    \      ]\r
+
+    \    }\r
+
+    \  }\r
+
+    }"
+auth:
+  type: basic
+  credentials:
+    username: medkon
+    password: avXit8rvJXA7VNhzvBTHVrji
+order: 1778675128039

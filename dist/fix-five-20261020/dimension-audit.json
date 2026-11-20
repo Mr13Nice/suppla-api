@@ -1,0 +1,212 @@
+{
+  "sampleSize": 100,
+  "activeCount": 38,
+  "withoutDimensions": 38,
+  "examples": [
+    {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "856a3211-f181-410f-aa32-b3f3235a2836",
+        "status": "PUBLISHED",
+        "externalId": "15340",
+        "product": {
+          "name": "Caudalie Thé des Vignes - Żel pod prysznic - 400ml",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Żele i peeling do ciała. Kod EAN: 3522930004035. SKU produktu: 3522930004035. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "03232868-0a32-5c66-a17a-cd51fc9e1630",
+          "attributes": [],
+          "sku": "3522930004035",
+          "ean": "3522930004035",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 13,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 29.87,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 29.87,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-10-13T16:25:02.062Z",
+        "updatedAt": "2026-10-13T16:25:02.062Z"
+      }
+    },
+    {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "5acb7dcc-f62b-4031-8a30-37daba072fdb",
+        "status": "PUBLISHED",
+        "externalId": "15101",
+        "product": {
+          "name": "Caudalie Vinocrush - Krem CC - Odcień 3",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004110. SKU produktu: 3522930004110. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "91ef0a45-29de-533d-b3d6-483b166b9dec",
+          "attributes": [],
+          "sku": "3522930004110",
+          "ean": "3522930004110",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 3,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 131.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 131.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-09-22T10:15:06.565Z",
+        "updatedAt": "2026-10-02T14:27:53.721Z"
+      }
+    },
+    {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "86337edd-8657-4e7a-9960-45c1259be464",
+        "status": "PUBLISHED",
+        "externalId": "5299",
+        "product": {
+          "name": "Efime Acerola Forte",
+          "description": "Marka: Efime. Kategoria produktu: Suplementy Diety &gt; Odporność. Kod EAN: 5902709522133. SKU produktu: 5902709522133. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Efime",
+          "categoryId": "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9",
+          "attributes": [],
+          "sku": "5902709522133",
+          "ean": "5902709522133",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 31.88,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 31.88,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-08-28T13:31:06.746Z",
+        "updatedAt": "2026-09-15T09:40:35.594Z"
+      }
+    },
+    {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "524be950-b63a-4a88-865e-e81925ea5825",
+        "status": "PUBLISHED",
+        "externalId": "16523",
+        "product": {
+          "name": "ALLERGIKA® - Hydrolotio Sensitive - 200ml",
+          "description": "Marka: ALLERGIKA®. Kategoria produktu: Dermokosmetyki &gt; do Twarzy &gt; Emulsje i balsamy. Kod EAN: 4051452031087. SKU produktu: 4051452031087. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "ALLERGIKA®",
+          "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+          "attributes": [],
+          "sku": "4051452031087",
+          "ean": "4051452031087",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 2,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 68.86,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 68.86,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:17:18.252Z",
+        "updatedAt": "2026-10-02T14:30:51.738Z"
+      }
+    },
+    {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "321c594e-8b18-4579-a234-951b62133a2b",
+        "status": "PUBLISHED",
+        "externalId": "16356",
+        "product": {
+          "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 2x5ml",
+          "description": "Marka: Multilac. Kategoria produktu: Suplementy Diety &gt; Dieta i układ pokarmowy &gt; Probiotyki i prebiotyki. Kod EAN: 5903031282627. SKU produktu: 5903031282627. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Multilac",
+          "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+          "attributes": [],
+          "sku": "5903031282627",
+          "ean": "5903031282627",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 43.53,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 43.53,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:16:44.830Z",
+        "updatedAt": "2026-10-19T10:37:07.230Z"
+      }
+    }
+  ]
+}

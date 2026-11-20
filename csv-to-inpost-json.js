@@ -1522,7 +1522,7 @@ function buildInpostAttributes(row) {
 
 function buildDescriptionSupplement(row, context) {
   const categories = splitWooCategories(row["Kategorie"]);
-  const leafCategory = categories
+  const leafCategory = context.categoryPath || categories
     .map((categoryPath) => normalizeCategoryPath(categoryPath))
     .sort((a, b) => categoryDepth(b) - categoryDepth(a))[0];
 
@@ -1607,13 +1607,6 @@ function buildOffer(
   const sku = getSku(row);
   const ean = getEan(row);
   const brand = getBrand(row);
-  const descriptionResult = getProductDescription(row, {
-    name,
-    brand,
-    sku,
-    ean
-  });
-  const description = descriptionResult.description;
   const manufacturerProductNumber = getManufacturerProductNumber(row);
   const dimensions = getDimensions(row);
   const images = getProductImages(row);
@@ -1628,6 +1621,18 @@ function buildOffer(
     categoryTreeIndex,
     referenceCategoryDecision
   );
+
+  const descriptionResult = getProductDescription(row, {
+    name,
+    brand,
+    sku,
+    ean,
+    categoryPath: categoryTreeIndex.get(categoryResult.categoryId)?.path ||
+      Object.entries(categoryMap).find(([, value]) =>
+        extractCategoryId(value) === categoryResult.categoryId
+      )?.[0]
+  });
+  const description = descriptionResult.description;
 
   const errors = [];
 

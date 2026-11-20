@@ -1,0 +1,181 @@
+{
+  "checkedAt": "2026-11-17T12:05:43.530Z",
+  "reviewed": 36,
+  "correctedAndAccepted": [
+    {
+      "id": "3058",
+      "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+      "status": "SOLDOUT",
+      "stock": 0
+    },
+    {
+      "id": "3905",
+      "name": "Biphase Lipo alcoolique",
+      "status": "SOLDOUT",
+      "stock": 0
+    },
+    {
+      "id": "5873",
+      "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+      "status": "PUBLISHED",
+      "stock": 2
+    },
+    {
+      "id": "16152",
+      "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+      "status": "SOLDOUT",
+      "stock": 0
+    },
+    {
+      "id": "16180",
+      "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+      "status": "SOLDOUT",
+      "stock": 0
+    }
+  ],
+  "correctedDescriptionStillRejected": [
+    "14916",
+    "14932",
+    "15011",
+    "15057"
+  ],
+  "remainingCategoryErrors": [
+    "15149"
+  ],
+  "skipped": [
+    {
+      "externalId": "4614",
+      "decision": "policy-rejection-no-supported-alternative",
+      "status": "PENDING"
+    },
+    {
+      "externalId": "4943",
+      "decision": "policy-rejection-no-supported-alternative",
+      "status": "PENDING"
+    },
+    {
+      "externalId": "5014",
+      "decision": "policy-rejection-no-supported-alternative",
+      "status": "PENDING"
+    },
+    {
+      "externalId": "4616",
+      "decision": "policy-rejection-no-supported-alternative",
+      "status": "PENDING"
+    },
+    {
+      "externalId": "2027",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "2303",
+      "decision": "canonical-offer-already-available",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "4490",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "4080",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "4074",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "4003",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "4000",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3998",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3994",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "3487",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3424",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3415",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3405",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "3350",
+      "decision": "canonical-offer-already-available",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "2044",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "2015",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "1794",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "1253",
+      "decision": "canonical-offer-already-available",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "1304",
+      "decision": "canonical-offer-already-available",
+      "status": "REJECTED"
+    },
+    {
+      "externalId": "1280",
+      "decision": "canonical-offer-already-available",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3918",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    },
+    {
+      "externalId": "3918",
+      "decision": "closed-offer-no-reopening",
+      "status": "CLOSED"
+    }
+  ],
+  "sources": [
+    "https://seboradin.pl/seboradin-sport-2w1",
+    "https://pl.caudalie.com/marka/ingredients-and-patents/grape-water"
+  ]
+}

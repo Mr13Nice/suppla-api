@@ -1,0 +1,222 @@
+[
+  {
+    "externalId": "3058",
+    "product": {
+      "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+      "description": "Marka: Seboradin. Kategoria produktu: Uroda > Pielęgnacja > Pielęgnacja włosów > Szampony. Kod EAN: 5902751581829. SKU produktu: 5902751581829. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Seboradin",
+      "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+      "sku": "5902751581829",
+      "ean": "5902751581829"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 29.22,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "3905",
+    "product": {
+      "name": "Biphase Lipo alcoolique",
+      "description": "Bioderma Biphase Lipo alcoolique to dwufazowa pielęgnacja dłoni o działaniu dezynfekującym i uzupełniającym lipidy w naskórku. Kosmetyk kompensuje wysuszające działanie alkoholu dostarczając skórze niezbędnych lipidów do odbudowy filmu hydrolipidowego i cementu międzykomórkowego. Skóra jest natychmiast odżywiona w 95% 4 i zatrzymuje więcej wody, aby zachować jej barierę ochronną. Biphase Lipo alcoolique to alternatywa dla tradycyjnych środków do dezynfekcji rąk. Oprócz działania biobójczego również dba o skórę, przez uzupełnianie warstwy lipidowej. Produkt zawiera 2 fazy. Niebieska faza alkoholowa (90% płynu) odpowiada za eliminacji drobnoustrojów. Natomiast żółta faza, czyli lipidowa (10% płynu) zawiera olej shea i skwalan, które pomagają uzupełniać film hydrolipidowym. Biphase Lipo Alcoolique jest przeznaczony dla całej rodziny, w tym dzieci powyżej 3-ciego roku życia. Płyn jest odpowiedni dla każdego rodzaju skóry, a powstał z myślą o sytuacjach kiedy nie można umyć rąk wodą z mydłem, by usunąć z nich drobnoustroje.",
+      "brand": "Biphase",
+      "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+      "sku": "3701129804513",
+      "ean": "3701129804513"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 74.79,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "5873",
+    "product": {
+      "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+      "description": "Marka: Bepanthen. Kategoria produktu: Dla dzieci > Zdrowie i higiena dziecka > Kosmetyki dla dzieci > Kremy na odparzenia. Kod EAN: 5908229301715. SKU produktu: 5908229301715. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Bepanthen",
+      "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+      "sku": "5908229301715",
+      "ean": "5908229301715"
+    },
+    "stock": {
+      "quantity": 2,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 27.72,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "14916",
+    "product": {
+      "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+      "description": "Marka: Caudalie. Kategoria produktu: Uroda > Pielęgnacja > Pielęgnacja twarzy > Serum. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Caudalie",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "sku": "3522930004325",
+      "ean": "3522930004325"
+    },
+    "stock": {
+      "quantity": 17,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 148.59,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "14932",
+    "product": {
+      "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+      "description": "Marka: Caudalie. Kategoria produktu: Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Caudalie",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "sku": "3522930004356",
+      "ean": "3522930004356"
+    },
+    "stock": {
+      "quantity": 7,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 62.35,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "15011",
+    "product": {
+      "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+      "description": "Marka: Caudalie. Kategoria produktu: Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Caudalie",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "sku": "3522930004400",
+      "ean": "3522930004400"
+    },
+    "stock": {
+      "quantity": 8,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 62.35,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "15057",
+    "product": {
+      "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+      "description": "Marka: Caudalie. Kategoria produktu: Uroda > Pielęgnacja > Pielęgnacja twarzy > Maseczki. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Caudalie",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "sku": "3522930004349",
+      "ean": "3522930004349"
+    },
+    "stock": {
+      "quantity": 6,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 75.85,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "15149",
+    "product": {
+      "name": "Caudalie - Woda winogronowa",
+      "description": "Marka: Caudalie. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Caudalie",
+      "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "sku": "3522930003212",
+      "ean": "3522930003212"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 54.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "16152",
+    "product": {
+      "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+      "description": "Marka: Chusteczki. Kategoria produktu: Dla dzieci > Zdrowie i higiena dziecka > Pieluszki i chusteczki > Chusteczki nawilżane. Kod EAN: 5908288911795. SKU produktu: 5908288911795. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Chusteczki",
+      "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+      "sku": "5908288911795",
+      "ean": "5908288911795"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 5.49,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  },
+  {
+    "externalId": "16180",
+    "product": {
+      "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+      "description": "Marka: Chusteczki. Kategoria produktu: Dla dzieci > Zdrowie i higiena dziecka > Pieluszki i chusteczki > Chusteczki nawilżane. Kod EAN: 5908288911788. SKU produktu: 5908288911788. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Chusteczki",
+      "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+      "sku": "5908288911788",
+      "ean": "5908288911788"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 5.49,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+  }
+]

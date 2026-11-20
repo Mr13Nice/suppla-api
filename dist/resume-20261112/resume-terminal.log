@@ -1,0 +1,72 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261112123853
+Username: ZORDON\user
+RunAs User: ZORDON\user
+Configuration Name: 
+Machine: ZORDON (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoExit -ExecutionPolicy Bypass -File C:\Users\user\Documents\Suppla\suppla-api\dist\resume-20261112\resume.ps1
+Process ID: 2164
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is dist/resume-20261112/resume-terminal.log
+ETAP 1/3: Wznowienie synchronizacji - wysylka tylko roznic z InPost
+**********************
+Windows PowerShell transcript start
+Start time: 20261112125640
+Username: ZORDON\user
+RunAs User: ZORDON\user
+Configuration Name: 
+Machine: ZORDON (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -NoExit -ExecutionPolicy Bypass -File C:\Users\user\Documents\Suppla\suppla-api\dist\resume-20261112\resume.ps1
+Process ID: 17668
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is dist/resume-20261112/resume-terminal.log
+ETAP 1/3: Wznowienie synchronizacji - wysylka tylko roznic z InPost
+[1543/1555] PATCH externalId=17384, offerId=33afe02c-4144-4fe8-9a40-161f653bb41c, fields=product
+[1544/1555] PATCH externalId=17394, offerId=64819798-9f15-4900-961f-e304a3f1f433, fields=product
+[1545/1555] PATCH externalId=17400, offerId=f5beb8c7-415c-4f4b-8c5f-7df8f9a9215d, fields=product
+[1546/1555] PATCH externalId=17406, offerId=6df233ca-6b94-4723-ad99-496772bad7c2, fields=product
+[1547/1555] PATCH externalId=17412, offerId=2a07dfee-b8c1-42e1-94d4-e9eb6139b1a5, fields=product
+[1548/1555] PATCH externalId=17418, offerId=a1915117-4223-4be4-b463-c75e54b2e0bc, fields=product
+[1549/1555] PATCH externalId=17424, offerId=62992986-253d-440b-9ab6-a914650c44a7, fields=product
+[1550/1555] PATCH externalId=17430, offerId=2532d375-2222-443c-9bdb-f0b71f5e6e1e, fields=product
+[1551/1555] PATCH externalId=17436, offerId=bf7ece0d-726b-4d02-a093-090938cb828f, fields=product
+[1552/1555] PATCH externalId=17444, offerId=abeb8a4e-5dde-4a2a-aac6-7c94c15e88d3, fields=product
+[1553/1555] PATCH externalId=17450, offerId=41e3a822-5681-4961-b5f8-736eb2a802e9, fields=product
+[1554/1555] PATCH externalId=17456, offerId=eb3b0640-35e4-4938-b8ff-aafd6c5e96b7, fields=product
+[1555/1555] PATCH externalId=17462, offerId=e2626ea1-456b-48b8-84f3-75ce19801d57, fields=product
+
+Gotowe sync.
+Utworzone: 0
+Zaktualizowane PATCH: 1213
+Bez zmian: 188
+Dry-run create: 0
+Dry-run PATCH: 0
+Bledy: 25
+Raport: dist\send-sync-report.json
+Bledy/plan: dist\send-sync-errors.json
+ETAP 2/3: Przygotowanie rescue
+
+ETAP 3/3: Synchronizacja rescue
+
+Zakonczono przebieg aktualizacji. Wyniki i ewentualne bledy ofert w raportach dist/resume-20261112.
+**********************
+Windows PowerShell transcript end
+End time: 20261112134443
+**********************

@@ -1,0 +1,82 @@
+{
+  "3058": {
+    "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+    "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+    "oldCategory": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja włosów > Szampony",
+    "reason": "Mapa i typ produktu potwierdzony przez producenta"
+  },
+  "3905": {
+    "offerId": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+    "name": "Biphase Lipo alcoolique",
+    "oldCategory": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+    "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+    "categoryPath": "Zdrowie > Higiena osobista > Artykuły higieniczne > Żele antybakteryjne do rąk",
+    "reason": "Mapa: higiena i dezynfekcja rąk; opis produktu wskazuje dwufazowy preparat alkoholowy do rąk, nie balsam do ciała"
+  },
+  "5873": {
+    "offerId": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+    "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+    "oldCategory": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+    "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+    "categoryPath": "Dla dzieci > Zdrowie i higiena dziecka > Kosmetyki dla dzieci > Kremy na odparzenia",
+    "reason": "Alternatywny hint z dokładnie tym samym EAN"
+  },
+  "14916": {
+    "offerId": "e8cab518-2378-4994-9932-a42d1f029c79",
+    "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+    "oldCategory": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Serum",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie"
+  },
+  "14932": {
+    "offerId": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "oldCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie"
+  },
+  "15011": {
+    "offerId": "31f3194b-3e22-4151-808c-4b4379214cdc",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "oldCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie"
+  },
+  "15057": {
+    "offerId": "07021f7a-3b18-4872-b170-3f751939c7ac",
+    "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+    "oldCategory": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Maseczki",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie"
+  },
+  "15149": {
+    "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+    "name": "Caudalie - Woda winogronowa",
+    "oldCategory": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+    "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+    "categoryPath": "Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne",
+    "reason": "Mapa: odpowiednik w dermokosmetykach po odrzuceniu kategorii ogólnej"
+  },
+  "16152": {
+    "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+    "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+    "oldCategory": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+    "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+    "categoryPath": "Dla dzieci > Zdrowie i higiena dziecka > Pieluszki i chusteczki > Chusteczki nawilżane",
+    "reason": "Mapa: chusteczki dziecięce zamiast leków"
+  },
+  "16180": {
+    "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+    "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+    "oldCategory": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+    "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+    "categoryPath": "Dla dzieci > Zdrowie i higiena dziecka > Pieluszki i chusteczki > Chusteczki nawilżane",
+    "reason": "Mapa: chusteczki dziecięce zamiast leków"
+  }
+}

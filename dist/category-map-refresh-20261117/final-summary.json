@@ -1,0 +1,42 @@
+{
+  "completedAt": "2026-11-17T11:44:14.288Z",
+  "main": {
+    "offersInFile": 1563,
+    "existingItemsFetched": 2000,
+    "existingExternalIds": 1565,
+    "duplicateExternalIdsInInPost": 384,
+    "created": 0,
+    "patched": 1219,
+    "noChanges": 189,
+    "dryRunCreate": 0,
+    "dryRunPatch": 0,
+    "skippedExistingCreateOnly": 0,
+    "skippedTerminalDuplicates": 169,
+    "skippedNonCanonicalDuplicates": 392,
+    "skippedOnlyTerminalMatches": 129,
+    "inpostReferenceCategoryOverrides": 0,
+    "inpostCurrentCategoryPreserved": 0,
+    "postWriteValidationErrors": 26,
+    "errors": 26
+  },
+  "rescue": {
+    "offersInFile": 7,
+    "existingItemsFetched": 2000,
+    "existingExternalIds": 1565,
+    "duplicateExternalIdsInInPost": 384,
+    "created": 0,
+    "patched": 6,
+    "noChanges": 0,
+    "dryRunCreate": 0,
+    "dryRunPatch": 0,
+    "skippedExistingCreateOnly": 0,
+    "skippedTerminalDuplicates": 0,
+    "skippedNonCanonicalDuplicates": 1,
+    "skippedOnlyTerminalMatches": 0,
+    "inpostReferenceCategoryOverrides": 0,
+    "inpostCurrentCategoryPreserved": 0,
+    "postWriteValidationErrors": 1,
+    "errors": 1
+  },
+  "remainingErrors": 20
+}

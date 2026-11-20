@@ -37,7 +37,7 @@
     "generationErrorsFile": "dist\\csv-generation-errors.json",
     "syncErrorsFile": "dist\\send-sync-errors.json",
     "rejectedHintProducts": 0,
-    "syncCategoryIncorrectProducts": 14
+    "syncCategoryIncorrectProducts": 12
   },
   "categoryTree": {
     "totalCategories": 9155,
@@ -46,16 +46,16 @@
   },
   "totals": {
     "csvRows": 2143,
-    "variationRows": 10,
-    "variationParentRowsResolved": 10,
+    "variationRows": 5,
+    "variationParentRowsResolved": 5,
     "variationParentRowsMissing": 0,
-    "variationOffersGenerated": 7,
-    "variationRowsSkipped": 3,
+    "variationOffersGenerated": 5,
+    "variationRowsSkipped": 0,
     "variableParentRowsSkipped": 0,
-    "rescueCandidates": 14,
-    "rescueSkippedSameRejectedCategory": 6,
+    "rescueCandidates": 12,
+    "rescueSkippedSameRejectedCategory": 4,
     "offersToCreate": 8,
-    "skippedProducts": 6,
+    "skippedProducts": 4,
     "blockingSkippedProducts": 0,
     "productsWithoutImages": 0,
     "generatedDescriptions": 8,

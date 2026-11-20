@@ -9,6 +9,7 @@ const API_URL = nonFlagArgs[2] || "http://127.0.0.1:3000/api/inpost/offers";
 
 const SYNC_MODE = process.argv.includes("--sync");
 const DRY_RUN = process.argv.includes("--dry-run");
+const RESUME = process.argv.includes("--resume");
 const PATCH_ONLY = process.argv.includes("--patch-only");
 const CREATE_ONLY = process.argv.includes("--create-only");
 const PRESERVE_EXISTING_CATEGORY =
@@ -68,7 +69,20 @@ function readJson(filePath, fallback = null) {
 
 function writeJson(filePath, data) {
   ensureDir(path.dirname(filePath));
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 2), "utf8");
+  const temporaryPath = `${filePath}.${process.pid}.tmp`;
+  fs.writeFileSync(temporaryPath, JSON.stringify(data, null, 2), "utf8");
+  for (let attempt = 0; ; attempt++) {
+    try {
+      fs.renameSync(temporaryPath, filePath);
+      return;
+    } catch (error) {
+      if (!["EPERM", "EACCES", "EBUSY"].includes(error.code) || attempt >= 20) {
+        throw error;
+      }
+      // Windows can briefly lock the destination while another program reads it.
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 250);
+    }
+  }
 }
 
 function normalizeText(value) {
@@ -1103,11 +1117,21 @@ async function main() {
       map: existingOffersByExternalId,
       duplicates
     } = buildExistingOffersByExternalId(existingItems);
-    const syncResults = [];
+    const previous = RESUME ? readJson(syncReportPath, {}) : {};
+    if (RESUME && previous.inputFile &&
+        (previous.inputFile !== INPUT_FILE || previous.dryRun !== DRY_RUN)) {
+      throw new Error("Raport wznowienia dotyczy innego pliku lub trybu.");
+    }
+    const previousResults = previous.results || [];
+    const failedIds = new Set(previousResults.filter(item => !item.ok).map(item => item.externalId));
+    const syncResults = previousResults.filter(item => !failedIds.has(item.externalId));
+    const completedIds = new Set(syncResults.map(item => item.externalId));
+    console.log(`Wznowienie: ${completedIds.size} zakonczonych ofert; pozostalo ${offers.filter(item => !completedIds.has(String(item.externalId || '').trim())).length}.`);
 
     for (let i = 0; i < offers.length; i++) {
       const originalOffer = offers[i];
       const externalId = String(originalOffer.externalId || "").trim();
+      if (completedIds.has(externalId)) continue;
 
       try {
         const offerResults = await syncOffer(
@@ -1135,6 +1159,12 @@ async function main() {
           }
         }
       } catch (error) {
+        if (["ECONNREFUSED", "ECONNRESET", "ECONNABORTED", "ETIMEDOUT", "EAI_AGAIN", "ENOTFOUND", "ERR_NETWORK"].includes(error.code) || error.response?.status === 429 || error.response?.status >= 500) {
+          console.log(`Przerwa polaczenia dla ${externalId}; ponowienie tej samej oferty za 15 sekund.`);
+          await sleep(15000);
+          i--;
+          continue;
+        }
         const errorData = error.response?.data || error.message;
 
         syncResults.push({
@@ -1285,6 +1315,7 @@ async function main() {
 }
 
 main().catch((error) => {
+  process.exitCode = 1;
   console.error("Błąd skryptu:");
   console.error(error.message);
 });

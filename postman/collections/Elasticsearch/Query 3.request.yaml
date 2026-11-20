@@ -1,0 +1,113 @@
+$kind: http-request
+url: http://10.8.251.17:9200/ps_cll_products_1_1_v1791813701/_search
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "from": 0,
+      "size": 20,
+      "track_total_hits": true,
+      "_source": [
+        "id_product",
+        "name",
+        "categories",
+        "description_short",
+        "reference",
+        "ean13",
+        "active",
+        "visibility",
+        "available",
+        "quantity"
+      ],
+      "sort": [
+        {
+          "_script": {
+            "type": "number",
+            "script": {
+              "lang": "painless",
+              "source": "doc['quantity'].size() != 0 && doc['quantity'].value >= 1 ? 1 : 0"
+            },
+            "order": "desc"
+          }
+        },
+        {
+          "_score": {
+            "order": "desc"
+          }
+        },
+        {
+          "id": {
+            "order": "asc"
+          }
+        }
+      ],
+      "query": {
+        "bool": {
+          "filter": [
+            {
+              "term": {
+                "active": true
+              }
+            }
+          ],
+          "must": [
+            {
+              "dis_max": {
+                "tie_breaker": 0,
+                "queries": [
+                  {
+                    "multi_match": {
+                      "query": "{{search_text}}",
+                      "type": "best_fields",
+                      "fields": [
+                        "name^8",
+                        "categories^5",
+                        "description_short^2",
+                        "description"
+                      ],
+                      "operator": "and",
+                      "boost": 3
+                    }
+                  },
+                  {
+                    "multi_match": {
+                      "query": "{{search_text}}",
+                      "type": "best_fields",
+                      "fields": [
+                        "name^8",
+                        "categories^5",
+                        "description_short^2",
+                        "description"
+                      ],
+                      "operator": "and",
+                      "fuzziness": "AUTO",
+                      "prefix_length": 2,
+                      "max_expansions": 25,
+                      "fuzzy_transpositions": true
+                    }
+                  },
+                  {
+                    "match": {
+                      "name": {
+                        "query": "{{search_text}}",
+                        "analyzer": "cll_search_joined",
+                        "operator": "or",
+                        "minimum_should_match": 1,
+                        "boost": 4
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+auth:
+  type: basic
+  credentials:
+    username: medkon
+    password: avXit8rvJXA7VNhzvBTHVrji
+order: 1778675129039

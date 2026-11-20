@@ -1,0 +1,147 @@
+[
+  {
+    "externalId": "3058",
+    "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+    "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+    "status": "SOLDOUT",
+    "stock": 0,
+    "metadata": {
+      "validationErrors": []
+    },
+    "description": "Marka: Seboradin. Kategoria produktu: Dermokosmetyki &gt; do Włosów &gt; Szampony do włosów. Kod EAN: 5902751581829. SKU produktu: 5902751581829. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "3905",
+    "name": "Biphase Lipo alcoolique",
+    "offerId": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+    "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+    "status": "SOLDOUT",
+    "stock": 0,
+    "metadata": {
+      "validationErrors": []
+    },
+    "description": "Bioderma Biphase Lipo alcoolique to dwufazowa pielęgnacja dłoni o działaniu dezynfekującym i uzupełniającym lipidy w naskórku. Kosmetyk kompensuje wysuszające działanie alkoholu dostarczając skórze niezbędnych lipidów do odbudowy filmu hydrolipidowego i cementu międzykomórkowego. Skóra jest natychmiast odżywiona w 95% 4 i zatrzymuje więcej wody, aby zachować jej barierę ochronną. Biphase Lipo alcoolique to alternatywa dla tradycyjnych środków do dezynfekcji rąk. Oprócz działania biobójczego również dba o skórę, przez uzupełnianie warstwy lipidowej. Produkt zawiera 2 fazy. Niebieska faza alkoholowa (90% płynu) odpowiada za eliminacji drobnoustrojów. Natomiast żółta faza, czyli lipidowa (10% płynu) zawiera olej shea i skwalan, które pomagają uzupełniać film hydrolipidowym. Biphase Lipo Alcoolique jest przeznaczony dla całej rodziny, w tym dzieci powyżej 3-ciego roku życia. Płyn jest odpowiedni dla każdego rodzaju skóry, a powstał z myślą o sytuacjach kiedy nie można umyć rąk wodą z mydłem, by usunąć z nich drobnoustroje."
+  },
+  {
+    "externalId": "5873",
+    "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+    "offerId": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+    "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+    "status": "PUBLISHED",
+    "stock": 2,
+    "metadata": {
+      "validationErrors": []
+    },
+    "description": "Marka: Bepanthen. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908229301715. SKU produktu: 5908229301715. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "14916",
+    "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+    "offerId": "e8cab518-2378-4994-9932-a42d1f029c79",
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "status": "REJECTED",
+    "stock": 17,
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Serum rozjaśniające przebarwienia”, a opis podaje kategorię „Balsamy do paznokci”."
+        }
+      ]
+    },
+    "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Serum. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "14932",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "offerId": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "status": "REJECTED",
+    "stock": 7,
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis przypisuje produkt do kategorii „Balsamy do paznokci” — sprzeczność co do rodzaju produktu."
+        }
+      ]
+    },
+    "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "15011",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "offerId": "31f3194b-3e22-4151-808c-4b4379214cdc",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "status": "REJECTED",
+    "stock": 8,
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis podaje kategorię „Balsamy do paznokci”."
+        }
+      ]
+    },
+    "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "15057",
+    "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+    "offerId": "07021f7a-3b18-4872-b170-3f751939c7ac",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "status": "REJECTED",
+    "stock": 6,
+    "metadata": {
+      "validationErrors": [],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Maseczka detoksykująca”, a opis podaje kategorię „Balsamy do paznokci” — różne rodzaje produktu."
+        }
+      ]
+    },
+    "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "15149",
+    "name": "Caudalie - Woda winogronowa",
+    "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+    "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+    "status": "PENDING",
+    "stock": 0,
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne' jest nieprawidłowa."
+        }
+      ]
+    },
+    "description": "Marka: Caudalie. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do twarzy &gt; Toniki, hydrolaty, wody termalne. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "16152",
+    "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+    "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+    "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+    "status": "SOLDOUT",
+    "stock": 0,
+    "metadata": {
+      "validationErrors": []
+    },
+    "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908288911795. SKU produktu: 5908288911795. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  },
+  {
+    "externalId": "16180",
+    "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+    "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+    "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+    "status": "SOLDOUT",
+    "stock": 0,
+    "metadata": {
+      "validationErrors": []
+    },
+    "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908288911788. SKU produktu: 5908288911788. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce."
+  }
+]

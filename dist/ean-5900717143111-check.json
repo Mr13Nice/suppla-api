@@ -1,0 +1,94 @@
+[
+  {
+    "metadata": {
+      "validationErrors": []
+    },
+    "offer": {
+      "id": "e6b3aa9e-145e-457f-86c2-560b617f4868",
+      "status": "PUBLISHED",
+      "externalId": "2127",
+      "product": {
+        "name": "X X-Rays-Liposubtilium Krem łagodząco-regenerujący",
+        "description": "Marka: X. Kategoria produktu: Dermokosmetyki &gt; do Twarzy. Kod EAN: 5900717143111. SKU produktu: 5900717143111. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "X",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "attributes": [],
+        "sku": "5900717143111",
+        "ean": "5900717143111",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 46.64,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 46.64,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-25T13:23:54.620Z",
+      "updatedAt": "2026-10-29T14:12:13.460Z"
+    }
+  },
+  {
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "OFFER_UNIQUENESS",
+          "validationMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ],
+      "rejectionReasons": [
+        {
+          "reasonMessage": "Oferta o podanych identyfikatorach jest już wystawiona w Twoim sklepie. Jeśli chcesz ją znaleźć, odszukaj produkt o podanej kombinacji EAN/(kod producenta + marka), id, SKU."
+        }
+      ]
+    },
+    "offer": {
+      "id": "303e8817-f81b-4ade-ba4c-04c52ab85b65",
+      "status": "REJECTED",
+      "externalId": "2127",
+      "product": {
+        "name": "X X-Rays-Liposubtilium Krem łagodząco-regenerujący",
+        "description": "Marka: X. Kategoria produktu: Dermokosmetyki &gt; do Twarzy. Kod EAN: 5900717143111. SKU produktu: 5900717143111. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "X",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "attributes": [],
+        "sku": "5900717143111",
+        "ean": "5900717143111",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 1,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 46.64,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 46.64,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:48:55.525Z",
+      "updatedAt": "2026-10-09T02:34:44.137Z"
+    }
+  }
+]

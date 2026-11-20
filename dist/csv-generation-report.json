@@ -45,25 +45,25 @@
     "variationRows": 376,
     "variationParentRowsResolved": 374,
     "variationParentRowsMissing": 2,
-    "variationOffersGenerated": 298,
-    "variationRowsSkipped": 78,
+    "variationOffersGenerated": 299,
+    "variationRowsSkipped": 77,
     "variableParentRowsSkipped": 169,
     "rescueCandidates": 0,
     "rescueSkippedSameRejectedCategory": 0,
-    "offersToCreate": 1552,
-    "skippedProducts": 591,
-    "blockingSkippedProducts": 408,
+    "offersToCreate": 1563,
+    "skippedProducts": 580,
+    "blockingSkippedProducts": 397,
     "productsWithoutImages": 21,
     "generatedDescriptions": 1670,
     "unresolvedCategories": 0,
     "rejectedCategoryHints": 0,
-    "hintCategoryWarnings": 4,
+    "hintCategoryWarnings": 2,
     "duplicateExternalIdsInCsv": 0,
-    "existingInPostSkipped": 1551,
-    "existingInPostIncludedInOutput": 1551,
+    "existingInPostSkipped": 1563,
+    "existingInPostIncludedInOutput": 1563,
     "inpostReferenceCategoryOverrides": 0,
     "inpostCurrentCategoryPreserved": 0,
-    "existingInPostItemsFetched": 1988,
+    "existingInPostItemsFetched": 2000,
     "existingDuplicateExternalIdGroups": 384,
     "existingDuplicateCleanupPlanned": 435,
     "duplicateCleanupSuccess": 0,
@@ -71,14 +71,14 @@
   },
   "categoryResolution": {
     "byMethod": {
-      "inpost-hint-ean": 1527,
-      "override-exact": 410,
-      "override-product-external-id": 17,
-      "inpost-hint-ean-with-local-warning": 4
+      "inpost-hint-ean": 1644,
+      "override-exact": 286,
+      "override-product-external-id": 26,
+      "inpost-hint-ean-with-local-warning": 2
     },
     "rejectedHintReasons": {},
     "hintWarningReasons": {
-      "hint-category-is-not-leaf": 4
+      "hint-category-is-not-leaf": 2
     }
   }
 }

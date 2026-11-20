@@ -1,0 +1,1455 @@
+{
+  "summary": {
+    "csvRows": 179,
+    "variationRows": 4,
+    "variationParentRowsResolved": 4,
+    "variationParentRowsMissing": 0,
+    "variationOffersGenerated": 4,
+    "variationRowsSkipped": 0,
+    "variableParentRowsSkipped": 169,
+    "rescueCandidates": 0,
+    "rescueSkippedSameRejectedCategory": 0,
+    "offersToCreate": 10,
+    "skippedProducts": 169,
+    "blockingSkippedProducts": 0,
+    "productsWithoutImages": 0,
+    "generatedDescriptions": 9,
+    "unresolvedCategories": 0,
+    "rejectedCategoryHints": 0,
+    "hintCategoryWarnings": 0,
+    "duplicateExternalIdsInCsv": 0,
+    "existingInPostSkipped": 0,
+    "existingInPostIncludedInOutput": 0,
+    "inpostReferenceCategoryOverrides": 0,
+    "inpostCurrentCategoryPreserved": 0,
+    "existingInPostItemsFetched": 0,
+    "existingDuplicateExternalIdGroups": 0,
+    "existingDuplicateCleanupPlanned": 0,
+    "duplicateCleanupSuccess": 0,
+    "duplicateCleanupErrors": 0
+  },
+  "skippedProducts": [
+    {
+      "externalId": "271",
+      "name": "Dermocare - Szampon nawilżający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "272",
+      "name": "Mustela Bebe Enfant Liniment",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2185",
+      "name": "H H-Sebopurin Specjalistyczny szampon normalizujący",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2359",
+      "name": "E Emotopic Emulsja do kąpieli MED+",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2459",
+      "name": "E Emotopic Balsam nawilżająco-natłuszczający MED+",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2503",
+      "name": "Mustela Skóra Normalna Woda oczyszczająca bez spłukiwania",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2538",
+      "name": "Mustela Skóra Normalna Delikatny żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2555",
+      "name": "Mustela Hydra Bébé Mleczko do ciała z organicznym awokado",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2573",
+      "name": "Mustela Skóra Normlana Płyn \"Bąbelkowa Kąpiel\" z organicznym awokado",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2579",
+      "name": "Mustela Skóra Normalna Delikatny szampon",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2586",
+      "name": "Stelatopia+ Krem uzupełniajacy lipidy",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2597",
+      "name": "Stelatopia Balsam emolient",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2613",
+      "name": "Stelatopia Krem emolient",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2621",
+      "name": "Mustela Krem do przewijania 123",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2631",
+      "name": "Mustela Maternite Krem na rozstępy",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2640",
+      "name": "Zestaw Maternite Krem na rozstępy + Maternite Olejek na rozstępy",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2652",
+      "name": "Normance Antybakteryjny żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2663",
+      "name": "Dermedic Linum Emolient Baby Kremowy żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2685",
+      "name": "Cleanance Hydra Oczyszczający krem łagodzący",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2695",
+      "name": "Cleanance Żel oczyszczający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2702",
+      "name": "Cold Cream Krem",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2716",
+      "name": "XeraCalm A.D Balsam uzupełniający lipidy",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2724",
+      "name": "XeraCalm A.D Krem uzupełniający lipidy",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2730",
+      "name": "XeraCalm Nutrition Mleczko nawilżające",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2740",
+      "name": "XeraCalm A.D Nutrition Balsam nawilżający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2852",
+      "name": "Sebium Gel Moussant Antybakteryjny żel do mycia twarzy cera mieszana i trądzikowa",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2896",
+      "name": "Atoderm Intensive Gel moussant Żel oczyszczający, redukujący swędzenie do skóry bardzo suchej, atopowej i podrażnionej",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2898",
+      "name": "Atoderm Gel Douche Żel pod prysznic i do kąpieli",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2903",
+      "name": "Atoderm Creme Ultra Odżywczy i ochronny krem do ciała skóra normalna i sucha",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2929",
+      "name": "Wax Tricho Maska przyspieszająca wzrost włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2931",
+      "name": "Atoderm Intensive Baume kojący balsam emolientowy, skóra sucha i atopowa, od urodzenia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2953",
+      "name": "Wax Henna Daily Mist Odżywka do włosów jasnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2959",
+      "name": "Wax NaturClassic Blonda Maska regenerująca do włosów jasnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2973",
+      "name": "Wax Henna Daily Mist Odżywka do włosów ciemnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "2980",
+      "name": "Wax Henna NaturClassic Maska do włosów ciemnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3001",
+      "name": "Wax Aloes NaturClassic Maska do włosów cienkich",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3019",
+      "name": "Wax Kamilla ColourCare Maska do włosów farbowanych jasnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3026",
+      "name": "Wax Arabica ColourCare Maska regenerująca do włosów farbowanych ciemnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3039",
+      "name": "Wax Hermiona ColourCare Maska odbudowująca do włosów farbowanych i zniszczonych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3040",
+      "name": "Sensibio Gel Moussant Łagodzący żel micelarny do mycia twarzy skóra wrażliwa i nadwrażliwa",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3055",
+      "name": "Seboradin Women Sport - Szampon i Żel 2 w 1",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3089",
+      "name": "Seboradin Oily Hair - Szampon do mycia włosów przetłuszczających się i skłonnych do wypadania",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3101",
+      "name": "Seboradin Revitalizing - Szampon do włosów suchych i zniszczonych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3115",
+      "name": "Seboradin Forte - Szampon przeciw wypadaniu włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3120",
+      "name": "Seboradin FitoCell - Szampon z roślinnymi komórkami macierzystymi",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3122",
+      "name": "Seboradin Men - Szampon przeciw wypadaniu włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3155",
+      "name": "Seboradin Forte - Balsam przeciw wypadaniu włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3160",
+      "name": "Sebium H2O Płyn micelarny do skóry tłustej, mieszanej, trądzikowej",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3169",
+      "name": "Atoderm Huile de Douche Ultra-odżywczy olejek pod prysznic",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3178",
+      "name": "Hydrabio H2O Nawilżający płyn micelarny do demakijażu skóra odwodniona",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3206",
+      "name": "Seboradin Men - Lotion przeciw wypadaniu włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3208",
+      "name": "Seboradin Oily Hair - Ampułki kuracja wzmacniająca i regenerująca włosy",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3225",
+      "name": "Seboradin Forte - Ampułki przeciw wypadaniu włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3227",
+      "name": "Node Fluide Szampon do częstego stosowania wszystkie rodzaje włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3230",
+      "name": "Seboradin FitoCell - Serum z komórkami macierzystymi",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3240",
+      "name": "CeraVe Oczyszczający żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3248",
+      "name": "CeraVe SA Wygładzający żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3255",
+      "name": "CeraVe Emulsja nawilżająca do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3262",
+      "name": "CeraVe Olejek nawilżający do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3288",
+      "name": "CeraVe Balsam nawilżający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3293",
+      "name": "CeraVe Regenerujący krem do rąk",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3299",
+      "name": "CeraVe Emulsja nawilżająca",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3326",
+      "name": "CeraVe SA Balsam wygładzający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3389",
+      "name": "Mediket Versi Żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3400",
+      "name": "Vitella Ictamo Krem gojący",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3409",
+      "name": "Cicaplast Baume B5+ Balsam kojąco-regenerujący",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3445",
+      "name": "Effaclar Żel oczyszczający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3460",
+      "name": "Effaclar H Iso-Biome Krem myjący przeciw niedoskonałościom",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3574",
+      "name": "Atoderm Crème de douche",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3586",
+      "name": "Atoderm SOS Spray",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3704",
+      "name": "Lipikar AP+ Olejek myjący uzupełniający poziom lipidów przeciw podrażnieniom skóry",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3711",
+      "name": "Lipikar Syndet AP+ Krem myjący uzupełniający poziom lipidów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3725",
+      "name": "Lipikar Lait Mleczko do ciała uzupełniające poziom lipidów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3735",
+      "name": "Lipikar Gel Lavant Żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3746",
+      "name": "Ultra Płyn micelarny do skóry wrażliwej",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3952",
+      "name": "Koenzym Q10+E",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3957",
+      "name": "Koenzym Q10 100",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3966",
+      "name": "Omega-3 1000",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "3989",
+      "name": "Witamina B12",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4055",
+      "name": "Cynk organiczny + C",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4146",
+      "name": "D-Vitum forte 1000 j.m.",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4179",
+      "name": "D-Vitum forte 2000 j.m.",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4190",
+      "name": "D-Vitum forte Max 4000 j.m.",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4199",
+      "name": "D-Vitum forte 2000 j.m. K2",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4206",
+      "name": "D-Vitum forte Max 4000 j.m. K2",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4225",
+      "name": "D-Vitum 400 j.m. dla dzieci",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4231",
+      "name": "D-Vitum 600 j.m. dla dzieci",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4236",
+      "name": "D-Vitum 800 j.m. dla dzieci",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4241",
+      "name": "D-Vitum 1000 j.m. dla dzieci",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4250",
+      "name": "Collaflex",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4308",
+      "name": "C-Vitum 1000mg",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4315",
+      "name": "Adek-Vitum",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4649",
+      "name": "Colostrum Genactiv",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4665",
+      "name": "Colostrum Genactiv Tabletki do ssania z maliną",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4694",
+      "name": "ZzzQuil Natura Żelki o smaku owoców leśnych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4711",
+      "name": "Nutrof Total",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4729",
+      "name": "Bodymax Plus",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4736",
+      "name": "Bodymax Vital 50+",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4741",
+      "name": "Bodymax Active",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4767",
+      "name": "Möller’s Forte z tranem",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4815",
+      "name": "Inofem",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4920",
+      "name": "Berimal Forte",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4928",
+      "name": "Maxi3Vena",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4934",
+      "name": "Venalex",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4941",
+      "name": "Detramax Plus",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4966",
+      "name": "Bilomag Plus",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "4991",
+      "name": "Cidrex plus",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5030",
+      "name": "Vitrum Osteo",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5036",
+      "name": "Vitrum D3 Forte",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5051",
+      "name": "Vitrum D3",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5056",
+      "name": "Arthron Complex",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5061",
+      "name": "Sanostol",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5094",
+      "name": "Grinovita Acerola",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5101",
+      "name": "Artresan Optima 1 a Day",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5522",
+      "name": "Solgar Włosy Skóra Paznokcie",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5682",
+      "name": "PotazeK",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5719",
+      "name": "Emolium Intensive Pro Balsam",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5741",
+      "name": "Dermocare Kremowy żel do mycia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5745",
+      "name": "Dermocare Emulsja do ciała",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5833",
+      "name": "Bioliq Krem naprawczy do skóry atopowej",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5885",
+      "name": "Equazen Kapsułki",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5897",
+      "name": "Equazen Kapsułki do żucia",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "5912",
+      "name": "Gal Tran",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6057",
+      "name": "Colostrum Genactiv Maseczka",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6519",
+      "name": "The Originals Flash Serum rozświetlające z efektem przeciw-zmęczeniowym",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6527",
+      "name": "The Originals Formula Nᵒ10 HD Color Touch Serum nawilżająco-ujędrniające SPF 30",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6539",
+      "name": "The Originals Proteos Hydra Plus Serum nawilżające z antyoksydantami",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6548",
+      "name": "The Originals Proteos Hydra Plus SP Serum nawilżające z antyoksydantami",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6564",
+      "name": "The Originals Proteos Liposome Serum nawilżające z antyoksydantami",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6808",
+      "name": "Eau Thermale Avène Cleanance - Żel oczyszczający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "6838",
+      "name": "Mustela Sun Bebe Enfant Mleczko do twarzy SPF 50+",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "9053",
+      "name": "Seboradin Revitalizing - Balsam do włosów suchych i zniszczonych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "9342",
+      "name": "Seboradin Forte - Lotion przeciw wypadaniu włosów",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "9626",
+      "name": "Caudalie Vinosun Protect - Regenerujące mleczko po opalaniu",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14544",
+      "name": "Klorane - Szampon z organiczną piwonią",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14560",
+      "name": "Klorane - Szampon z Organicznym Lnem",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14582",
+      "name": "Klorane - Szampon z mango",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14594",
+      "name": "Klorane - Szampon suchy z organiczną miętą nadwodną",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14605",
+      "name": "Klorane - Szampon z organicznym masłem Cupuacu",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14620",
+      "name": "Klorane - Szampon z organiczną pokrzywą",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14631",
+      "name": "Klorane - Szampon z organiczną miętą nadwodną",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14643",
+      "name": "Klorane - Szampon z chininą i organiczną szarotką",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14733",
+      "name": "Klorane - Szampon z owsem",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "14863",
+      "name": "Caudalie Vinoperfect - Skoncentrowana glikolowa esencja dodająca blasku",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15056",
+      "name": "Caudalie Vinoclean - Maseczka detoksykująca instant",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15176",
+      "name": "Caudalie Vinotherapist<sup>™</sup> - Balsam do ciała z kwasem hialuronowym",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15317",
+      "name": "Caudalie Thé des Vignes -Nawilżający balsam do ciała z kwasem hialuronowym",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15332",
+      "name": "Caudalie Thé des Vignes - Żel pod prysznic",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15468",
+      "name": "Caudalie Vinopure - Oczyszczający żel myjący",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15489",
+      "name": "Caudalie Vinopure - Tonik oczyszczający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15574",
+      "name": "Caudalie - Nawilżający odżywczy olejek pielęgnacyjny",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15607",
+      "name": "Caudalie Soleil des Vignes - Nawilżający olejek pielęgnacyjny",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15861",
+      "name": "Caudalie Thé des Vignes - Orzeźwiająca woda",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15903",
+      "name": "Caudalie - Woda rozświetlająca",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15965",
+      "name": "Caudalie Vinoclean - Olejek do demakijażu",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "15987",
+      "name": "Caudalie Vinoclean - Tonik nawilżający",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16013",
+      "name": "Caudalie Vinoclean - Migdałowe mleczko do demakijażu",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16037",
+      "name": "Caudalie Vinoclean - Plyn micelarny do demakijażu",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16060",
+      "name": "Caudalie Vinoclean - Pianka oczyszczająca",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16151",
+      "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16179",
+      "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16218",
+      "name": "Eau Thermale Avène - spray dla dzieci SPF 50+",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16284",
+      "name": "LibraMed",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16331",
+      "name": "Multilac - Synbiotyk w kapsułkach dla dorosłych",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16350",
+      "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16432",
+      "name": "Dicoflor® 3 - W kapsułkach",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16452",
+      "name": "Dicoflor® 6 - W kapsułkach",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16502",
+      "name": "ALLERGIKA®- Lipolotio Sensitive",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    },
+    {
+      "externalId": "16520",
+      "name": "ALLERGIKA® - Hydrolotio Sensitive",
+      "type": "variable",
+      "errors": [
+        "Pominięto produkt nadrzędny wariantów"
+      ]
+    }
+  ],
+  "blockingSkippedProducts": [],
+  "productsWithoutImages": [],
+  "generatedDescriptions": [
+    {
+      "externalId": "3058",
+      "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+      "originalLength": 0,
+      "finalLength": 240
+    },
+    {
+      "externalId": "5873",
+      "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+      "originalLength": 0,
+      "finalLength": 272
+    },
+    {
+      "externalId": "14916",
+      "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+      "originalLength": 0,
+      "finalLength": 236
+    },
+    {
+      "externalId": "14932",
+      "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+      "originalLength": 0,
+      "finalLength": 246
+    },
+    {
+      "externalId": "15011",
+      "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+      "originalLength": 0,
+      "finalLength": 246
+    },
+    {
+      "externalId": "15057",
+      "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+      "originalLength": 0,
+      "finalLength": 239
+    },
+    {
+      "externalId": "15149",
+      "name": "Caudalie - Woda winogronowa",
+      "originalLength": 0,
+      "finalLength": 274
+    },
+    {
+      "externalId": "16152",
+      "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+      "originalLength": 0,
+      "finalLength": 276
+    },
+    {
+      "externalId": "16180",
+      "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+      "originalLength": 0,
+      "finalLength": 276
+    }
+  ],
+  "unresolvedCategories": [],
+  "rejectedCategoryHints": [],
+  "hintCategoryWarnings": [],
+  "duplicateExternalIdsInCsv": [],
+  "existingInPostSkipped": [],
+  "inpostReferenceCategoryOverrides": [],
+  "inpostCurrentCategoryPreserved": [],
+  "rescueSkippedSameRejectedCategory": [],
+  "existingDuplicateGroups": [],
+  "existingDuplicatePlannedActions": [],
+  "existingOffersWithoutExternalId": [],
+  "duplicateCleanupResult": null
+}

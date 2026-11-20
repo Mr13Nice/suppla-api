@@ -1,16 +1,16 @@
 {
   "summary": {
     "csvRows": 2143,
-    "variationRows": 10,
-    "variationParentRowsResolved": 10,
+    "variationRows": 5,
+    "variationParentRowsResolved": 5,
     "variationParentRowsMissing": 0,
-    "variationOffersGenerated": 7,
-    "variationRowsSkipped": 3,
+    "variationOffersGenerated": 5,
+    "variationRowsSkipped": 0,
     "variableParentRowsSkipped": 0,
-    "rescueCandidates": 14,
-    "rescueSkippedSameRejectedCategory": 6,
+    "rescueCandidates": 12,
+    "rescueSkippedSameRejectedCategory": 4,
     "offersToCreate": 8,
-    "skippedProducts": 6,
+    "skippedProducts": 4,
     "blockingSkippedProducts": 0,
     "productsWithoutImages": 0,
     "generatedDescriptions": 8,
@@ -30,41 +30,41 @@
   },
   "skippedProducts": [
     {
-      "externalId": "3058",
-      "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
-      "sku": "5902751581829",
-      "ean": "5902751581829",
-      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "externalId": "1718",
+      "name": "N Capilar-Tone Krem tonujący CC",
+      "sku": "5900717150812",
+      "ean": "5900717150812",
+      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
       "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > do Ciała > Żele i peeling do ciała",
+      "matchedWooCategory": "Dermokosmetyki > do Twarzy > Kremy pod oczy",
       "matchedInpostCategory": "direct-id",
       "rescueCandidate": {
-        "externalId": "3058",
+        "externalId": "1718",
         "sources": [
           {
             "type": "sync-category-incorrect",
-            "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+            "offerId": "79c0b694-4e15-438c-bf9a-464ead5a312f",
             "rejectedCategoryIds": [
-              "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+              "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
             ],
             "validationErrors": [
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
               },
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
               }
             ]
           }
         ],
         "rejectedCategoryIds": [
-          "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
         ],
         "rejectedHintCategoryIds": [],
         "rejectedSyncCategoryIds": [
-          "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
         ]
       },
       "errors": [
@@ -160,9 +160,9 @@
       "name": "Caudalie - Woda winogronowa",
       "sku": "3522930003212",
       "ean": "3522930003212",
-      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > do Ciała > Balsamy do paznokci",
+      "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "matchedBy": "override-product-external-id",
+      "matchedWooCategory": null,
       "matchedInpostCategory": "direct-id",
       "rescueCandidate": {
         "externalId": "15149",
@@ -171,110 +171,26 @@
             "type": "sync-category-incorrect",
             "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
             "rejectedCategoryIds": [
-              "be442cf4-be3f-5165-a596-78a9c49eaabd"
+              "853ab193-27c8-5fac-a5d7-5250066fe918"
             ],
             "validationErrors": [
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne' jest nieprawidłowa."
               },
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne' jest nieprawidłowa."
               }
             ]
           }
         ],
         "rejectedCategoryIds": [
-          "be442cf4-be3f-5165-a596-78a9c49eaabd"
+          "853ab193-27c8-5fac-a5d7-5250066fe918"
         ],
         "rejectedHintCategoryIds": [],
         "rejectedSyncCategoryIds": [
-          "be442cf4-be3f-5165-a596-78a9c49eaabd"
-        ]
-      },
-      "errors": [
-        "Rescue override wskazuje te sama kategorie, ktora byla juz odrzucona"
-      ]
-    },
-    {
-      "externalId": "16152",
-      "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
-      "sku": "5908288911795",
-      "ean": "5908288911795",
-      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > dla Dziecka",
-      "matchedInpostCategory": "direct-id",
-      "rescueCandidate": {
-        "externalId": "16152",
-        "sources": [
-          {
-            "type": "sync-category-incorrect",
-            "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
-            "rejectedCategoryIds": [
-              "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-            ],
-            "validationErrors": [
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              },
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              }
-            ]
-          }
-        ],
-        "rejectedCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-        ],
-        "rejectedHintCategoryIds": [],
-        "rejectedSyncCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-        ]
-      },
-      "errors": [
-        "Rescue override wskazuje te sama kategorie, ktora byla juz odrzucona"
-      ]
-    },
-    {
-      "externalId": "16180",
-      "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
-      "sku": "5908288911788",
-      "ean": "5908288911788",
-      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > dla Dziecka",
-      "matchedInpostCategory": "direct-id",
-      "rescueCandidate": {
-        "externalId": "16180",
-        "sources": [
-          {
-            "type": "sync-category-incorrect",
-            "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
-            "rejectedCategoryIds": [
-              "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-            ],
-            "validationErrors": [
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              },
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              }
-            ]
-          }
-        ],
-        "rejectedCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-        ],
-        "rejectedHintCategoryIds": [],
-        "rejectedSyncCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
+          "853ab193-27c8-5fac-a5d7-5250066fe918"
         ]
       },
       "errors": [
@@ -286,52 +202,52 @@
   "productsWithoutImages": [],
   "generatedDescriptions": [
     {
+      "externalId": "3405",
+      "name": "Vitella Zn Krem witaminowy",
+      "originalLength": 0,
+      "finalLength": 259
+    },
+    {
       "externalId": "4226",
       "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
       "originalLength": 0,
-      "finalLength": 254
-    },
-    {
-      "externalId": "4227",
-      "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
-      "originalLength": 0,
-      "finalLength": 254
+      "finalLength": 256
     },
     {
       "externalId": "4242",
       "name": "D-Vitum 1000 j.m. dla dzieci - 30szt",
       "originalLength": 0,
-      "finalLength": 254
+      "finalLength": 256
+    },
+    {
+      "externalId": "4614",
+      "name": "Immunomix Plus Kapsułki",
+      "originalLength": 0,
+      "finalLength": 253
     },
     {
       "externalId": "4943",
       "name": "Detramax Plus - 60szt",
       "originalLength": 0,
-      "finalLength": 237
-    },
-    {
-      "externalId": "5066",
-      "name": "Jasnum",
-      "originalLength": 0,
-      "finalLength": 240
+      "finalLength": 249
     },
     {
       "externalId": "5103",
       "name": "Artresan Optima 1 a Day - 36szt",
       "originalLength": 0,
-      "finalLength": 237
+      "finalLength": 265
     },
     {
-      "externalId": "16356",
-      "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 2x5ml",
+      "externalId": "5866",
+      "name": "Tisane Balsam do ust w sztyfcie",
       "originalLength": 0,
-      "finalLength": 256
+      "finalLength": 257
     },
     {
       "externalId": "16358",
       "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 5ml",
       "originalLength": 0,
-      "finalLength": 256
+      "finalLength": 250
     }
   ],
   "unresolvedCategories": [],
@@ -343,41 +259,41 @@
   "inpostCurrentCategoryPreserved": [],
   "rescueSkippedSameRejectedCategory": [
     {
-      "externalId": "3058",
-      "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
-      "sku": "5902751581829",
-      "ean": "5902751581829",
-      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "externalId": "1718",
+      "name": "N Capilar-Tone Krem tonujący CC",
+      "sku": "5900717150812",
+      "ean": "5900717150812",
+      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
       "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > do Ciała > Żele i peeling do ciała",
+      "matchedWooCategory": "Dermokosmetyki > do Twarzy > Kremy pod oczy",
       "matchedInpostCategory": "direct-id",
       "rescueCandidate": {
-        "externalId": "3058",
+        "externalId": "1718",
         "sources": [
           {
             "type": "sync-category-incorrect",
-            "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+            "offerId": "79c0b694-4e15-438c-bf9a-464ead5a312f",
             "rejectedCategoryIds": [
-              "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+              "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
             ],
             "validationErrors": [
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
               },
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
               }
             ]
           }
         ],
         "rejectedCategoryIds": [
-          "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
         ],
         "rejectedHintCategoryIds": [],
         "rejectedSyncCategoryIds": [
-          "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
         ]
       },
       "errors": [
@@ -473,9 +389,9 @@
       "name": "Caudalie - Woda winogronowa",
       "sku": "3522930003212",
       "ean": "3522930003212",
-      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > do Ciała > Balsamy do paznokci",
+      "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "matchedBy": "override-product-external-id",
+      "matchedWooCategory": null,
       "matchedInpostCategory": "direct-id",
       "rescueCandidate": {
         "externalId": "15149",
@@ -484,110 +400,26 @@
             "type": "sync-category-incorrect",
             "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
             "rejectedCategoryIds": [
-              "be442cf4-be3f-5165-a596-78a9c49eaabd"
+              "853ab193-27c8-5fac-a5d7-5250066fe918"
             ],
             "validationErrors": [
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne' jest nieprawidłowa."
               },
               {
                 "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne' jest nieprawidłowa."
               }
             ]
           }
         ],
         "rejectedCategoryIds": [
-          "be442cf4-be3f-5165-a596-78a9c49eaabd"
+          "853ab193-27c8-5fac-a5d7-5250066fe918"
         ],
         "rejectedHintCategoryIds": [],
         "rejectedSyncCategoryIds": [
-          "be442cf4-be3f-5165-a596-78a9c49eaabd"
-        ]
-      },
-      "errors": [
-        "Rescue override wskazuje te sama kategorie, ktora byla juz odrzucona"
-      ]
-    },
-    {
-      "externalId": "16152",
-      "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
-      "sku": "5908288911795",
-      "ean": "5908288911795",
-      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > dla Dziecka",
-      "matchedInpostCategory": "direct-id",
-      "rescueCandidate": {
-        "externalId": "16152",
-        "sources": [
-          {
-            "type": "sync-category-incorrect",
-            "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
-            "rejectedCategoryIds": [
-              "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-            ],
-            "validationErrors": [
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              },
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              }
-            ]
-          }
-        ],
-        "rejectedCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-        ],
-        "rejectedHintCategoryIds": [],
-        "rejectedSyncCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-        ]
-      },
-      "errors": [
-        "Rescue override wskazuje te sama kategorie, ktora byla juz odrzucona"
-      ]
-    },
-    {
-      "externalId": "16180",
-      "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
-      "sku": "5908288911788",
-      "ean": "5908288911788",
-      "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > dla Dziecka",
-      "matchedInpostCategory": "direct-id",
-      "rescueCandidate": {
-        "externalId": "16180",
-        "sources": [
-          {
-            "type": "sync-category-incorrect",
-            "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
-            "rejectedCategoryIds": [
-              "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-            ],
-            "validationErrors": [
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              },
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
-              }
-            ]
-          }
-        ],
-        "rejectedCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
-        ],
-        "rejectedHintCategoryIds": [],
-        "rejectedSyncCategoryIds": [
-          "e29fe84e-9555-5d4e-ab24-de8653b6c783"
+          "853ab193-27c8-5fac-a5d7-5250066fe918"
         ]
       },
       "errors": [

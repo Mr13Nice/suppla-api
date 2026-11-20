@@ -1,0 +1,1687 @@
+[
+  {
+    "externalId": "3058",
+    "offerId": "7770c481-4bcb-490a-b904-4bc22b04328c",
+    "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+    "oldCategory": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja włosów > Szampony",
+    "reason": "Mapa i typ produktu potwierdzony przez producenta",
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kąpiel i prysznic' jest nieprawidłowa."
+          }
+        ]
+      },
+      "offer": {
+        "id": "7770c481-4bcb-490a-b904-4bc22b04328c",
+        "status": "PENDING",
+        "externalId": "3058",
+        "product": {
+          "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+          "description": "Marka: Seboradin. Kategoria produktu: Dermokosmetyki &gt; do Włosów &gt; Szampony do włosów. Kod EAN: 5902751581829. SKU produktu: 5902751581829. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Seboradin",
+          "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+          "attributes": [],
+          "sku": "5902751581829",
+          "ean": "5902751581829",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 29.22,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 29.22,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:08:50.597Z",
+        "updatedAt": "2026-09-15T09:24:09.790Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+        "description": "Marka: Seboradin. Kategoria produktu: Dermokosmetyki > do Włosów > Szampony do włosów. Kod EAN: 5902751581829. SKU produktu: 5902751581829. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Seboradin",
+        "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+        "attributes": [],
+        "sku": "5902751581829",
+        "ean": "5902751581829",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "7770c481-4bcb-490a-b904-4bc22b04328c",
+        "status": "PENDING",
+        "product": {
+          "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+          "description": "Marka: Seboradin. Kategoria produktu: Dermokosmetyki > do Włosów > Szampony do włosów. Kod EAN: 5902751581829. SKU produktu: 5902751581829. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Seboradin",
+          "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "5902751581829",
+          "manufacturerProductNumber": null,
+          "ean": "5902751581829",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 29.22,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 29.22,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "3058",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-07-28T12:08:50.597Z",
+        "updatedAt": "2026-11-17T12:02:23.20473962Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "7770c481-4bcb-490a-b904-4bc22b04328c",
+        "status": "SOLDOUT",
+        "externalId": "3058",
+        "product": {
+          "name": "Seboradin Women Sport - Szampon i Żel 2 w 1 - 150ml",
+          "description": "Marka: Seboradin. Kategoria produktu: Dermokosmetyki &gt; do Włosów &gt; Szampony do włosów. Kod EAN: 5902751581829. SKU produktu: 5902751581829. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Seboradin",
+          "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
+          "attributes": [],
+          "sku": "5902751581829",
+          "ean": "5902751581829",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 29.22,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 29.22,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:08:50.597Z",
+        "updatedAt": "2026-11-17T12:02:24.082Z"
+      }
+    }
+  },
+  {
+    "externalId": "3905",
+    "offerId": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+    "name": "Biphase Lipo alcoolique",
+    "oldCategory": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+    "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+    "categoryPath": "Zdrowie > Higiena osobista > Artykuły higieniczne > Żele antybakteryjne do rąk",
+    "reason": "Mapa: higiena i dezynfekcja rąk; opis produktu wskazuje dwufazowy preparat alkoholowy do rąk, nie balsam do ciała",
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Balsamy, masła, kremy do ciała' jest nieprawidłowa."
+          }
+        ]
+      },
+      "offer": {
+        "id": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+        "status": "PENDING",
+        "externalId": "3905",
+        "product": {
+          "name": "Biphase Lipo alcoolique",
+          "description": "Bioderma Biphase Lipo alcoolique to dwufazowa pielęgnacja dłoni o działaniu dezynfekującym i uzupełniającym lipidy w naskórku. Kosmetyk kompensuje wysuszające działanie alkoholu dostarczając skórze niezbędnych lipidów do odbudowy filmu hydrolipidowego i cementu międzykomórkowego. Skóra jest natychmiast odżywiona w 95% 4 i zatrzymuje więcej wody, aby zachować jej barierę ochronną. Biphase Lipo alcoolique to alternatywa dla tradycyjnych środków do dezynfekcji rąk. Oprócz działania biobójczego również dba o skórę, przez uzupełnianie warstwy lipidowej. Produkt zawiera 2 fazy. Niebieska faza alkoholowa (90% płynu) odpowiada za eliminacji drobnoustrojów. Natomiast żółta faza, czyli lipidowa (10% płynu) zawiera olej shea i skwalan, które pomagają uzupełniać film hydrolipidowym. Biphase Lipo Alcoolique jest przeznaczony dla całej rodziny, w tym dzieci powyżej 3-ciego roku życia. Płyn jest odpowiedni dla każdego rodzaju skóry, a powstał z myślą o sytuacjach kiedy nie można umyć rąk wodą z mydłem, by usunąć z nich drobnoustroje.",
+          "brand": "Biphase",
+          "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+          "attributes": [],
+          "sku": "3701129804513",
+          "ean": "3701129804513",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-08-25T10:01:57.056Z",
+        "updatedAt": "2026-08-25T10:01:57.056Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Biphase Lipo alcoolique",
+        "description": "Bioderma Biphase Lipo alcoolique to dwufazowa pielęgnacja dłoni o działaniu dezynfekującym i uzupełniającym lipidy w naskórku. Kosmetyk kompensuje wysuszające działanie alkoholu dostarczając skórze niezbędnych lipidów do odbudowy filmu hydrolipidowego i cementu międzykomórkowego. Skóra jest natychmiast odżywiona w 95% 4 i zatrzymuje więcej wody, aby zachować jej barierę ochronną. Biphase Lipo alcoolique to alternatywa dla tradycyjnych środków do dezynfekcji rąk. Oprócz działania biobójczego również dba o skórę, przez uzupełnianie warstwy lipidowej. Produkt zawiera 2 fazy. Niebieska faza alkoholowa (90% płynu) odpowiada za eliminacji drobnoustrojów. Natomiast żółta faza, czyli lipidowa (10% płynu) zawiera olej shea i skwalan, które pomagają uzupełniać film hydrolipidowym. Biphase Lipo Alcoolique jest przeznaczony dla całej rodziny, w tym dzieci powyżej 3-ciego roku życia. Płyn jest odpowiedni dla każdego rodzaju skóry, a powstał z myślą o sytuacjach kiedy nie można umyć rąk wodą z mydłem, by usunąć z nich drobnoustroje.",
+        "brand": "Biphase",
+        "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+        "attributes": [],
+        "sku": "3701129804513",
+        "ean": "3701129804513",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+        "status": "PENDING",
+        "product": {
+          "name": "Biphase Lipo alcoolique",
+          "description": "Bioderma Biphase Lipo alcoolique to dwufazowa pielęgnacja dłoni o działaniu dezynfekującym i uzupełniającym lipidy w naskórku. Kosmetyk kompensuje wysuszające działanie alkoholu dostarczając skórze niezbędnych lipidów do odbudowy filmu hydrolipidowego i cementu międzykomórkowego. Skóra jest natychmiast odżywiona w 95% 4 i zatrzymuje więcej wody, aby zachować jej barierę ochronną. Biphase Lipo alcoolique to alternatywa dla tradycyjnych środków do dezynfekcji rąk. Oprócz działania biobójczego również dba o skórę, przez uzupełnianie warstwy lipidowej. Produkt zawiera 2 fazy. Niebieska faza alkoholowa (90% płynu) odpowiada za eliminacji drobnoustrojów. Natomiast żółta faza, czyli lipidowa (10% płynu) zawiera olej shea i skwalan, które pomagają uzupełniać film hydrolipidowym. Biphase Lipo Alcoolique jest przeznaczony dla całej rodziny, w tym dzieci powyżej 3-ciego roku życia. Płyn jest odpowiedni dla każdego rodzaju skóry, a powstał z myślą o sytuacjach kiedy nie można umyć rąk wodą z mydłem, by usunąć z nich drobnoustroje.",
+          "brand": "Biphase",
+          "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3701129804513",
+          "manufacturerProductNumber": null,
+          "ean": "3701129804513",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "3905",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-08-25T10:01:57.056Z",
+        "updatedAt": "2026-11-17T12:02:25.531301386Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "d6ef83e9-b56e-4f55-b9ff-4dd45038d108",
+        "status": "SOLDOUT",
+        "externalId": "3905",
+        "product": {
+          "name": "Biphase Lipo alcoolique",
+          "description": "Bioderma Biphase Lipo alcoolique to dwufazowa pielęgnacja dłoni o działaniu dezynfekującym i uzupełniającym lipidy w naskórku. Kosmetyk kompensuje wysuszające działanie alkoholu dostarczając skórze niezbędnych lipidów do odbudowy filmu hydrolipidowego i cementu międzykomórkowego. Skóra jest natychmiast odżywiona w 95% 4 i zatrzymuje więcej wody, aby zachować jej barierę ochronną. Biphase Lipo alcoolique to alternatywa dla tradycyjnych środków do dezynfekcji rąk. Oprócz działania biobójczego również dba o skórę, przez uzupełnianie warstwy lipidowej. Produkt zawiera 2 fazy. Niebieska faza alkoholowa (90% płynu) odpowiada za eliminacji drobnoustrojów. Natomiast żółta faza, czyli lipidowa (10% płynu) zawiera olej shea i skwalan, które pomagają uzupełniać film hydrolipidowym. Biphase Lipo Alcoolique jest przeznaczony dla całej rodziny, w tym dzieci powyżej 3-ciego roku życia. Płyn jest odpowiedni dla każdego rodzaju skóry, a powstał z myślą o sytuacjach kiedy nie można umyć rąk wodą z mydłem, by usunąć z nich drobnoustroje.",
+          "brand": "Biphase",
+          "categoryId": "70828333-47ce-5e18-b966-92e08037e403",
+          "attributes": [],
+          "sku": "3701129804513",
+          "ean": "3701129804513",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-08-25T10:01:57.056Z",
+        "updatedAt": "2026-11-17T12:02:27.149Z"
+      }
+    }
+  },
+  {
+    "externalId": "5873",
+    "offerId": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+    "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+    "oldCategory": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+    "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+    "categoryPath": "Dla dzieci > Zdrowie i higiena dziecka > Kosmetyki dla dzieci > Kremy na odparzenia",
+    "reason": "Alternatywny hint z dokładnie tym samym EAN",
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+        "status": "PENDING",
+        "externalId": "5873",
+        "product": {
+          "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+          "description": "Marka: Bepanthen. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908229301715. SKU produktu: 5908229301715. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Bepanthen",
+          "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+          "attributes": [],
+          "sku": "5908229301715",
+          "ean": "5908229301715",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 2,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 27.72,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 27.72,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:29:14.465Z",
+        "updatedAt": "2026-10-29T14:41:21.684Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+        "description": "Marka: Bepanthen. Kategoria produktu: Dermokosmetyki > dla Dziecka. Kod EAN: 5908229301715. SKU produktu: 5908229301715. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Bepanthen",
+        "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+        "attributes": [],
+        "sku": "5908229301715",
+        "ean": "5908229301715",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+        "status": "PENDING",
+        "product": {
+          "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+          "description": "Marka: Bepanthen. Kategoria produktu: Dermokosmetyki > dla Dziecka. Kod EAN: 5908229301715. SKU produktu: 5908229301715. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Bepanthen",
+          "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "5908229301715",
+          "manufacturerProductNumber": null,
+          "ean": "5908229301715",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 2,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 27.72,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 27.72,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "5873",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:29:14.465Z",
+        "updatedAt": "2026-11-17T12:02:27.811091268Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "1d59b1e7-ee53-4cd7-b867-4f9d83ec3a8c",
+        "status": "PUBLISHED",
+        "externalId": "5873",
+        "product": {
+          "name": "Bepanthen Baby Maść przeciw odparzeniom pieluszkowym",
+          "description": "Marka: Bepanthen. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908229301715. SKU produktu: 5908229301715. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Bepanthen",
+          "categoryId": "a9af4c99-7e14-5884-a731-55cb40b241ed",
+          "attributes": [],
+          "sku": "5908229301715",
+          "ean": "5908229301715",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 2,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 27.72,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 27.72,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:29:14.465Z",
+        "updatedAt": "2026-11-17T12:02:28.013Z"
+      }
+    }
+  },
+  {
+    "externalId": "14916",
+    "offerId": "e8cab518-2378-4994-9932-a42d1f029c79",
+    "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+    "oldCategory": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Serum",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Serum rozjaśniające przebarwienia”, a opis podaje kategorię „Balsamy do paznokci”."
+          }
+        ]
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "externalId": "14916",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3522930004325",
+          "ean": "3522930004325",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-10-18T16:03:16.746Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+        "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Caudalie",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "attributes": [],
+        "sku": "3522930004325",
+        "ean": "3522930004325",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004325",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004325",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "14916",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-11-17T12:02:30.320655463Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Serum rozjaśniające przebarwienia”, a opis podaje kategorię „Balsamy do paznokci”."
+          }
+        ]
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "externalId": "14916",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3522930004325",
+          "ean": "3522930004325",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-10-18T16:03:16.746Z"
+      }
+    }
+  },
+  {
+    "externalId": "14932",
+    "offerId": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "oldCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis przypisuje produkt do kategorii „Balsamy do paznokci” — sprzeczność co do rodzaju produktu."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "externalId": "14932",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004356",
+          "ean": "3522930004356",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:15.270Z",
+        "updatedAt": "2026-10-18T15:49:16.394Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+        "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Caudalie",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "attributes": [],
+        "sku": "3522930004356",
+        "ean": "3522930004356",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004356",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004356",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "14932",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:30:15.27Z",
+        "updatedAt": "2026-11-17T12:02:32.697816882Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis przypisuje produkt do kategorii „Balsamy do paznokci” — sprzeczność co do rodzaju produktu."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "externalId": "14932",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004356",
+          "ean": "3522930004356",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:15.270Z",
+        "updatedAt": "2026-10-18T15:49:16.394Z"
+      }
+    }
+  },
+  {
+    "externalId": "15011",
+    "offerId": "31f3194b-3e22-4151-808c-4b4379214cdc",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "oldCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Kremy do twarzy",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis podaje kategorię „Balsamy do paznokci”."
+          }
+        ]
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "externalId": "15011",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004400",
+          "ean": "3522930004400",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-10-18T15:38:22.898Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+        "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Caudalie",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "attributes": [],
+        "sku": "3522930004400",
+        "ean": "3522930004400",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004400",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004400",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "15011",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-11-17T12:02:35.091160864Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis podaje kategorię „Balsamy do paznokci”."
+          }
+        ]
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "externalId": "15011",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004400",
+          "ean": "3522930004400",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-10-18T15:38:22.898Z"
+      }
+    }
+  },
+  {
+    "externalId": "15057",
+    "offerId": "07021f7a-3b18-4872-b170-3f751939c7ac",
+    "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+    "oldCategory": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Maseczki",
+    "reason": "Hint potwierdza kategorię; naprawa sprzecznej kategorii w opisie",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Maseczka detoksykująca”, a opis podaje kategorię „Balsamy do paznokci” — różne rodzaje produktu."
+          }
+        ]
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "externalId": "15057",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "3522930004349",
+          "ean": "3522930004349",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-10-18T15:33:45.335Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+        "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Caudalie",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "attributes": [],
+        "sku": "3522930004349",
+        "ean": "3522930004349",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004349",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004349",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "15057",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-11-17T12:02:37.436929454Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Maseczka detoksykująca”, a opis podaje kategorię „Balsamy do paznokci” — różne rodzaje produktu."
+          }
+        ]
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "externalId": "15057",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "3522930004349",
+          "ean": "3522930004349",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-10-18T15:33:45.335Z"
+      }
+    }
+  },
+  {
+    "externalId": "15149",
+    "offerId": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+    "name": "Caudalie - Woda winogronowa",
+    "oldCategory": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+    "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df",
+    "categoryPath": "Uroda > Pielęgnacja > Pielęgnacja twarzy > Toniki, hydrolaty i wody termalne",
+    "reason": "Mapa: woda do twarzy zamiast kremu do rąk",
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp' jest nieprawidłowa."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+        "status": "PENDING",
+        "externalId": "15149",
+        "product": {
+          "name": "Caudalie - Woda winogronowa",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+          "attributes": [],
+          "sku": "3522930003212",
+          "ean": "3522930003212",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:37:20.356Z",
+        "updatedAt": "2026-09-15T09:54:49.206Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie - Woda winogronowa",
+        "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Caudalie",
+        "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df",
+        "attributes": [],
+        "sku": "3522930003212",
+        "ean": "3522930003212",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+        "status": "PENDING",
+        "product": {
+          "name": "Caudalie - Woda winogronowa",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki > do Ciała > Balsamy do paznokci. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930003212",
+          "manufacturerProductNumber": null,
+          "ean": "3522930003212",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "15149",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-06-08T14:37:20.356Z",
+        "updatedAt": "2026-11-17T12:02:39.7452744Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Uroda > Pielęgnacja > Pielęgnacja twarzy > Toniki, hydrolaty i wody termalne' jest nieprawidłowa."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+        "status": "PENDING",
+        "externalId": "15149",
+        "product": {
+          "name": "Caudalie - Woda winogronowa",
+          "description": "Marka: Caudalie. Kategoria produktu: Dermokosmetyki &gt; do Ciała &gt; Balsamy do paznokci. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df",
+          "attributes": [],
+          "sku": "3522930003212",
+          "ean": "3522930003212",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:37:20.356Z",
+        "updatedAt": "2026-11-17T12:02:40.236Z"
+      }
+    }
+  },
+  {
+    "externalId": "16152",
+    "offerId": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+    "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+    "oldCategory": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+    "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+    "categoryPath": "Dla dzieci > Zdrowie i higiena dziecka > Pieluszki i chusteczki > Chusteczki nawilżane",
+    "reason": "Mapa: chusteczki dziecięce zamiast leków",
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+        "status": "PENDING",
+        "externalId": "16152",
+        "product": {
+          "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+          "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908288911795. SKU produktu: 5908288911795. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Chusteczki",
+          "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+          "attributes": [],
+          "sku": "5908288911795",
+          "ean": "5908288911795",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:16:57.383Z",
+        "updatedAt": "2026-09-15T09:56:41.103Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+        "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki > dla Dziecka. Kod EAN: 5908288911795. SKU produktu: 5908288911795. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Chusteczki",
+        "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+        "attributes": [],
+        "sku": "5908288911795",
+        "ean": "5908288911795",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+        "status": "PENDING",
+        "product": {
+          "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+          "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki > dla Dziecka. Kod EAN: 5908288911795. SKU produktu: 5908288911795. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Chusteczki",
+          "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "5908288911795",
+          "manufacturerProductNumber": null,
+          "ean": "5908288911795",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "16152",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-07-28T12:16:57.383Z",
+        "updatedAt": "2026-11-17T12:02:42.075707834Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "a77d19a8-5e05-49b1-a568-5ce025b6d902",
+        "status": "SOLDOUT",
+        "externalId": "16152",
+        "product": {
+          "name": "Chusteczki H2O Wipes Kids Wet Wipes Lab4Baby - 24szt",
+          "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908288911795. SKU produktu: 5908288911795. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Chusteczki",
+          "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+          "attributes": [],
+          "sku": "5908288911795",
+          "ean": "5908288911795",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:16:57.383Z",
+        "updatedAt": "2026-11-17T12:02:43.128Z"
+      }
+    }
+  },
+  {
+    "externalId": "16180",
+    "offerId": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+    "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+    "oldCategory": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+    "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+    "categoryPath": "Dla dzieci > Zdrowie i higiena dziecka > Pieluszki i chusteczki > Chusteczki nawilżane",
+    "reason": "Mapa: chusteczki dziecięce zamiast leków",
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+        "status": "PENDING",
+        "externalId": "16180",
+        "product": {
+          "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+          "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908288911788. SKU produktu: 5908288911788. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Chusteczki",
+          "categoryId": "e29fe84e-9555-5d4e-ab24-de8653b6c783",
+          "attributes": [],
+          "sku": "5908288911788",
+          "ean": "5908288911788",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:17:01.902Z",
+        "updatedAt": "2026-09-15T09:56:45.624Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+        "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki > dla Dziecka. Kod EAN: 5908288911788. SKU produktu: 5908288911788. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Chusteczki",
+        "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+        "attributes": [],
+        "sku": "5908288911788",
+        "ean": "5908288911788",
+        "dimension": {}
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+        "status": "PENDING",
+        "product": {
+          "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+          "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki > dla Dziecka. Kod EAN: 5908288911788. SKU produktu: 5908288911788. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Chusteczki",
+          "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "5908288911788",
+          "manufacturerProductNumber": null,
+          "ean": "5908288911788",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "16180",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-07-28T12:17:01.902Z",
+        "updatedAt": "2026-11-17T12:02:44.445158538Z"
+      }
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "73b69f90-5400-4b54-94f9-6d7069a282d6",
+        "status": "SOLDOUT",
+        "externalId": "16180",
+        "product": {
+          "name": "Chusteczki H2O Wipes Baby Wet Wipes Lab4Baby - 24szt",
+          "description": "Marka: Chusteczki. Kategoria produktu: Dermokosmetyki &gt; dla Dziecka. Kod EAN: 5908288911788. SKU produktu: 5908288911788. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Chusteczki",
+          "categoryId": "42d81ec1-f50a-515a-9a14-5595d00c4019",
+          "attributes": [],
+          "sku": "5908288911788",
+          "ean": "5908288911788",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 5.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:17:01.902Z",
+        "updatedAt": "2026-11-17T12:02:45.531Z"
+      }
+    }
+  }
+]

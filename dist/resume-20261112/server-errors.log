@@ -1,0 +1,10 @@
+Błąd pobierania tokenu InPost
+CLIENT_ID: app-...5jbm
+TOKEN_URL: https://api.inpost-group.com/oauth2/token
+SCOPE: api:categories:read api:offers:read api:offers:write api:orders:read api:orders:write
+
+Błąd pobierania tokenu InPost
+CLIENT_ID: app-...5jbm
+TOKEN_URL: https://api.inpost-group.com/oauth2/token
+SCOPE: api:categories:read api:offers:read api:offers:write api:orders:read api:orders:write
+
