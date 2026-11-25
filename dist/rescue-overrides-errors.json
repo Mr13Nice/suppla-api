@@ -1,19 +1,19 @@
 {
   "summary": {
     "csvRows": 2143,
-    "variationRows": 5,
-    "variationParentRowsResolved": 5,
+    "variationRows": 4,
+    "variationParentRowsResolved": 4,
     "variationParentRowsMissing": 0,
-    "variationOffersGenerated": 5,
+    "variationOffersGenerated": 4,
     "variationRowsSkipped": 0,
     "variableParentRowsSkipped": 0,
-    "rescueCandidates": 12,
-    "rescueSkippedSameRejectedCategory": 4,
-    "offersToCreate": 8,
-    "skippedProducts": 4,
+    "rescueCandidates": 10,
+    "rescueSkippedSameRejectedCategory": 3,
+    "offersToCreate": 7,
+    "skippedProducts": 3,
     "blockingSkippedProducts": 0,
     "productsWithoutImages": 0,
-    "generatedDescriptions": 8,
+    "generatedDescriptions": 7,
     "unresolvedCategories": 0,
     "rejectedCategoryHints": 0,
     "hintCategoryWarnings": 0,
@@ -29,48 +29,6 @@
     "duplicateCleanupErrors": 0
   },
   "skippedProducts": [
-    {
-      "externalId": "1718",
-      "name": "N Capilar-Tone Krem tonujący CC",
-      "sku": "5900717150812",
-      "ean": "5900717150812",
-      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > do Twarzy > Kremy pod oczy",
-      "matchedInpostCategory": "direct-id",
-      "rescueCandidate": {
-        "externalId": "1718",
-        "sources": [
-          {
-            "type": "sync-category-incorrect",
-            "offerId": "79c0b694-4e15-438c-bf9a-464ead5a312f",
-            "rejectedCategoryIds": [
-              "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
-            ],
-            "validationErrors": [
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
-              },
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
-              }
-            ]
-          }
-        ],
-        "rejectedCategoryIds": [
-          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
-        ],
-        "rejectedHintCategoryIds": [],
-        "rejectedSyncCategoryIds": [
-          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
-        ]
-      },
-      "errors": [
-        "Rescue override wskazuje te sama kategorie, ktora byla juz odrzucona"
-      ]
-    },
     {
       "externalId": "4616",
       "name": "Immunomix Plus Syrop",
@@ -242,12 +200,6 @@
       "name": "Tisane Balsam do ust w sztyfcie",
       "originalLength": 0,
       "finalLength": 257
-    },
-    {
-      "externalId": "16358",
-      "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 5ml",
-      "originalLength": 0,
-      "finalLength": 250
     }
   ],
   "unresolvedCategories": [],
@@ -258,48 +210,6 @@
   "inpostReferenceCategoryOverrides": [],
   "inpostCurrentCategoryPreserved": [],
   "rescueSkippedSameRejectedCategory": [
-    {
-      "externalId": "1718",
-      "name": "N Capilar-Tone Krem tonujący CC",
-      "sku": "5900717150812",
-      "ean": "5900717150812",
-      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
-      "matchedBy": "override-exact",
-      "matchedWooCategory": "Dermokosmetyki > do Twarzy > Kremy pod oczy",
-      "matchedInpostCategory": "direct-id",
-      "rescueCandidate": {
-        "externalId": "1718",
-        "sources": [
-          {
-            "type": "sync-category-incorrect",
-            "offerId": "79c0b694-4e15-438c-bf9a-464ead5a312f",
-            "rejectedCategoryIds": [
-              "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
-            ],
-            "validationErrors": [
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
-              },
-              {
-                "validationCode": "CATEGORY_INCORRECT",
-                "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy pod oczy' jest nieprawidłowa."
-              }
-            ]
-          }
-        ],
-        "rejectedCategoryIds": [
-          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
-        ],
-        "rejectedHintCategoryIds": [],
-        "rejectedSyncCategoryIds": [
-          "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
-        ]
-      },
-      "errors": [
-        "Rescue override wskazuje te sama kategorie, ktora byla juz odrzucona"
-      ]
-    },
     {
       "externalId": "4616",
       "name": "Immunomix Plus Syrop",

@@ -37,7 +37,7 @@
     "generationErrorsFile": "dist\\csv-generation-errors.json",
     "syncErrorsFile": "dist\\send-sync-errors.json",
     "rejectedHintProducts": 0,
-    "syncCategoryIncorrectProducts": 12
+    "syncCategoryIncorrectProducts": 10
   },
   "categoryTree": {
     "totalCategories": 9155,
@@ -46,19 +46,19 @@
   },
   "totals": {
     "csvRows": 2143,
-    "variationRows": 5,
-    "variationParentRowsResolved": 5,
+    "variationRows": 4,
+    "variationParentRowsResolved": 4,
     "variationParentRowsMissing": 0,
-    "variationOffersGenerated": 5,
+    "variationOffersGenerated": 4,
     "variationRowsSkipped": 0,
     "variableParentRowsSkipped": 0,
-    "rescueCandidates": 12,
-    "rescueSkippedSameRejectedCategory": 4,
-    "offersToCreate": 8,
-    "skippedProducts": 4,
+    "rescueCandidates": 10,
+    "rescueSkippedSameRejectedCategory": 3,
+    "offersToCreate": 7,
+    "skippedProducts": 3,
     "blockingSkippedProducts": 0,
     "productsWithoutImages": 0,
-    "generatedDescriptions": 8,
+    "generatedDescriptions": 7,
     "unresolvedCategories": 0,
     "rejectedCategoryHints": 0,
     "hintCategoryWarnings": 0,
@@ -75,7 +75,7 @@
   },
   "categoryResolution": {
     "byMethod": {
-      "override-exact": 8
+      "override-exact": 7
     },
     "rejectedHintReasons": {},
     "hintWarningReasons": {}

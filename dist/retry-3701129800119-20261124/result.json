@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-11-24T14:03:26.151Z",
+  "before": {
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_IDENTIFICATION_NOT_CORRECT",
+          "validationMessage": "Brak identyfikatorów produktu: podaj prawidłowy kod EAN/GTIN (8/12/13/14) lub kombinację numeru producenta oraz marki."
+        }
+      ]
+    },
+    "offer": {
+      "id": "076b7c95-19b5-493c-8583-93b1ef499e48",
+      "status": "PENDING",
+      "externalId": "3794",
+      "product": {
+        "name": "Pigmentbio C-Concentrate Rozjaśniający koncentrat do twarzy, z witaminą C",
+        "description": "Bioderma Pigmentbio C-Concentrate to rozjaśniający koncentrat z witaminą C, który został opracowany z myślą o problemach skóry z przebarwieniami. Formuła zapewnia ich redukcję, jednocześnie hamując powstawanie nowych przebarwień oraz pozostawiając efekt gładkiej, promiennej cery. Laboratorium Bioderma opracowało technologię LUMIREVEAL™ w oparciu o inspirację wiodącymi terapiami leczenia przebarwień. Dzięki zawartości składników aktywnych działa skutecznie na 3 etapach powstawania przebarwień, zapewniając wysoką tolerancję. Obecna w formule glabradyna zapobiega powstawaniu stanów zapalnych, które wywołują nadmierną produkcję melaniny. Andrografolid i kwas azelainowy ograniczają produkcję melaniny. Przyspiesza odnowę komórkową usuwając nadmiar melaniny zgromadzony w komórkach Pigmentbio C-Concentrate dostarcza koktajl witamin niezbędnych dla skóry: witamina C, E i PP, które chronią i wzmacniają jej barierę ochronną. Wysokie stężenie kwasów AHA / BHA (kwas glikolowy i salicylowy) zapewnia skuteczne, a zarazem delikatne działanie złuszczające, bez uszkadzania i wysuszania skóry, zapewniając 8-godzinne nawilżenie. Lekka i otulająca żelowo-kremowa konsystencja nie zatyka porów i szybko się wchłania.",
+        "brand": "Pigmentbio",
+        "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+        "attributes": [],
+        "sku": "3794",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 0,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 32.47,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 32.47,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:52:47.798Z",
+      "updatedAt": "2026-08-07T15:09:20.315Z"
+    }
+  },
+  "patch": {
+    "product": {
+      "name": "Pigmentbio C-Concentrate Rozjaśniający koncentrat do twarzy, z witaminą C",
+      "description": "Bioderma Pigmentbio C-Concentrate to rozjaśniający koncentrat z witaminą C, który został opracowany z myślą o problemach skóry z przebarwieniami. Formuła zapewnia ich redukcję, jednocześnie hamując powstawanie nowych przebarwień oraz pozostawiając efekt gładkiej, promiennej cery. Laboratorium Bioderma opracowało technologię LUMIREVEAL™ w oparciu o inspirację wiodącymi terapiami leczenia przebarwień. Dzięki zawartości składników aktywnych działa skutecznie na 3 etapach powstawania przebarwień, zapewniając wysoką tolerancję. Obecna w formule glabradyna zapobiega powstawaniu stanów zapalnych, które wywołują nadmierną produkcję melaniny. Andrografolid i kwas azelainowy ograniczają produkcję melaniny. Przyspiesza odnowę komórkową usuwając nadmiar melaniny zgromadzony w komórkach Pigmentbio C-Concentrate dostarcza koktajl witamin niezbędnych dla skóry: witamina C, E i PP, które chronią i wzmacniają jej barierę ochronną. Wysokie stężenie kwasów AHA / BHA (kwas glikolowy i salicylowy) zapewnia skuteczne, a zarazem delikatne działanie złuszczające, bez uszkadzania i wysuszania skóry, zapewniając 8-godzinne nawilżenie. Lekka i otulająca żelowo-kremowa konsystencja nie zatyka porów i szybko się wchłania.",
+      "brand": "Pigmentbio",
+      "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+      "attributes": [],
+      "sku": "3701129800119",
+      "dimension": {},
+      "ean": "3701129800119"
+    }
+  },
+  "response": {
+    "metadata": {
+      "validationErrors": null,
+      "rejectionReasons": null
+    },
+    "offer": {
+      "id": "076b7c95-19b5-493c-8583-93b1ef499e48",
+      "status": "PENDING",
+      "product": {
+        "name": "Pigmentbio C-Concentrate Rozjaśniający koncentrat do twarzy, z witaminą C",
+        "description": "Bioderma Pigmentbio C-Concentrate to rozjaśniający koncentrat z witaminą C, który został opracowany z myślą o problemach skóry z przebarwieniami. Formuła zapewnia ich redukcję, jednocześnie hamując powstawanie nowych przebarwień oraz pozostawiając efekt gładkiej, promiennej cery. Laboratorium Bioderma opracowało technologię LUMIREVEAL™ w oparciu o inspirację wiodącymi terapiami leczenia przebarwień. Dzięki zawartości składników aktywnych działa skutecznie na 3 etapach powstawania przebarwień, zapewniając wysoką tolerancję. Obecna w formule glabradyna zapobiega powstawaniu stanów zapalnych, które wywołują nadmierną produkcję melaniny. Andrografolid i kwas azelainowy ograniczają produkcję melaniny. Przyspiesza odnowę komórkową usuwając nadmiar melaniny zgromadzony w komórkach Pigmentbio C-Concentrate dostarcza koktajl witamin niezbędnych dla skóry: witamina C, E i PP, które chronią i wzmacniają jej barierę ochronną. Wysokie stężenie kwasów AHA / BHA (kwas glikolowy i salicylowy) zapewnia skuteczne, a zarazem delikatne działanie złuszczające, bez uszkadzania i wysuszania skóry, zapewniając 8-godzinne nawilżenie. Lekka i otulająca żelowo-kremowa konsystencja nie zatyka porów i szybko się wchłania.",
+        "brand": "Pigmentbio",
+        "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+        "attributes": [],
+        "model": null,
+        "superModel": null,
+        "sku": "3701129800119",
+        "manufacturerProductNumber": null,
+        "ean": "3701129800119",
+        "dimension": {
+          "width": null,
+          "height": null,
+          "length": null,
+          "weight": null
+        }
+      },
+      "stock": {
+        "quantity": 0,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 32.47,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "promotionPrice": null,
+        "finalPrice": {
+          "amount": 32.47,
+          "currency": "PLN"
+        },
+        "deposits": []
+      },
+      "externalId": "3794",
+      "promotion": null,
+      "gpsr": null,
+      "shippingTime": null,
+      "affiliationProductUrl": null,
+      "images": null,
+      "postSale": null,
+      "features": {
+        "refundable": true
+      },
+      "priceProgram": null,
+      "createdAt": "2026-05-22T14:52:47.798Z",
+      "updatedAt": "2026-11-24T14:03:26.311393716Z"
+    }
+  },
+  "after": {
+    "metadata": {
+      "validationErrors": []
+    },
+    "offer": {
+      "id": "076b7c95-19b5-493c-8583-93b1ef499e48",
+      "status": "SOLDOUT",
+      "externalId": "3794",
+      "product": {
+        "name": "Pigmentbio C-Concentrate Rozjaśniający koncentrat do twarzy, z witaminą C",
+        "description": "Bioderma Pigmentbio C-Concentrate to rozjaśniający koncentrat z witaminą C, który został opracowany z myślą o problemach skóry z przebarwieniami. Formuła zapewnia ich redukcję, jednocześnie hamując powstawanie nowych przebarwień oraz pozostawiając efekt gładkiej, promiennej cery. Laboratorium Bioderma opracowało technologię LUMIREVEAL™ w oparciu o inspirację wiodącymi terapiami leczenia przebarwień. Dzięki zawartości składników aktywnych działa skutecznie na 3 etapach powstawania przebarwień, zapewniając wysoką tolerancję. Obecna w formule glabradyna zapobiega powstawaniu stanów zapalnych, które wywołują nadmierną produkcję melaniny. Andrografolid i kwas azelainowy ograniczają produkcję melaniny. Przyspiesza odnowę komórkową usuwając nadmiar melaniny zgromadzony w komórkach Pigmentbio C-Concentrate dostarcza koktajl witamin niezbędnych dla skóry: witamina C, E i PP, które chronią i wzmacniają jej barierę ochronną. Wysokie stężenie kwasów AHA / BHA (kwas glikolowy i salicylowy) zapewnia skuteczne, a zarazem delikatne działanie złuszczające, bez uszkadzania i wysuszania skóry, zapewniając 8-godzinne nawilżenie. Lekka i otulająca żelowo-kremowa konsystencja nie zatyka porów i szybko się wchłania.",
+        "brand": "Pigmentbio",
+        "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+        "attributes": [],
+        "sku": "3701129800119",
+        "ean": "3701129800119",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 0,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 32.47,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 32.47,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-05-22T14:52:47.798Z",
+      "updatedAt": "2026-11-24T14:03:26.599Z"
+    }
+  }
+}

@@ -1485,7 +1485,7 @@
     "validInCategoryMap": true
   },
   "3282770148282": {
-    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
     "source": "inpost-hint",
     "ean": "3282770148282",
     "productCount": 1,
@@ -3370,6 +3370,21 @@
         "name": "N Magni-Capilaril Aktywny krem przeciw­zmarszczkowy",
         "sku": "5900717152519",
         "categories": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Kremy na dzień, Dermokosmetyki > do Twarzy > Kremy na noc"
+      }
+    ],
+    "validInCategoryMap": true
+  },
+  "5900717150812": {
+    "categoryId": "c5c6e436-4f60-5e84-8d09-aa2fdca0d919",
+    "source": "inpost-hint",
+    "ean": "5900717150812",
+    "productCount": 1,
+    "examples": [
+      {
+        "externalId": "1718",
+        "name": "N Capilar-Tone Krem tonujący CC",
+        "sku": "5900717150812",
+        "categories": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Kremy pod oczy"
       }
     ],
     "validInCategoryMap": true
@@ -6325,21 +6340,6 @@
         "name": "Wax Tricho Szampon wzmacniający przeciw wypadaniu włosów",
         "sku": "5901986060420",
         "categories": "Dermokosmetyki, Dermokosmetyki > do Włosów, Dermokosmetyki > do Włosów > Szampony do włosów"
-      }
-    ],
-    "validInCategoryMap": true
-  },
-  "5901986060574": {
-    "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9",
-    "source": "inpost-hint",
-    "ean": "5901986060574",
-    "productCount": 1,
-    "examples": [
-      {
-        "externalId": "2932",
-        "name": "Wax Tricho Maska przyspieszająca wzrost włosów - 240ml",
-        "sku": "5901986060574",
-        "categories": ""
       }
     ],
     "validInCategoryMap": true
@@ -13059,7 +13059,7 @@
         "externalId": "4773",
         "name": "Möller’s Mój Pierwszy Tran Norweski",
         "sku": "7070866027612",
-        "categories": "Macierzyństwo > Dla dzieci, Macierzyństwo > Dla dzieci > Odporność, Suplementy Diety > Odporność, Suplementy Diety > Odporność > Oleje i trany, Suplementy Diety"
+        "categories": "Macierzyństwo > Dla dzieci, Suplementy Diety > Odporność, Macierzyństwo > Dla dzieci > Odporność, Suplementy Diety > Odporność > Oleje i trany, Suplementy Diety"
       }
     ],
     "validInCategoryMap": true
@@ -20514,7 +20514,7 @@
         "externalId": "6888",
         "name": "Eau Thermale Avène - Naturalny fluid korygujący w płynie Couvrance",
         "sku": "3282770100532",
-        "categories": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Fluid, Fluid, Dermokosmetyki > do Twarzy > Ochrona przeciwsłoneczna"
+        "categories": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Fluid, Dermokosmetyki > do Twarzy > Fluid, Dermokosmetyki > do Twarzy > Ochrona przeciwsłoneczna"
       }
     ],
     "validInCategoryMap": true

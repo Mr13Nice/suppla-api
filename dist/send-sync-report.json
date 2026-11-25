@@ -12,12 +12,12 @@
     "affiliationProductUrl"
   ],
   "totals": {
-    "offersInFile": 8,
+    "offersInFile": 7,
     "existingItemsFetched": 2000,
     "existingExternalIds": 1565,
     "duplicateExternalIdsInInPost": 384,
     "created": 0,
-    "patched": 7,
+    "patched": 5,
     "noChanges": 0,
     "dryRunCreate": 0,
     "dryRunPatch": 0,
@@ -27,8 +27,8 @@
     "skippedOnlyTerminalMatches": 0,
     "inpostReferenceCategoryOverrides": 0,
     "inpostCurrentCategoryPreserved": 0,
-    "postWriteValidationErrors": 1,
-    "errors": 1
+    "postWriteValidationErrors": 2,
+    "errors": 2
   },
   "duplicateExternalIdsInInPost": [
     {
@@ -82,7 +82,7 @@
           "ean": "3337875787222",
           "sku": "3337875787222",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:40.723Z",
+          "updatedAt": "2026-11-24T09:31:52.499Z",
           "createdAt": "2026-05-25T13:26:37.956Z"
         }
       ]
@@ -950,7 +950,7 @@
           "ean": "3337871316600",
           "sku": "3337871316600",
           "categoryId": "4b94c2e5-de3c-5724-855c-5e6b2aeb120c",
-          "updatedAt": "2026-10-09T00:22:30.919Z",
+          "updatedAt": "2026-11-20T09:15:59.352Z",
           "createdAt": "2026-05-22T14:53:04.840Z"
         }
       ]
@@ -980,7 +980,7 @@
           "ean": "3337871320362",
           "sku": "3337871320362",
           "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59",
-          "updatedAt": "2026-10-09T02:34:39.953Z",
+          "updatedAt": "2026-11-24T08:38:32.223Z",
           "createdAt": "2026-05-25T13:25:48.711Z"
         },
         {
@@ -992,7 +992,7 @@
           "ean": "3337871320362",
           "sku": "3337871320362",
           "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59",
-          "updatedAt": "2026-10-09T02:34:41.478Z",
+          "updatedAt": "2026-11-24T08:38:40.767Z",
           "createdAt": "2026-05-22T14:53:03.857Z"
         }
       ]
@@ -1482,7 +1482,7 @@
           "ean": "3401399373008",
           "sku": "3401399373008",
           "categoryId": "2253681c-571d-504c-9030-7463006b38b4",
-          "updatedAt": "2026-10-09T02:34:42.126Z",
+          "updatedAt": "2026-11-20T14:08:49.629Z",
           "createdAt": "2026-05-22T14:51:28.491Z"
         }
       ]
@@ -1538,7 +1538,7 @@
           "ean": "3401348840421",
           "sku": "3401348840421",
           "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
-          "updatedAt": "2026-10-09T02:34:44.419Z",
+          "updatedAt": "2026-11-20T09:03:32.647Z",
           "createdAt": "2026-05-22T14:51:22.972Z"
         }
       ]
@@ -4242,7 +4242,7 @@
           "ean": "3282770075526",
           "sku": "3282770075526",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:36.747Z",
+          "updatedAt": "2026-11-24T11:24:25.084Z",
           "createdAt": "2026-05-25T13:21:58.760Z"
         },
         {
@@ -4254,7 +4254,7 @@
           "ean": "3282770075526",
           "sku": "3282770075526",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:42.755Z",
+          "updatedAt": "2026-11-24T11:24:29.099Z",
           "createdAt": "2026-05-22T14:45:28.377Z"
         }
       ]
@@ -4522,7 +4522,7 @@
           "ean": "3282770148466",
           "sku": "3282770148466",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:41.146Z",
+          "updatedAt": "2026-11-20T14:03:14.627Z",
           "createdAt": "2026-05-25T13:21:54.450Z"
         },
         {
@@ -4534,7 +4534,7 @@
           "ean": "3282770148466",
           "sku": "3282770148466",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:43.897Z",
+          "updatedAt": "2026-11-20T14:03:19.837Z",
           "createdAt": "2026-05-22T14:45:21.337Z"
         }
       ]
@@ -4592,7 +4592,7 @@
           "ean": "3282770390032",
           "sku": "3282770390032",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:38.775Z",
+          "updatedAt": "2026-11-20T13:42:52.828Z",
           "createdAt": "2026-05-25T13:21:53.262Z"
         },
         {
@@ -4604,7 +4604,7 @@
           "ean": "3282770390032",
           "sku": "3282770390032",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:51.092Z",
+          "updatedAt": "2026-11-20T13:42:56.238Z",
           "createdAt": "2026-05-22T14:45:18.942Z"
         }
       ]
@@ -4622,7 +4622,7 @@
         "REJECTED",
         "REJECTED"
       ],
-      "selectedPatchOfferId": "c3733230-11be-4946-9bf5-370f62deb80a",
+      "selectedPatchOfferId": "fcde9c99-18bd-4979-8ae7-5f982f9341d3",
       "selectedPatchStatus": "REJECTED",
       "skippedBySync": [
         {
@@ -4634,20 +4634,20 @@
           "ean": "3282770148282",
           "sku": "3282770148282",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-10T13:43:29.092Z",
+          "updatedAt": "2026-11-24T10:02:12.876Z",
           "createdAt": "2026-06-02T14:23:03.070Z"
         },
         {
           "reason": "non-canonical-duplicate",
-          "offerId": "fcde9c99-18bd-4979-8ae7-5f982f9341d3",
+          "offerId": "c3733230-11be-4946-9bf5-370f62deb80a",
           "externalId": "720",
           "status": "REJECTED",
           "name": "Ducray Extra Doux - Szampon dermatologiczny",
           "ean": "3282770148282",
           "sku": "3282770148282",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-02T13:44:42.782Z",
-          "createdAt": "2026-05-22T14:45:14.669Z"
+          "updatedAt": "2026-11-24T10:02:16.203Z",
+          "createdAt": "2026-05-25T13:21:51.109Z"
         }
       ]
     },
@@ -5206,7 +5206,7 @@
           "ean": "5901643176945",
           "sku": "5901643176945",
           "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a",
-          "updatedAt": "2026-10-09T02:34:39.837Z",
+          "updatedAt": "2026-11-20T07:27:47.430Z",
           "createdAt": "2026-05-25T13:21:30.012Z"
         }
       ]
@@ -5247,11 +5247,11 @@
         "cf2e1921-f40e-4bfd-94f3-7335e6996134"
       ],
       "statuses": [
-        "SOLDOUT",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "6ba0019a-c442-467b-afc4-e56d558f1d65",
-      "selectedPatchStatus": "SOLDOUT",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -5430,7 +5430,7 @@
           "ean": "5901643174682",
           "sku": "5901643174682",
           "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
-          "updatedAt": "2026-10-09T02:34:39.777Z",
+          "updatedAt": "2026-11-24T09:39:58.395Z",
           "createdAt": "2026-05-25T13:21:19.468Z"
         }
       ]
@@ -5751,11 +5751,11 @@
         "538e2c4d-1e14-41ac-805a-362a39a02afb"
       ],
       "statuses": [
-        "SOLDOUT",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "2fb6a1ad-41bb-4345-b5c1-7f8b92b860bb",
-      "selectedPatchStatus": "SOLDOUT",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -5779,11 +5779,11 @@
         "40edf804-3557-4a8e-93e2-c4fbfee0c9ca"
       ],
       "statuses": [
-        "PUBLISHED",
+        "SOLDOUT",
         "REJECTED"
       ],
       "selectedPatchOfferId": "5916172c-4378-4c63-b1dd-69b9cd5c8fc4",
-      "selectedPatchStatus": "PUBLISHED",
+      "selectedPatchStatus": "SOLDOUT",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -6143,11 +6143,11 @@
         "17753d65-a160-4cf3-afdc-ac1a0fb577d7"
       ],
       "statuses": [
-        "SOLDOUT",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "2bfabe96-2fd0-469b-ba63-c9b9e9f6c22a",
-      "selectedPatchStatus": "SOLDOUT",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -6227,11 +6227,11 @@
         "9257e6a9-7503-4824-a988-72a81e2bb727"
       ],
       "statuses": [
-        "SOLDOUT",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "699d1422-bcbe-4184-ab0b-590bf5469a89",
-      "selectedPatchStatus": "SOLDOUT",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -6802,7 +6802,7 @@
           "ean": "3337875806961",
           "sku": "3337875806961",
           "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
-          "updatedAt": "2026-10-09T02:34:44.469Z",
+          "updatedAt": "2026-11-20T07:22:05.136Z",
           "createdAt": "2026-05-22T14:52:23.223Z"
         }
       ]
@@ -6830,7 +6830,7 @@
           "ean": "3337875807043",
           "sku": "3337875807043",
           "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
-          "updatedAt": "2026-10-09T00:22:25.710Z",
+          "updatedAt": "2026-11-20T12:14:13.139Z",
           "createdAt": "2026-05-22T14:52:22.231Z"
         }
       ]
@@ -6998,7 +6998,7 @@
           "ean": "3433422408159",
           "sku": "3433422408159",
           "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
-          "updatedAt": "2026-10-09T02:34:49.421Z",
+          "updatedAt": "2026-11-24T12:08:52.117Z",
           "createdAt": "2026-05-22T14:51:46.076Z"
         }
       ]
@@ -7278,7 +7278,7 @@
           "ean": "3337875840620",
           "sku": "3337875840620",
           "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
-          "updatedAt": "2026-10-09T02:34:51.032Z",
+          "updatedAt": "2026-11-20T13:25:07.600Z",
           "createdAt": "2026-05-22T14:51:23.969Z"
         }
       ]
@@ -8062,7 +8062,7 @@
           "ean": "3499320009249",
           "sku": "3499320009249",
           "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
-          "updatedAt": "2026-10-09T02:34:44.698Z",
+          "updatedAt": "2026-11-24T10:52:08.254Z",
           "createdAt": "2026-05-22T14:50:09.823Z"
         }
       ]
@@ -8090,7 +8090,7 @@
           "ean": "3499320013833",
           "sku": "3499320013833",
           "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
-          "updatedAt": "2026-10-09T02:34:44.308Z",
+          "updatedAt": "2026-11-20T08:58:27.648Z",
           "createdAt": "2026-05-22T14:50:04.773Z"
         }
       ]
@@ -8174,7 +8174,7 @@
           "ean": "3499320013826",
           "sku": "3499320013826",
           "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
-          "updatedAt": "2026-10-09T02:34:41.435Z",
+          "updatedAt": "2026-11-19T12:37:09.499Z",
           "createdAt": "2026-05-22T14:49:58.232Z"
         }
       ]
@@ -8762,7 +8762,7 @@
           "ean": "5900717158719",
           "sku": "5900717158719",
           "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
-          "updatedAt": "2026-10-09T02:34:42.038Z",
+          "updatedAt": "2026-11-20T11:37:38.200Z",
           "createdAt": "2026-05-22T14:49:07.544Z"
         }
       ]
@@ -9154,7 +9154,7 @@
           "ean": "5900717141711",
           "sku": "5900717141711",
           "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
-          "updatedAt": "2026-10-08T23:54:26.604Z",
+          "updatedAt": "2026-11-20T13:18:08.283Z",
           "createdAt": "2026-05-22T14:48:40.895Z"
         }
       ]
@@ -9350,7 +9350,7 @@
           "ean": "5900717142114",
           "sku": "5900717142114",
           "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
-          "updatedAt": "2026-10-09T02:34:44.901Z",
+          "updatedAt": "2026-11-19T14:49:55.514Z",
           "createdAt": "2026-05-22T14:48:24.365Z"
         }
       ]
@@ -9434,7 +9434,7 @@
           "ean": "5900717141810",
           "sku": "5900717141810",
           "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
-          "updatedAt": "2026-10-09T02:34:42.617Z",
+          "updatedAt": "2026-11-19T13:18:21.110Z",
           "createdAt": "2026-05-22T14:48:21.415Z"
         }
       ]
@@ -9979,11 +9979,11 @@
         "785998b6-d24c-491d-aa58-768fd6dbecad"
       ],
       "statuses": [
-        "PENDING",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "79c0b694-4e15-438c-bf9a-464ead5a312f",
-      "selectedPatchStatus": "PENDING",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -10106,7 +10106,7 @@
           "ean": "5900717152311",
           "sku": "5900717152311",
           "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
-          "updatedAt": "2026-10-09T02:34:46.266Z",
+          "updatedAt": "2026-11-20T07:49:21.381Z",
           "createdAt": "2026-05-22T14:47:41.673Z"
         }
       ]
@@ -10134,7 +10134,7 @@
           "ean": "5900717152229",
           "sku": "5900717152229",
           "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
-          "updatedAt": "2026-10-09T02:34:44.468Z",
+          "updatedAt": "2026-11-20T13:45:11.878Z",
           "createdAt": "2026-05-22T14:47:40.749Z"
         }
       ]
@@ -10190,7 +10190,7 @@
           "ean": "5900717152021",
           "sku": "5900717152021",
           "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
-          "updatedAt": "2026-10-08T23:51:48.589Z",
+          "updatedAt": "2026-11-24T12:22:31.987Z",
           "createdAt": "2026-05-22T14:47:38.748Z"
         }
       ]
@@ -10274,7 +10274,7 @@
           "ean": "3282770138801",
           "sku": "3282770138801",
           "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
-          "updatedAt": "2026-10-09T02:34:41.745Z",
+          "updatedAt": "2026-11-24T09:05:46.683Z",
           "createdAt": "2026-05-22T14:47:32.290Z"
         }
       ]
@@ -10735,11 +10735,11 @@
         "eac477c4-6d80-40ed-b180-a22728f6a935"
       ],
       "statuses": [
-        "SOLDOUT",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "953b0e06-ab9a-44af-a58a-9c7d1a27cffc",
-      "selectedPatchStatus": "SOLDOUT",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -10750,7 +10750,7 @@
           "ean": "3282770153200",
           "sku": "3282770153200",
           "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
-          "updatedAt": "2026-10-09T02:34:44.712Z",
+          "updatedAt": "2026-11-23T12:52:33.021Z",
           "createdAt": "2026-05-22T14:47:01.173Z"
         }
       ]
@@ -10918,7 +10918,7 @@
           "ean": "3282770148763",
           "sku": "3282770148763",
           "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
-          "updatedAt": "2026-10-09T02:34:42.712Z",
+          "updatedAt": "2026-11-20T14:44:58.915Z",
           "createdAt": "2026-05-22T14:46:16.869Z"
         }
       ]
@@ -11542,7 +11542,7 @@
         "ean": "7640114911095",
         "sku": "7640114911095",
         "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
-        "updatedAt": "2026-11-19T10:53:41.223Z",
+        "updatedAt": "2026-11-24T12:07:42.039Z",
         "createdAt": "2026-05-25T13:25:16.436Z"
       }
     },
@@ -11624,7 +11624,7 @@
             },
             "priceProgram": null,
             "createdAt": "2026-05-25T13:25:16.436Z",
-            "updatedAt": "2026-11-19T12:37:04.043994473Z"
+            "updatedAt": "2026-11-24T12:44:00.157187466Z"
           }
         }
       },
@@ -11639,7 +11639,7 @@
       "error": null
     },
     {
-      "ok": true,
+      "ok": false,
       "action": "PATCH",
       "externalId": "4226",
       "offerId": "a1df9303-db3f-4b18-b136-714f92e49a57",
@@ -11716,19 +11716,34 @@
             },
             "priceProgram": null,
             "createdAt": "2026-07-28T12:11:20.708Z",
-            "updatedAt": "2026-11-19T12:37:06.046988776Z"
+            "updatedAt": "2026-11-24T12:44:02.145387069Z"
           }
         }
       },
       "postWriteValidation": {
-        "status": "SOLDOUT",
-        "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
-        "validationErrors": [],
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ],
         "referenceCategory": null
       },
       "postWriteReferenceCategoryOverride": null,
       "postWriteValidationAfterRepair": null,
-      "error": null
+      "error": {
+        "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ]
+      }
     },
     {
       "ok": true,
@@ -11808,7 +11823,7 @@
             },
             "priceProgram": null,
             "createdAt": "2026-07-28T12:11:29.238Z",
-            "updatedAt": "2026-11-19T12:37:08.532496908Z"
+            "updatedAt": "2026-11-24T12:44:04.142104818Z"
           }
         }
       },
@@ -11900,13 +11915,13 @@
             },
             "priceProgram": null,
             "createdAt": "2026-11-16T11:13:13.401Z",
-            "updatedAt": "2026-11-19T12:37:10.785192033Z"
+            "updatedAt": "2026-11-24T12:44:06.105381926Z"
           }
         }
       },
       "postWriteValidation": {
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -11920,7 +11935,7 @@
       "error": {
         "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -12007,7 +12022,7 @@
             },
             "priceProgram": null,
             "createdAt": "2026-07-28T12:12:37.575Z",
-            "updatedAt": "2026-11-19T12:37:12.847854345Z"
+            "updatedAt": "2026-11-24T12:44:08.072514689Z"
           }
         }
       },
@@ -12099,7 +12114,7 @@
             },
             "priceProgram": null,
             "createdAt": "2026-07-28T12:13:12.766Z",
-            "updatedAt": "2026-11-19T12:37:14.97606006Z"
+            "updatedAt": "2026-11-24T12:44:10.153949262Z"
           }
         }
       },
@@ -12191,105 +12206,13 @@
             },
             "priceProgram": null,
             "createdAt": "2026-06-08T14:35:15.856Z",
-            "updatedAt": "2026-11-19T12:37:17.010392251Z"
+            "updatedAt": "2026-11-24T12:44:12.125324579Z"
           }
         }
       },
       "postWriteValidation": {
         "status": "SOLDOUT",
         "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
-        "validationErrors": [],
-        "referenceCategory": null
-      },
-      "postWriteReferenceCategoryOverride": null,
-      "postWriteValidationAfterRepair": null,
-      "error": null
-    },
-    {
-      "ok": true,
-      "action": "PATCH",
-      "externalId": "16358",
-      "offerId": "9f99fad2-ee40-4fc7-a8fc-90c5ca3fa89e",
-      "changedFields": [
-        "product"
-      ],
-      "changedSubfields": {
-        "product": {
-          "description": "Marka: Multilac. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ pokarmowy. Kod EAN: 5907377138464. SKU produktu: 5907377138464. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-          "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258"
-        }
-      },
-      "patchBody": {
-        "product": {
-          "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 5ml",
-          "description": "Marka: Multilac. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ pokarmowy. Kod EAN: 5907377138464. SKU produktu: 5907377138464. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-          "brand": "Multilac",
-          "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
-          "sku": "5907377138464",
-          "ean": "5907377138464"
-        }
-      },
-      "inpostReferenceCategoryOverride": null,
-      "inpostCurrentCategoryPreserved": null,
-      "patchResponse": {
-        "ok": true,
-        "data": {
-          "metadata": {
-            "validationErrors": null,
-            "rejectionReasons": null
-          },
-          "offer": {
-            "id": "9f99fad2-ee40-4fc7-a8fc-90c5ca3fa89e",
-            "status": "PENDING",
-            "product": {
-              "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 5ml",
-              "description": "Marka: Multilac. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ pokarmowy. Kod EAN: 5907377138464. SKU produktu: 5907377138464. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-              "brand": "Multilac",
-              "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
-              "attributes": [],
-              "model": null,
-              "superModel": null,
-              "sku": "5907377138464",
-              "manufacturerProductNumber": null,
-              "ean": "5907377138464",
-              "dimension": null
-            },
-            "stock": {
-              "quantity": 0,
-              "unit": "UNIT"
-            },
-            "price": {
-              "grossPrice": {
-                "amount": 38.49,
-                "currency": "PLN"
-              },
-              "taxRateInfo": "23%",
-              "promotionPrice": null,
-              "finalPrice": {
-                "amount": 38.49,
-                "currency": "PLN"
-              },
-              "deposits": []
-            },
-            "externalId": "16358",
-            "promotion": null,
-            "gpsr": null,
-            "shippingTime": null,
-            "affiliationProductUrl": null,
-            "images": null,
-            "postSale": null,
-            "features": {
-              "refundable": true
-            },
-            "priceProgram": null,
-            "createdAt": "2026-07-28T12:16:47.342Z",
-            "updatedAt": "2026-11-19T12:37:19.168523828Z"
-          }
-        }
-      },
-      "postWriteValidation": {
-        "status": "SOLDOUT",
-        "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
         "validationErrors": [],
         "referenceCategory": null
       },

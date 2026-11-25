@@ -1,0 +1,38 @@
+[
+  {
+    "id": "9f4c75f9-0cd9-44c1-ac3c-a65300a3b73d",
+    "status": "PUBLISHED",
+    "externalId": "4911",
+    "product": {
+      "name": "LipiForma Plus",
+      "description": "Marka: LipiForma. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5902020661757. SKU produktu: 5902020661757. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "LipiForma",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "attributes": [],
+      "sku": "5902020661757",
+      "ean": "5902020661757",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 43,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 30.12,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 25.69,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:27:22.515Z",
+    "updatedAt": "2026-11-20T12:24:48.890Z"
+  }
+]

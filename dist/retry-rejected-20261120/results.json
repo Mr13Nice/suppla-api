@@ -1,0 +1,686 @@
+[
+  {
+    "externalId": "14916",
+    "offerId": "e8cab518-2378-4994-9932-a42d1f029c79",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Serum rozjaśniające przebarwienia”, a opis podaje kategorię „Balsamy do paznokci”."
+          }
+        ]
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "externalId": "14916",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Caudalie Vinoperfect ? serum rozja?niaj?ce przebarwienia do piel?gnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004325.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3522930004325",
+          "ean": "3522930004325",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-11-20T15:01:03.311Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+        "description": "Caudalie Vinoperfect - serum rozjaśniające przebarwienia do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004325.",
+        "brand": "Caudalie",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "attributes": [],
+        "sku": "3522930004325",
+        "ean": "3522930004325",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 17,
+        "unit": "UNIT"
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Caudalie Vinoperfect - serum rozjaśniające przebarwienia do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004325.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004325",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004325",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "14916",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-11-20T15:01:47.321365776Z"
+      }
+    },
+    "httpStatus": 200,
+    "sent": true,
+    "reopenResponse": {
+      "commandId": "bdf69182-f2c3-4ab6-a1a1-9c130d949362",
+      "status": "PENDING"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "externalId": "14916",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Caudalie Vinoperfect - serum rozjaśniające przebarwienia do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004325.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3522930004325",
+          "ean": "3522930004325",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-11-20T15:01:51.409Z"
+      }
+    }
+  },
+  {
+    "externalId": "14932",
+    "offerId": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis przypisuje produkt do kategorii „Balsamy do paznokci” — sprzeczność co do rodzaju produktu."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "externalId": "14932",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Caudalie VinoHydra ? krem intensywnie nawil?aj?cy do piel?gnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004356.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004356",
+          "ean": "3522930004356",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:15.270Z",
+        "updatedAt": "2026-11-20T15:01:03.311Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+        "description": "Caudalie VinoHydra - krem intensywnie nawilżający do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004356.",
+        "brand": "Caudalie",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "attributes": [],
+        "sku": "3522930004356",
+        "ean": "3522930004356",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 7,
+        "unit": "UNIT"
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Caudalie VinoHydra - krem intensywnie nawilżający do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004356.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004356",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004356",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "14932",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:30:15.27Z",
+        "updatedAt": "2026-11-20T15:01:47.568372611Z"
+      }
+    },
+    "httpStatus": 200,
+    "sent": true,
+    "reopenResponse": {
+      "commandId": "2bd54c6b-5667-4c1b-8070-d00c707fafb0",
+      "status": "PENDING"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "externalId": "14932",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Caudalie VinoHydra - krem intensywnie nawilżający do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004356.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004356",
+          "ean": "3522930004356",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 7,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:15.270Z",
+        "updatedAt": "2026-11-20T15:01:47.909Z"
+      }
+    }
+  },
+  {
+    "externalId": "15011",
+    "offerId": "31f3194b-3e22-4151-808c-4b4379214cdc",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Krem intensywne nawilżenie”, a opis podaje kategorię „Balsamy do paznokci”."
+          }
+        ]
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "externalId": "15011",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Caudalie VinoHydra ? krem intensywnie nawil?aj?cy do piel?gnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004400.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004400",
+          "ean": "3522930004400",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-11-20T15:01:03.836Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+        "description": "Caudalie VinoHydra - krem intensywnie nawilżający do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004400.",
+        "brand": "Caudalie",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "attributes": [],
+        "sku": "3522930004400",
+        "ean": "3522930004400",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 8,
+        "unit": "UNIT"
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Caudalie VinoHydra - krem intensywnie nawilżający do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004400.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004400",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004400",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "15011",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-11-20T15:01:47.793545787Z"
+      }
+    },
+    "httpStatus": 200,
+    "sent": true,
+    "reopenResponse": {
+      "commandId": "65879385-78e1-41ec-b88c-e3081c5ca3b1",
+      "status": "PENDING"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "externalId": "15011",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Caudalie VinoHydra - krem intensywnie nawilżający do pielęgnacji twarzy. Produkt marki Caudalie. Kod EAN: 3522930004400.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004400",
+          "ean": "3522930004400",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-11-20T15:01:51.417Z"
+      }
+    }
+  },
+  {
+    "externalId": "15057",
+    "offerId": "07021f7a-3b18-4872-b170-3f751939c7ac",
+    "before": {
+      "metadata": {
+        "validationErrors": [],
+        "rejectionReasons": [
+          {
+            "reasonMessage": "Sprzeczne dane w ofercie: Tytuł wskazuje „Maseczka detoksykująca”, a opis podaje kategorię „Balsamy do paznokci” — różne rodzaje produktu."
+          }
+        ]
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "externalId": "15057",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Caudalie Vinoclean ? maseczka detoksykuj?ca instant do piel?gnacji twarzy, pojemno?? 75 ml. Produkt marki Caudalie. Kod EAN: 3522930004349.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "3522930004349",
+          "ean": "3522930004349",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-11-20T15:01:03.902Z"
+      }
+    },
+    "patch": {
+      "product": {
+        "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+        "description": "Caudalie Vinoclean - maseczka detoksykująca instant do pielęgnacji twarzy, pojemność 75 ml. Produkt marki Caudalie. Kod EAN: 3522930004349.",
+        "brand": "Caudalie",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "attributes": [],
+        "sku": "3522930004349",
+        "ean": "3522930004349",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 6,
+        "unit": "UNIT"
+      }
+    },
+    "response": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Caudalie Vinoclean - maseczka detoksykująca instant do pielęgnacji twarzy, pojemność 75 ml. Produkt marki Caudalie. Kod EAN: 3522930004349.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3522930004349",
+          "manufacturerProductNumber": null,
+          "ean": "3522930004349",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": null
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "15057",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-11-20T15:01:48.38611514Z"
+      }
+    },
+    "httpStatus": 200,
+    "sent": true,
+    "reopenResponse": {
+      "commandId": "7d0032ff-1af5-4d41-8c4c-7829e51f205e",
+      "status": "PENDING"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "externalId": "15057",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Caudalie Vinoclean - maseczka detoksykująca instant do pielęgnacji twarzy, pojemność 75 ml. Produkt marki Caudalie. Kod EAN: 3522930004349.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "3522930004349",
+          "ean": "3522930004349",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-11-20T15:01:48.917Z"
+      }
+    }
+  }
+]

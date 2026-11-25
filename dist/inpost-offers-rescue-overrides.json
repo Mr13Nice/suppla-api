@@ -152,27 +152,5 @@
       },
       "taxRateInfo": "23%"
     }
-  },
-  {
-    "externalId": "16358",
-    "product": {
-      "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 5ml",
-      "description": "Marka: Multilac. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ pokarmowy. Kod EAN: 5907377138464. SKU produktu: 5907377138464. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "Multilac",
-      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
-      "sku": "5907377138464",
-      "ean": "5907377138464"
-    },
-    "stock": {
-      "quantity": 0,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 38.49,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
   }
 ]
