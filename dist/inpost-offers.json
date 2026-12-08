@@ -230,7 +230,11 @@
       "ean": "3504105036454"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 0,
+=======
+      "quantity": 5,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -802,7 +806,11 @@
       "ean": "5906739780013"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 7,
+=======
+      "quantity": 8,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -829,7 +837,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 32.99,
+        "amount": 23.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -917,7 +925,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 24.75,
+        "amount": 18,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1027,7 +1035,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 58.29,
+        "amount": 42.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1049,7 +1057,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 38.49,
+        "amount": 23.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1071,7 +1079,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 49.49,
+        "amount": 35.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1088,7 +1096,11 @@
       "ean": "5901643174194"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 3,
+=======
+      "quantity": 5,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -1159,7 +1171,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 58.29,
+        "amount": 42.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1203,7 +1215,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 43.99,
+        "amount": 31.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1225,7 +1237,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 46.19,
+        "amount": 33.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1269,7 +1281,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 43.99,
+        "amount": 31.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1291,7 +1303,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1374,7 +1386,11 @@
       "ean": "3282770141962"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 19,
+=======
+      "quantity": 17,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -1423,7 +1439,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 57.59,
+=======
+        "amount": 50.39,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1445,7 +1465,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.99,
+=======
+        "amount": 48.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1467,7 +1491,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 63.19,
+=======
+        "amount": 55.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1489,7 +1517,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 76.79,
+=======
+        "amount": 67.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1511,7 +1543,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 39.99,
+=======
+        "amount": 34.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1533,7 +1569,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 79.99,
+=======
+        "amount": 69.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1555,7 +1595,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 39.99,
+=======
+        "amount": 34.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1577,7 +1621,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.99,
+=======
+        "amount": 48.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1599,7 +1647,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.19,
+=======
+        "amount": 41.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1621,7 +1673,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 62.69,
+        "amount": 45.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1643,7 +1695,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 61.59,
+=======
+        "amount": 53.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1687,7 +1743,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 39.99,
+=======
+        "amount": 34.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1709,7 +1769,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 53.89,
+        "amount": 39.19,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1753,7 +1813,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 49.49,
+        "amount": 35.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1819,7 +1879,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 58.39,
+=======
+        "amount": 51.09,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1841,7 +1905,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 73.69,
+        "amount": 53.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1863,7 +1927,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.19,
+=======
+        "amount": 48.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1885,7 +1953,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 71.99,
+=======
+        "amount": 62.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1907,7 +1979,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.99,
+=======
+        "amount": 41.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1929,7 +2005,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 57.59,
+=======
+        "amount": 50.39,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1973,7 +2053,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.99,
+=======
+        "amount": 41.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -1995,7 +2079,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 39.99,
+=======
+        "amount": 34.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2034,7 +2122,11 @@
       "ean": "3282770390032"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 1,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -2061,7 +2153,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.99,
+=======
+        "amount": 41.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2105,7 +2201,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.99,
+=======
+        "amount": 41.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2149,7 +2249,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 35.19,
+=======
+        "amount": 30.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2171,7 +2275,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 43.99,
+=======
+        "amount": 38.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2193,7 +2301,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 53.59,
+=======
+        "amount": 46.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2215,7 +2327,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 57.59,
+=======
+        "amount": 46.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2232,7 +2348,11 @@
       "ean": "3282770075526"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 14,
+=======
+      "quantity": 15,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -2259,7 +2379,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 38.39,
+=======
+        "amount": 33.59,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2281,7 +2405,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 61.59,
+        "amount": 44.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2298,12 +2422,20 @@
       "ean": "3282770140453"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 3,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 58.39,
+=======
+        "amount": 51.09,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2325,7 +2457,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 87.99,
+        "amount": 63.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2413,7 +2545,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 52.79,
+=======
+        "amount": 46.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2435,7 +2571,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2479,7 +2615,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 76.99,
+        "amount": 55.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2501,7 +2637,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 98.99,
+        "amount": 71.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2523,7 +2659,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 95.69,
+        "amount": 69.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2589,7 +2725,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 90.19,
+        "amount": 65.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2743,7 +2879,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 90.19,
+        "amount": 65.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2809,7 +2945,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 63.79,
+        "amount": 46.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -2985,7 +3121,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 43.99,
+        "amount": 31.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3029,7 +3165,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3051,7 +3187,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 94.59,
+        "amount": 68.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3073,7 +3209,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 76.99,
+        "amount": 55.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3117,7 +3253,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 62.39,
+=======
+        "amount": 54.59,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3139,7 +3279,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 58.39,
+=======
+        "amount": 51.09,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3161,7 +3305,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 59.19,
+=======
+        "amount": 51.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3205,7 +3353,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 43.19,
+=======
+        "amount": 37.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3222,7 +3374,11 @@
       "ean": "3282770148763"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 4,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -3244,7 +3400,11 @@
       "ean": "3282770150261"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 0,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -3271,7 +3431,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 46.39,
+=======
+        "amount": 40.59,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3337,7 +3501,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 45.59,
+=======
+        "amount": 39.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3381,7 +3549,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 75.19,
+=======
+        "amount": 65.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3403,7 +3575,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 54.39,
+=======
+        "amount": 47.59,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3447,7 +3623,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 75.99,
+=======
+        "amount": 66.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3469,7 +3649,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 52.79,
+=======
+        "amount": 46.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3833,7 +4017,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 68.79,
+=======
+        "amount": 60.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3855,7 +4043,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 20.79,
+=======
+        "amount": 18.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3899,7 +4091,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 108.79,
+=======
+        "amount": 95.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3921,7 +4117,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 95.99,
+=======
+        "amount": 83.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3943,7 +4143,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 113.59,
+=======
+        "amount": 99.39,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3965,7 +4169,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 103.99,
+=======
+        "amount": 90.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -3987,7 +4195,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 95.99,
+=======
+        "amount": 83.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4009,7 +4221,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 99.99,
+=======
+        "amount": 87.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4070,7 +4286,11 @@
       "ean": "3282770153217"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 3,
+=======
+      "quantity": 12,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -4097,7 +4317,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 95.99,
+=======
+        "amount": 119.73,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4114,12 +4338,20 @@
       "ean": "3282770153200"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 1,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 103.99,
+=======
+        "amount": 125.92,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4207,7 +4439,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.99,
+=======
+        "amount": 48.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4251,7 +4487,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 69.59,
+=======
+        "amount": 60.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4273,7 +4513,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 71.99,
+=======
+        "amount": 62.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4295,7 +4539,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 63.99,
+=======
+        "amount": 55.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4339,7 +4587,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 35.99,
+=======
+        "amount": 31.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4361,7 +4613,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 45.59,
+=======
+        "amount": 39.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4383,7 +4639,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 57.59,
+=======
+        "amount": 50.39,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4405,7 +4665,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.99,
+=======
+        "amount": 48.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4427,7 +4691,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 27.99,
+=======
+        "amount": 24.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4449,7 +4717,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 53.59,
+=======
+        "amount": 46.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4515,7 +4787,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.99,
+=======
+        "amount": 41.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4537,7 +4813,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 71.99,
+=======
+        "amount": 62.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4559,7 +4839,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 75.19,
+=======
+        "amount": 65.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4581,7 +4865,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 71.99,
+=======
+        "amount": 62.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4603,7 +4891,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 77.59,
+=======
+        "amount": 67.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4625,7 +4917,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 79.99,
+=======
+        "amount": 69.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4647,7 +4943,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 79.99,
+=======
+        "amount": 69.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4669,7 +4969,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 83.99,
+=======
+        "amount": 73.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4691,7 +4995,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 71.19,
+=======
+        "amount": 62.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4801,7 +5109,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 52.79,
+=======
+        "amount": 46.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -4977,7 +5289,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 72.1,
+=======
+        "amount": 59.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5031,9 +5347,15 @@
     "externalId": "1718",
     "product": {
       "name": "N Capilar-Tone Krem tonujący CC",
+<<<<<<< HEAD
       "description": "Marka: N. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Kremy do twarzy. Kod EAN: 5900717150812. SKU produktu: 5900717150812. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
       "brand": "N",
       "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+=======
+      "description": "Marka: N. Kategoria produktu: Uroda > Makijaż > Makijaż twarzy > Kremy koloryzujące. Kod EAN: 5900717150812. SKU produktu: 5900717150812. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "N",
+      "categoryId": "c5c6e436-4f60-5e84-8d09-aa2fdca0d919",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "sku": "5900717150812",
       "ean": "5900717150812"
     },
@@ -5241,7 +5563,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 85.79,
+        "amount": 62.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5285,7 +5607,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 50.59,
+        "amount": 36.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5527,7 +5849,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 69.29,
+        "amount": 50.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5659,7 +5981,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 86.72,
+=======
+        "amount": 68.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5681,7 +6007,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 63.44,
+=======
+        "amount": 47.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5703,7 +6033,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 80.29,
+        "amount": 58.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5747,7 +6077,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 47.29,
+        "amount": 34.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5769,7 +6099,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 43.99,
+        "amount": 31.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5791,7 +6121,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 43.99,
+        "amount": 29.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5835,7 +6165,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 72.59,
+        "amount": 52.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5879,7 +6209,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 62.69,
+        "amount": 45.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5923,7 +6253,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 83.59,
+        "amount": 60.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5945,7 +6275,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -5967,7 +6297,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6055,7 +6385,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 47.29,
+        "amount": 34.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6165,7 +6495,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 60.49,
+        "amount": 43.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6209,7 +6539,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 69.29,
+        "amount": 50.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6253,7 +6583,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 69.29,
+        "amount": 50.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6275,7 +6605,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6297,7 +6627,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 67.09,
+        "amount": 48.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6341,7 +6671,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 48.39,
+        "amount": 35.19,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6451,7 +6781,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 54.99,
+        "amount": 39.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6473,7 +6803,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 68.19,
+        "amount": 49.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6556,7 +6886,11 @@
       "ean": "5900717157118"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 5,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -6600,7 +6934,7 @@
       "ean": "5900717158214"
     },
     "stock": {
-      "quantity": 3,
+      "quantity": 2,
       "unit": "UNIT"
     },
     "price": {
@@ -6627,7 +6961,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 61.59,
+        "amount": 44.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6649,7 +6983,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 82.49,
+        "amount": 59.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6671,7 +7005,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 59.39,
+        "amount": 39.19,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6693,7 +7027,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 65.99,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6737,7 +7071,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 98.99,
+        "amount": 63.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6781,7 +7115,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 98.99,
+        "amount": 71.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6825,7 +7159,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 76.99,
+        "amount": 55.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6913,7 +7247,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 74.79,
+        "amount": 54.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6935,7 +7269,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 60.49,
+        "amount": 43.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -6996,7 +7330,11 @@
       "ean": "5900717149069"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -7023,7 +7361,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 38.49,
+        "amount": 25.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7045,7 +7383,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 39.59,
+        "amount": 28.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7067,7 +7405,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 58.29,
+        "amount": 42.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7089,7 +7427,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 34.09,
+        "amount": 24.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7133,7 +7471,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 54.99,
+        "amount": 38.4,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7155,7 +7493,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 29.69,
+        "amount": 21.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7199,7 +7537,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 50.59,
+        "amount": 36.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7221,7 +7559,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 52.79,
+        "amount": 38.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7265,7 +7603,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 46.19,
+        "amount": 33.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7309,7 +7647,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 70.39,
+        "amount": 51.19,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7331,7 +7669,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 43.99,
+        "amount": 31.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7353,7 +7691,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 63.79,
+        "amount": 46.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7419,7 +7757,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 35.19,
+        "amount": 25.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7441,7 +7779,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 60.49,
+        "amount": 43.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -7903,7 +8241,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.99,
+=======
+        "amount": 76.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8189,7 +8531,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 32.99,
+        "amount": 23.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8233,7 +8575,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 39.99,
+=======
+        "amount": 34.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8255,7 +8601,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 59.99,
+=======
+        "amount": 52.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8343,7 +8693,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 28.79,
+=======
+        "amount": 25.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8365,7 +8719,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 63.99,
+=======
+        "amount": 55.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8409,7 +8767,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 60.79,
+=======
+        "amount": 53.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8431,7 +8793,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 85.59,
+=======
+        "amount": 74.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8453,7 +8819,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 43.99,
+=======
+        "amount": 38.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8475,7 +8845,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 60.79,
+=======
+        "amount": 53.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8519,7 +8893,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 44.79,
+=======
+        "amount": 39.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -8541,7 +8919,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 61.59,
+=======
+        "amount": 53.89,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -9003,7 +9385,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 142.99,
+        "amount": 103.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -9047,7 +9429,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 109.99,
+        "amount": 79.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -9091,7 +9473,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 126.49,
+        "amount": 52.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -9189,9 +9571,9 @@
     "externalId": "2932",
     "product": {
       "name": "Wax Tricho Maska przyspieszająca wzrost włosów - 240ml",
-      "description": "Marka: Wax. Kategoria produktu: Uroda > Pielęgnacja > Pielęgnacja włosów > Maski do włosów. Kod EAN: 5901986060574. SKU produktu: 5901986060574. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "description": "Marka: Wax. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do włosów > Odżywki, maski, balsamy do włosów. Kod EAN: 5901986060574. SKU produktu: 5901986060574. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
       "brand": "Wax",
-      "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9",
+      "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
       "sku": "5901986060574",
       "ean": "5901986060574"
     },
@@ -9245,7 +9627,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 115.49,
+        "amount": 83.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -9465,7 +9847,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 54.99,
+        "amount": 39.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -10279,7 +10661,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 69.29,
+        "amount": 25.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -10323,7 +10705,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 72.59,
+        "amount": 52.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -10367,7 +10749,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 83.59,
+        "amount": 60.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -10411,7 +10793,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 54.99,
+        "amount": 39.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -10455,7 +10837,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 100.09,
+        "amount": 72.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -11005,7 +11387,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 26.29,
+        "amount": 19.12,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -11027,7 +11409,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 98.99,
+        "amount": 31.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -11290,7 +11672,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 93.49,
+        "amount": 67.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -11400,7 +11782,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 87.99,
+        "amount": 63.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -11444,7 +11826,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 39.59,
+        "amount": 28.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -11554,7 +11936,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 35.19,
+        "amount": 25.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12632,7 +13014,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 62.69,
+        "amount": 45.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12654,7 +13036,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 136.39,
+        "amount": 92.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12676,7 +13058,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 68.19,
+        "amount": 49.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12698,7 +13080,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 98.99,
+        "amount": 39.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12720,7 +13102,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 54.99,
+        "amount": 39.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12742,7 +13124,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 75.89,
+        "amount": 55.19,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12764,7 +13146,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 116.59,
+        "amount": 84.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12786,7 +13168,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 117.69,
+        "amount": 85.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12808,7 +13190,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 68.19,
+        "amount": 49.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12830,7 +13212,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 76.99,
+        "amount": 55.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12852,7 +13234,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 109.99,
+        "amount": 79.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -12913,7 +13295,7 @@
       "ean": "3337875656764"
     },
     "stock": {
-      "quantity": 4,
+      "quantity": 5,
       "unit": "UNIT"
     },
     "price": {
@@ -12979,7 +13361,11 @@
       "ean": "3337875537315"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 8,
+=======
+      "quantity": 13,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -13269,7 +13655,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 46.19,
+        "amount": 33.59,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -13313,7 +13699,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 72.59,
+        "amount": 52.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -13335,7 +13721,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 53.89,
+        "amount": 39.19,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -13466,7 +13852,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 76.99,
+        "amount": 55.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -13488,7 +13874,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 93.49,
+        "amount": 67.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -13510,7 +13896,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 98.99,
+        "amount": 71.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -14011,7 +14397,11 @@
       "ean": "5903031286427"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 6,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -14165,7 +14555,11 @@
       "ean": "5907377138365"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 8,
+=======
+      "quantity": 15,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -14231,7 +14625,11 @@
       "ean": "5907377136880"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -14781,7 +15179,11 @@
       "ean": "5903031280906"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 6,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -14891,7 +15293,7 @@
       "ean": "5907377137726"
     },
     "stock": {
-      "quantity": 0,
+      "quantity": 1,
       "unit": "UNIT"
     },
     "price": {
@@ -15353,7 +15755,11 @@
       "ean": "5904960018691"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 7,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -15485,7 +15891,11 @@
       "ean": "5904960015096"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 10,
+=======
+      "quantity": 11,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -15865,7 +16275,11 @@
       "ean": "5904960010404"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 11,
+=======
+      "quantity": 20,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -16173,7 +16587,11 @@
       "ean": "5904960016123"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 5,
+=======
+      "quantity": 0,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -16437,7 +16855,11 @@
       "ean": "5904960017731"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 4,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -16569,7 +16991,11 @@
       "ean": "5907774335022"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 25,
+=======
+      "quantity": 5,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -16679,7 +17105,11 @@
       "ean": "5907774335053"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 10,
+=======
+      "quantity": 0,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -16767,7 +17197,11 @@
       "ean": "5902020661610"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 8,
+=======
+      "quantity": 17,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17031,7 +17465,11 @@
       "ean": "5903060616158"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 19,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17141,7 +17579,11 @@
       "ean": "5906204006549"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 76,
+=======
+      "quantity": 26,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17185,7 +17627,11 @@
       "ean": "5906204021894"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 15,
+=======
+      "quantity": 17,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17383,7 +17829,11 @@
       "ean": "5900161004488"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 10,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17537,7 +17987,11 @@
       "ean": "3337875492799"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 9,
+=======
+      "quantity": 5,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17603,7 +18057,11 @@
       "ean": "8032472027515"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -17735,12 +18193,12 @@
       "ean": "8032472004707"
     },
     "stock": {
-      "quantity": 0,
+      "quantity": 1,
       "unit": "UNIT"
     },
     "price": {
       "grossPrice": {
-        "amount": 65.45,
+        "amount": 44.79,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -18065,7 +18523,7 @@
       "ean": "5902802703101"
     },
     "stock": {
-      "quantity": 8,
+      "quantity": 9,
       "unit": "UNIT"
     },
     "price": {
@@ -18087,7 +18545,11 @@
       "ean": "8001841896410"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 0,
+=======
+      "quantity": 1,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -18114,7 +18576,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 68.69,
+        "amount": 71.97,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -18153,7 +18615,11 @@
       "ean": "3662042003806"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 15,
+=======
+      "quantity": 10,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -18175,7 +18641,11 @@
       "ean": "3662042003875"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 7,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -18791,7 +19261,11 @@
       "ean": "5906716507633"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 5,
+=======
+      "quantity": 9,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -19429,7 +19903,11 @@
       "ean": "4008491127820"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 4,
+=======
+      "quantity": 9,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -19473,7 +19951,11 @@
       "ean": "5902020661757"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 7,
+=======
+      "quantity": 31,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -19495,7 +19977,11 @@
       "ean": "5902020661719"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 4,
+=======
+      "quantity": 1,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -19847,7 +20333,11 @@
       "ean": "5902020661634"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 5,
+=======
+      "quantity": 1,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -20243,7 +20733,11 @@
       "ean": "5906204015114"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 13,
+=======
+      "quantity": 14,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -20661,7 +21155,7 @@
       "ean": "5903031284218"
     },
     "stock": {
-      "quantity": 3,
+      "quantity": 5,
       "unit": "UNIT"
     },
     "price": {
@@ -20815,7 +21309,11 @@
       "ean": "5907368848518"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 0,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -20991,7 +21489,11 @@
       "ean": "5907377131984"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -21987,7 +22489,11 @@
       "ean": "5905279070097"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 3,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -22075,7 +22581,11 @@
       "ean": "5905279070103"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 53,
+=======
+      "quantity": 63,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -22669,7 +23179,11 @@
       "ean": "5901330009563"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 11,
+=======
+      "quantity": 18,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -22691,7 +23205,7 @@
       "ean": "5901330066900"
     },
     "stock": {
-      "quantity": 1,
+      "quantity": 0,
       "unit": "UNIT"
     },
     "price": {
@@ -24517,7 +25031,11 @@
       "ean": "5902020661375"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 136,
+=======
+      "quantity": 171,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -24539,7 +25057,11 @@
       "ean": "5902020661405"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 6,
+=======
+      "quantity": 9,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -24605,7 +25127,11 @@
       "ean": "5900161006093"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 191,
+=======
+      "quantity": 16,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -24627,7 +25153,11 @@
       "ean": "5900161006086"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 1,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -24649,7 +25179,11 @@
       "ean": "5900161004150"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 95,
+=======
+      "quantity": 24,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -25925,12 +26459,20 @@
       "ean": "5904386000690"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 5,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 21.99,
+=======
+        "amount": 15.1,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -26277,7 +26819,11 @@
       "ean": "5060072605898"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 6,
+=======
+      "quantity": 5,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -26409,7 +26955,7 @@
       "ean": "5907501110021"
     },
     "stock": {
-      "quantity": 1,
+      "quantity": 0,
       "unit": "UNIT"
     },
     "price": {
@@ -26915,7 +27461,11 @@
       "ean": "5906204019655"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 7,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -26937,7 +27487,11 @@
       "ean": "5906204021962"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 7,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -27905,7 +28459,11 @@
       "ean": "5903111160135"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 30,
+=======
+      "quantity": 32,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -28152,7 +28710,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 135.99,
+=======
+        "amount": 118.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28196,7 +28758,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 92.79,
+=======
+        "amount": 81.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28218,7 +28784,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 127.99,
+=======
+        "amount": 111.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28240,7 +28810,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 119.99,
+=======
+        "amount": 104.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28257,7 +28831,11 @@
       "ean": "3282770204681"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 24,
+=======
+      "quantity": 28,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -28284,7 +28862,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 23.19,
+=======
+        "amount": 20.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28306,7 +28888,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 87.99,
+=======
+        "amount": 76.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28328,7 +28914,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 91.99,
+=======
+        "amount": 80.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28350,7 +28940,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 58.39,
+=======
+        "amount": 51.09,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -28372,7 +28966,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 63.99,
+=======
+        "amount": 55.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -29142,7 +29740,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 54.99,
+        "amount": 39.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -29164,7 +29762,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 69.29,
+        "amount": 47.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30022,7 +30620,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 51.19,
+=======
+        "amount": 44.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30088,7 +30690,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 33.59,
+=======
+        "amount": 29.39,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30110,7 +30716,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.69,
+=======
+        "amount": 38.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30176,7 +30786,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 55.99,
+=======
+        "amount": 48.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30198,7 +30812,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 47.99,
+=======
+        "amount": 41.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30220,7 +30838,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 31.99,
+=======
+        "amount": 27.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30242,7 +30864,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 48.79,
+=======
+        "amount": 42.69,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30286,7 +30912,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 31.99,
+=======
+        "amount": 27.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30308,7 +30938,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 43.99,
+=======
+        "amount": 38.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30330,7 +30964,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 52.79,
+=======
+        "amount": 46.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30352,7 +30990,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 31.99,
+=======
+        "amount": 27.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30374,7 +31016,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 50.39,
+=======
+        "amount": 44.09,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30396,7 +31042,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 31.99,
+=======
+        "amount": 27.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30418,7 +31068,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 43.19,
+=======
+        "amount": 37.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30440,7 +31094,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 40.79,
+=======
+        "amount": 35.69,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30462,7 +31120,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 52.79,
+=======
+        "amount": 46.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30484,7 +31146,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 58.39,
+=======
+        "amount": 51.09,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30506,7 +31172,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 31.19,
+=======
+        "amount": 27.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30528,7 +31198,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 34.39,
+=======
+        "amount": 27.29,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30550,7 +31224,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 39.99,
+=======
+        "amount": 34.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30572,7 +31250,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 43.19,
+=======
+        "amount": 37.79,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30594,7 +31276,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 31.99,
+=======
+        "amount": 27.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30616,7 +31302,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 63.99,
+=======
+        "amount": 55.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30633,12 +31323,20 @@
       "ean": "3282770390469"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 1,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 95.99,
+=======
+        "amount": 83.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30660,7 +31358,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 52.79,
+=======
+        "amount": 46.19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -30699,7 +31401,11 @@
       "ean": "3522930004585"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 8,
+=======
+      "quantity": 9,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -30721,7 +31427,11 @@
       "ean": "3522930004608"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 1,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -30853,7 +31563,11 @@
       "ean": "3522930004356"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 3,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -31183,7 +31897,11 @@
       "ean": "3522930003595"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 1,
+=======
+      "quantity": 2,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -31249,7 +31967,11 @@
       "ean": "3522930003823"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 22,
+=======
+      "quantity": 26,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -31271,7 +31993,11 @@
       "ean": "3522930004035"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -31298,7 +32024,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 93.52,
+=======
+        "amount": 79.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -31403,7 +32133,11 @@
       "ean": "3522930003861"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 38,
+=======
+      "quantity": 32,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -31821,7 +32555,11 @@
       "ean": "3522930004042"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 8,
+=======
+      "quantity": 14,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -31931,7 +32669,11 @@
       "ean": "3522930003304"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 9,
+=======
+      "quantity": 11,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -32354,7 +33096,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 71.99,
+=======
+        "amount": 62.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -32481,7 +33227,11 @@
       "ean": "5903031287585"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 4,
+=======
+      "quantity": 6,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -32525,7 +33275,7 @@
       "ean": "5903031286748"
     },
     "stock": {
-      "quantity": 5,
+      "quantity": 7,
       "unit": "UNIT"
     },
     "price": {
@@ -32547,7 +33297,11 @@
       "ean": "5903031280944"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 34,
+=======
+      "quantity": 11,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -32948,7 +33702,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 76.99,
+        "amount": 55.99,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -32970,7 +33724,7 @@
     },
     "price": {
       "grossPrice": {
-        "amount": 69.29,
+        "amount": 50.39,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -33190,7 +33944,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 191.99,
+=======
+        "amount": 167.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -33207,12 +33965,16 @@
       "ean": "3282779441476"
     },
     "stock": {
-      "quantity": 2,
+      "quantity": 1,
       "unit": "UNIT"
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 159.99,
+=======
+        "amount": 139.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -33256,7 +34018,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 239.99,
+=======
+        "amount": 329.99,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"
@@ -33273,7 +34039,11 @@
       "ean": "3522930004592"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 0,
+=======
+      "quantity": 4,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -33339,7 +34109,11 @@
       "ean": "5902596593056"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 2,
+=======
+      "quantity": 3,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -33361,7 +34135,11 @@
       "ean": "5907573300399"
     },
     "stock": {
+<<<<<<< HEAD
       "quantity": 13,
+=======
+      "quantity": 19,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "unit": "UNIT"
     },
     "price": {
@@ -33388,7 +34166,11 @@
     },
     "price": {
       "grossPrice": {
+<<<<<<< HEAD
         "amount": 131.99,
+=======
+        "amount": 181.49,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         "currency": "PLN"
       },
       "taxRateInfo": "23%"

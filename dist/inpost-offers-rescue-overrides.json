@@ -42,5 +42,30 @@
       },
       "taxRateInfo": "23%"
     }
+<<<<<<< HEAD
+=======
+  },
+  {
+    "externalId": "5866",
+    "product": {
+      "name": "Tisane Balsam do ust w sztyfcie",
+      "description": "Marka: Tisane. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki. Kod EAN: 5904386000669. SKU produktu: 5904386000669. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Tisane",
+      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+      "sku": "5904386000669",
+      "ean": "5904386000669"
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 21.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%"
+    }
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
   }
 ]

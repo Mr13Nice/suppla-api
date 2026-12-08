@@ -7,9 +7,15 @@
     "csvRows": 2143,
     "uniqueEans": 1869,
     "rowsWithoutEan": 274,
+<<<<<<< HEAD
     "hintsFound": 1545,
     "hintsNotFound": 109,
     "requestErrors": 215,
+=======
+    "hintsFound": 1659,
+    "hintsNotFound": 210,
+    "requestErrors": 0,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
     "hintsWithCategoryNotInCategoryMap": 2
   },
   "rowsWithoutEan": [
@@ -4803,7 +4809,11 @@
     },
     {
       "ean": "5900717150812",
+<<<<<<< HEAD
       "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+=======
+      "categoryId": "c5c6e436-4f60-5e84-8d09-aa2fdca0d919",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "productCount": 1,
       "examples": [
         {
@@ -7681,20 +7691,6 @@
           "name": "Wax Tricho Szampon wzmacniający przeciw wypadaniu włosów",
           "sku": "5901986060420",
           "categories": "Dermokosmetyki, Dermokosmetyki > do Włosów, Dermokosmetyki > do Włosów > Szampony do włosów"
-        }
-      ],
-      "validInCategoryMap": true
-    },
-    {
-      "ean": "5901986060574",
-      "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9",
-      "productCount": 1,
-      "examples": [
-        {
-          "externalId": "2932",
-          "name": "Wax Tricho Maska przyspieszająca wzrost włosów - 240ml",
-          "sku": "5901986060574",
-          "categories": ""
         }
       ],
       "validInCategoryMap": true
@@ -13350,7 +13346,7 @@
           "externalId": "4773",
           "name": "Möller’s Mój Pierwszy Tran Norweski",
           "sku": "7070866027612",
-          "categories": "Macierzyństwo > Dla dzieci, Macierzyństwo > Dla dzieci > Odporność, Suplementy Diety > Odporność, Suplementy Diety > Odporność > Oleje i trany, Suplementy Diety"
+          "categories": "Macierzyństwo > Dla dzieci, Suplementy Diety > Odporność, Macierzyństwo > Dla dzieci > Odporność, Suplementy Diety > Odporność > Oleje i trany, Suplementy Diety"
         }
       ],
       "validInCategoryMap": true
@@ -18923,6 +18919,23 @@
           "name": "Eau Thermale Avène - Naturalny fluid korygujący w płynie Couvrance",
           "sku": "3282770100532",
           "categories": "Dermokosmetyki, Dermokosmetyki > do Twarzy, Fluid, Dermokosmetyki > do Twarzy > Fluid, Dermokosmetyki > do Twarzy > Ochrona przeciwsłoneczna"
+<<<<<<< HEAD
+=======
+        }
+      ],
+      "validInCategoryMap": true
+    },
+    {
+      "ean": "3282779003124",
+      "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "productCount": 1,
+      "examples": [
+        {
+          "externalId": "6896",
+          "name": "Eau Thermale Avène - Woda termalna Avène",
+          "sku": "3282779003124",
+          "categories": "Dermokosmetyki > Certyfikowane, Dermokosmetyki, Dermokosmetyki > dla Dziecka, Dermokosmetyki > do Twarzy, Dermokosmetyki > do Twarzy > Mgiełki i wody termalne"
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
         }
       ],
       "validInCategoryMap": true
@@ -23508,6 +23521,37 @@
       ]
     },
     {
+<<<<<<< HEAD
+=======
+      "ean": "5901986060574",
+      "reason": "HINT_NOT_FOUND_404",
+      "status": 404,
+      "productCount": 1,
+      "examples": [
+        {
+          "externalId": "2932",
+          "name": "Wax Tricho Maska przyspieszająca wzrost włosów - 240ml",
+          "sku": "5901986060574",
+          "categories": ""
+        }
+      ]
+    },
+    {
+      "ean": "5906948846791",
+      "reason": "HINT_NOT_FOUND_404",
+      "status": 404,
+      "productCount": 1,
+      "examples": [
+        {
+          "externalId": "2955",
+          "name": "Wax Henna Daily Mist Odżywka do włosów jasnych - 100ml",
+          "sku": "5906948846791",
+          "categories": ""
+        }
+      ]
+    },
+    {
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "ean": "3401346673106",
       "reason": "HINT_NOT_FOUND_404",
       "status": 404,
@@ -24544,6 +24588,7 @@
       ]
     }
   ],
+<<<<<<< HEAD
   "errors": [
     {
       "ean": "5907718948844",
@@ -27771,6 +27816,9 @@
       ]
     }
   ],
+=======
+  "errors": [],
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
   "categoryNotInCategoryMap": [
     {
       "ean": "5904960017120",

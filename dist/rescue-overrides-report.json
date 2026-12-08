@@ -37,7 +37,11 @@
     "generationErrorsFile": "dist\\csv-generation-errors.json",
     "syncErrorsFile": "dist\\send-sync-errors.json",
     "rejectedHintProducts": 0,
+<<<<<<< HEAD
     "syncCategoryIncorrectProducts": 7
+=======
+    "syncCategoryIncorrectProducts": 10
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
   },
   "categoryTree": {
     "totalCategories": 9155,
@@ -46,6 +50,7 @@
   },
   "totals": {
     "csvRows": 2143,
+<<<<<<< HEAD
     "variationRows": 3,
     "variationParentRowsResolved": 3,
     "variationParentRowsMissing": 0,
@@ -59,6 +64,21 @@
     "blockingSkippedProducts": 0,
     "productsWithoutImages": 0,
     "generatedDescriptions": 2,
+=======
+    "variationRows": 4,
+    "variationParentRowsResolved": 4,
+    "variationParentRowsMissing": 0,
+    "variationOffersGenerated": 4,
+    "variationRowsSkipped": 0,
+    "variableParentRowsSkipped": 0,
+    "rescueCandidates": 10,
+    "rescueSkippedSameRejectedCategory": 3,
+    "offersToCreate": 7,
+    "skippedProducts": 3,
+    "blockingSkippedProducts": 0,
+    "productsWithoutImages": 0,
+    "generatedDescriptions": 7,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
     "unresolvedCategories": 0,
     "rejectedCategoryHints": 0,
     "hintCategoryWarnings": 0,
@@ -75,7 +95,11 @@
   },
   "categoryResolution": {
     "byMethod": {
+<<<<<<< HEAD
       "override-exact": 2
+=======
+      "override-exact": 7
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
     },
     "rejectedHintReasons": {},
     "hintWarningReasons": {}

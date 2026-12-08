@@ -1,6 +1,10 @@
 {
   "version": 1,
+<<<<<<< HEAD
   "updatedAt": "2026-12-08T09:20:50.223Z",
+=======
+  "updatedAt": "2026-11-24T11:52:19.338Z",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
   "sources": [
     {
       "id": "openbeautyfacts",

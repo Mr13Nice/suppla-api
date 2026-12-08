@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
   "generatedAt": "2026-12-08T09:20:49.952Z",
   "updatedAt": "2026-12-08T09:20:50.223Z",
+=======
+  "generatedAt": "2026-11-24T11:52:13.360Z",
+  "updatedAt": "2026-11-24T11:52:19.338Z",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
   "status": "complete",
   "files": {
     "csvFile": "suppla-oferta.csv",

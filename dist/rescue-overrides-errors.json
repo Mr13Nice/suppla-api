@@ -1,6 +1,7 @@
 {
   "summary": {
     "csvRows": 2143,
+<<<<<<< HEAD
     "variationRows": 3,
     "variationParentRowsResolved": 3,
     "variationParentRowsMissing": 0,
@@ -14,6 +15,21 @@
     "blockingSkippedProducts": 0,
     "productsWithoutImages": 0,
     "generatedDescriptions": 2,
+=======
+    "variationRows": 4,
+    "variationParentRowsResolved": 4,
+    "variationParentRowsMissing": 0,
+    "variationOffersGenerated": 4,
+    "variationRowsSkipped": 0,
+    "variableParentRowsSkipped": 0,
+    "rescueCandidates": 10,
+    "rescueSkippedSameRejectedCategory": 3,
+    "offersToCreate": 7,
+    "skippedProducts": 3,
+    "blockingSkippedProducts": 0,
+    "productsWithoutImages": 0,
+    "generatedDescriptions": 7,
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
     "unresolvedCategories": 0,
     "rejectedCategoryHints": 0,
     "hintCategoryWarnings": 0,
@@ -30,6 +46,7 @@
   },
   "skippedProducts": [
     {
+<<<<<<< HEAD
       "externalId": "4696",
       "name": "ZzzQuil Natura Żelki o smaku owoców leśnych - 60szt",
       "sku": "8001841896489",
@@ -77,6 +94,13 @@
       "sku": "5702071502463",
       "ean": "5702071502463",
       "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+=======
+      "externalId": "4616",
+      "name": "Immunomix Plus Syrop",
+      "sku": "8032472018742",
+      "ean": "8032472018742",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "matchedBy": "override-exact",
       "matchedWooCategory": "Suplementy Diety > Samopoczucie i energia > Bezsenność",
       "matchedInpostCategory": "direct-id",
@@ -254,6 +278,15 @@
       "name": "Artresan Optima 1 a Day - 36szt",
       "originalLength": 0,
       "finalLength": 265
+<<<<<<< HEAD
+=======
+    },
+    {
+      "externalId": "5866",
+      "name": "Tisane Balsam do ust w sztyfcie",
+      "originalLength": 0,
+      "finalLength": 257
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
     }
   ],
   "unresolvedCategories": [],
@@ -265,6 +298,7 @@
   "inpostCurrentCategoryPreserved": [],
   "rescueSkippedSameRejectedCategory": [
     {
+<<<<<<< HEAD
       "externalId": "4696",
       "name": "ZzzQuil Natura Żelki o smaku owoców leśnych - 60szt",
       "sku": "8001841896489",
@@ -312,6 +346,13 @@
       "sku": "5702071502463",
       "ean": "5702071502463",
       "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+=======
+      "externalId": "4616",
+      "name": "Immunomix Plus Syrop",
+      "sku": "8032472018742",
+      "ean": "8032472018742",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "matchedBy": "override-exact",
       "matchedWooCategory": "Suplementy Diety > Samopoczucie i energia > Bezsenność",
       "matchedInpostCategory": "direct-id",

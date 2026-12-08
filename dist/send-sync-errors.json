@@ -1,12 +1,119 @@
 {
   "summary": {
-    "errors": 1,
+    "errors": 2,
     "duplicateExternalIdsInInPost": 384,
     "skippedTerminalDuplicates": 0,
     "skippedNonCanonicalDuplicates": 0,
     "skippedOnlyTerminalMatches": 0
   },
   "errors": [
+    {
+      "ok": false,
+      "action": "PATCH",
+      "externalId": "4226",
+      "offerId": "a1df9303-db3f-4b18-b136-714f92e49a57",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+          "sku": "5904960017113",
+          "ean": "5904960017113"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "a1df9303-db3f-4b18-b136-714f92e49a57",
+            "status": "PENDING",
+            "product": {
+              "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
+              "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "D-Vitum",
+              "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "5904960017113",
+              "manufacturerProductNumber": null,
+              "ean": "5904960017113",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 0,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 19.79,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 19.79,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "4226",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-07-28T12:11:20.708Z",
+            "updatedAt": "2026-11-24T12:44:02.145387069Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": {
+        "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ]
+      }
+    },
     {
       "ok": false,
       "action": "PATCH",
@@ -85,13 +192,17 @@
             },
             "priceProgram": null,
             "createdAt": "2026-11-16T11:13:13.401Z",
+<<<<<<< HEAD
             "updatedAt": "2026-12-08T10:09:22.302348724Z"
+=======
+            "updatedAt": "2026-11-24T12:44:06.105381926Z"
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
           }
         }
       },
       "postWriteValidation": {
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -105,7 +216,7 @@
       "error": {
         "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -119,6 +230,113 @@
     {
       "ok": false,
       "action": "PATCH",
+      "externalId": "4226",
+      "offerId": "a1df9303-db3f-4b18-b136-714f92e49a57",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+          "sku": "5904960017113",
+          "ean": "5904960017113"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "a1df9303-db3f-4b18-b136-714f92e49a57",
+            "status": "PENDING",
+            "product": {
+              "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
+              "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "D-Vitum",
+              "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "5904960017113",
+              "manufacturerProductNumber": null,
+              "ean": "5904960017113",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 0,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 19.79,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 19.79,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "4226",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-07-28T12:11:20.708Z",
+            "updatedAt": "2026-11-24T12:44:02.145387069Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": {
+        "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ]
+      }
+    },
+    {
+      "ok": false,
+      "action": "PATCH",
       "externalId": "4614",
       "offerId": "c1b96630-8c34-426b-844a-a29cda84bdd1",
       "changedFields": [
@@ -194,13 +412,17 @@
             },
             "priceProgram": null,
             "createdAt": "2026-11-16T11:13:13.401Z",
+<<<<<<< HEAD
             "updatedAt": "2026-12-08T10:09:22.302348724Z"
+=======
+            "updatedAt": "2026-11-24T12:44:06.105381926Z"
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
           }
         }
       },
       "postWriteValidation": {
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -214,7 +436,7 @@
       "error": {
         "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -5973,11 +6195,11 @@
         "40edf804-3557-4a8e-93e2-c4fbfee0c9ca"
       ],
       "statuses": [
-        "PUBLISHED",
+        "SOLDOUT",
         "REJECTED"
       ],
       "selectedPatchOfferId": "5916172c-4378-4c63-b1dd-69b9cd5c8fc4",
-      "selectedPatchStatus": "PUBLISHED",
+      "selectedPatchStatus": "SOLDOUT",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -6337,11 +6559,11 @@
         "17753d65-a160-4cf3-afdc-ac1a0fb577d7"
       ],
       "statuses": [
-        "SOLDOUT",
+        "PUBLISHED",
         "REJECTED"
       ],
       "selectedPatchOfferId": "2bfabe96-2fd0-469b-ba63-c9b9e9f6c22a",
-      "selectedPatchStatus": "SOLDOUT",
+      "selectedPatchStatus": "PUBLISHED",
       "skippedBySync": [
         {
           "reason": "non-canonical-duplicate",
@@ -11704,9 +11926,342 @@
       ]
     }
   ],
+<<<<<<< HEAD
   "skippedDuplicates": [],
   "patchPlannedOrApplied": [
     {
+=======
+  "skippedDuplicates": [
+    {
+      "ok": true,
+      "action": "SKIP_DUPLICATE_NON_CANONICAL",
+      "externalId": "3405",
+      "offerId": "037c7812-a9cc-49e9-86b1-eb7d6edf2937",
+      "status": "REJECTED",
+      "skipReason": "non-canonical-duplicate",
+      "selectedOfferId": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+      "selectedStatus": "PENDING",
+      "changedFields": [],
+      "changedSubfields": {},
+      "patchBody": null,
+      "skippedOffer": {
+        "offerId": "037c7812-a9cc-49e9-86b1-eb7d6edf2937",
+        "externalId": "3405",
+        "status": "REJECTED",
+        "name": "Vitella Zn Krem witaminowy",
+        "ean": "7640114911095",
+        "sku": "7640114911095",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "updatedAt": "2026-07-14T11:26:53.656Z",
+        "createdAt": "2026-05-22T14:51:37.034Z"
+      },
+      "selectedOffer": {
+        "offerId": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+        "externalId": "3405",
+        "status": "PENDING",
+        "name": "Vitella Zn Krem witaminowy",
+        "ean": "7640114911095",
+        "sku": "7640114911095",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "updatedAt": "2026-11-24T12:07:42.039Z",
+        "createdAt": "2026-05-25T13:25:16.436Z"
+      }
+    }
+  ],
+  "patchPlannedOrApplied": [
+    {
+      "ok": true,
+      "action": "PATCH",
+      "externalId": "3405",
+      "offerId": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: Vitella. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp. Kod EAN: 7640114911095. SKU produktu: 7640114911095. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "Vitella Zn Krem witaminowy",
+          "description": "Marka: Vitella. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp. Kod EAN: 7640114911095. SKU produktu: 7640114911095. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Vitella",
+          "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+          "sku": "7640114911095",
+          "ean": "7640114911095"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+            "status": "PENDING",
+            "product": {
+              "name": "Vitella Zn Krem witaminowy",
+              "description": "Marka: Vitella. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp. Kod EAN: 7640114911095. SKU produktu: 7640114911095. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "Vitella",
+              "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "7640114911095",
+              "manufacturerProductNumber": null,
+              "ean": "7640114911095",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 2,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 72.59,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 72.59,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "3405",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-05-25T13:25:16.436Z",
+            "updatedAt": "2026-11-24T12:44:00.157187466Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "PUBLISHED",
+        "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+        "validationErrors": [],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": null
+    },
+    {
+      "ok": false,
+      "action": "PATCH",
+      "externalId": "4226",
+      "offerId": "a1df9303-db3f-4b18-b136-714f92e49a57",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+          "sku": "5904960017113",
+          "ean": "5904960017113"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "a1df9303-db3f-4b18-b136-714f92e49a57",
+            "status": "PENDING",
+            "product": {
+              "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
+              "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "D-Vitum",
+              "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "5904960017113",
+              "manufacturerProductNumber": null,
+              "ean": "5904960017113",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 0,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 19.79,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 19.79,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "4226",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-07-28T12:11:20.708Z",
+            "updatedAt": "2026-11-24T12:44:02.145387069Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": {
+        "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
+        "status": "PENDING",
+        "categoryId": "c1a9f74c-9a44-519d-9522-fdcab4bc7ac9",
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Dla dzieci > Zdrowie i higiena dziecka > Urządzenia medyczne dla dzieci > Pozostałe urządzenia medyczne dla dzieci' jest nieprawidłowa."
+          }
+        ]
+      }
+    },
+    {
+      "ok": true,
+      "action": "PATCH",
+      "externalId": "4242",
+      "offerId": "9ea5de41-a04f-4fd4-8c56-18dd6b6f2c5a",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017120. SKU produktu: 5904960017120. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "D-Vitum 1000 j.m. dla dzieci - 30szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017120. SKU produktu: 5904960017120. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+          "sku": "5904960017120",
+          "ean": "5904960017120"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "9ea5de41-a04f-4fd4-8c56-18dd6b6f2c5a",
+            "status": "PENDING",
+            "product": {
+              "name": "D-Vitum 1000 j.m. dla dzieci - 30szt",
+              "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017120. SKU produktu: 5904960017120. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "D-Vitum",
+              "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "5904960017120",
+              "manufacturerProductNumber": null,
+              "ean": "5904960017120",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 0,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 23.65,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 23.65,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "4242",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-07-28T12:11:29.238Z",
+            "updatedAt": "2026-11-24T12:44:04.142104818Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "SOLDOUT",
+        "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+        "validationErrors": [],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": null
+    },
+    {
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "ok": false,
       "action": "PATCH",
       "externalId": "4614",
@@ -11784,13 +12339,17 @@
             },
             "priceProgram": null,
             "createdAt": "2026-11-16T11:13:13.401Z",
+<<<<<<< HEAD
             "updatedAt": "2026-12-08T10:09:22.302348724Z"
+=======
+            "updatedAt": "2026-11-24T12:44:06.105381926Z"
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
           }
         }
       },
       "postWriteValidation": {
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -11804,7 +12363,7 @@
       "error": {
         "message": "InPost zwrocil bledy walidacji po synchronizacji oferty.",
         "status": "PENDING",
-        "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+        "categoryId": "2527c48c-f25e-50c0-b2bf-3dc6500af8e6",
         "validationErrors": [
           {
             "validationCode": "CATEGORY_INCORRECT",
@@ -11816,6 +12375,101 @@
     {
       "ok": true,
       "action": "PATCH",
+<<<<<<< HEAD
+=======
+      "externalId": "4943",
+      "offerId": "9595181d-c892-4af3-9474-3a11d5605564",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: Detramax. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ krążenia. Kod EAN: 5903111410643. SKU produktu: 5903111410643. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "Detramax Plus - 60szt",
+          "description": "Marka: Detramax. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ krążenia. Kod EAN: 5903111410643. SKU produktu: 5903111410643. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Detramax",
+          "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+          "sku": "5903111410643",
+          "ean": "5903111410643"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "9595181d-c892-4af3-9474-3a11d5605564",
+            "status": "PENDING",
+            "product": {
+              "name": "Detramax Plus - 60szt",
+              "description": "Marka: Detramax. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ krążenia. Kod EAN: 5903111410643. SKU produktu: 5903111410643. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "Detramax",
+              "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "5903111410643",
+              "manufacturerProductNumber": null,
+              "ean": "5903111410643",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 1,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 38.23,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 38.23,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "4943",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-07-28T12:12:37.575Z",
+            "updatedAt": "2026-11-24T12:44:08.072514689Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "PUBLISHED",
+        "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+        "validationErrors": [],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": null
+    },
+    {
+      "ok": true,
+      "action": "PATCH",
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
       "externalId": "5103",
       "offerId": "23319503-385c-444e-9647-1d1b1a26c794",
       "changedFields": [
@@ -11891,7 +12545,11 @@
             },
             "priceProgram": null,
             "createdAt": "2026-07-28T12:13:12.766Z",
+<<<<<<< HEAD
             "updatedAt": "2026-12-08T10:09:24.289936282Z"
+=======
+            "updatedAt": "2026-11-24T12:44:10.153949262Z"
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
           }
         }
       },
@@ -11904,6 +12562,101 @@
       "postWriteReferenceCategoryOverride": null,
       "postWriteValidationAfterRepair": null,
       "error": null
+<<<<<<< HEAD
+=======
+    },
+    {
+      "ok": true,
+      "action": "PATCH",
+      "externalId": "5866",
+      "offerId": "547f66dc-95ba-40d9-aaf6-d4a8743791b9",
+      "changedFields": [
+        "product"
+      ],
+      "changedSubfields": {
+        "product": {
+          "description": "Marka: Tisane. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki. Kod EAN: 5904386000669. SKU produktu: 5904386000669. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+        }
+      },
+      "patchBody": {
+        "product": {
+          "name": "Tisane Balsam do ust w sztyfcie",
+          "description": "Marka: Tisane. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki. Kod EAN: 5904386000669. SKU produktu: 5904386000669. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Tisane",
+          "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+          "sku": "5904386000669",
+          "ean": "5904386000669"
+        }
+      },
+      "inpostReferenceCategoryOverride": null,
+      "inpostCurrentCategoryPreserved": null,
+      "patchResponse": {
+        "ok": true,
+        "data": {
+          "metadata": {
+            "validationErrors": null,
+            "rejectionReasons": null
+          },
+          "offer": {
+            "id": "547f66dc-95ba-40d9-aaf6-d4a8743791b9",
+            "status": "PENDING",
+            "product": {
+              "name": "Tisane Balsam do ust w sztyfcie",
+              "description": "Marka: Tisane. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki. Kod EAN: 5904386000669. SKU produktu: 5904386000669. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+              "brand": "Tisane",
+              "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+              "attributes": [],
+              "model": null,
+              "superModel": null,
+              "sku": "5904386000669",
+              "manufacturerProductNumber": null,
+              "ean": "5904386000669",
+              "dimension": null
+            },
+            "stock": {
+              "quantity": 0,
+              "unit": "UNIT"
+            },
+            "price": {
+              "grossPrice": {
+                "amount": 21.99,
+                "currency": "PLN"
+              },
+              "taxRateInfo": "23%",
+              "promotionPrice": null,
+              "finalPrice": {
+                "amount": 21.99,
+                "currency": "PLN"
+              },
+              "deposits": []
+            },
+            "externalId": "5866",
+            "promotion": null,
+            "gpsr": null,
+            "shippingTime": null,
+            "affiliationProductUrl": null,
+            "images": null,
+            "postSale": null,
+            "features": {
+              "refundable": true
+            },
+            "priceProgram": null,
+            "createdAt": "2026-06-08T14:35:15.856Z",
+            "updatedAt": "2026-11-24T12:44:12.125324579Z"
+          }
+        }
+      },
+      "postWriteValidation": {
+        "status": "SOLDOUT",
+        "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+        "validationErrors": [],
+        "referenceCategory": null
+      },
+      "postWriteReferenceCategoryOverride": null,
+      "postWriteValidationAfterRepair": null,
+      "error": null
+>>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
     }
   ]
 }
