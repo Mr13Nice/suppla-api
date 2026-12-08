@@ -1,0 +1,999 @@
+[
+  {
+    "row": {
+      "A": "52cdd9c6-57d9-4f84-a09e-58bd22fa29c8",
+      "B": "Ruskolina Plus",
+      "C": "5902020661665",
+      "D": "5902020661665",
+      "E": "4948",
+      "F": "Zdrowie",
+      "G": "Preparaty medycyny naturalnej",
+      "H": "Nieaktywna",
+      "I": "38.49",
+      "J": "2.0",
+      "K": "38.49",
+      "O": "0.0",
+      "P": "2.0",
+      "Q": "38.49"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_EAN_FORBIDDEN",
+            "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "52cdd9c6-57d9-4f84-a09e-58bd22fa29c8",
+        "status": "PENDING",
+        "externalId": "4948",
+        "product": {
+          "name": "Ruskolina Plus",
+          "description": "Marka: Ruskolina. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5902020661665. SKU produktu: 5902020661665. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Ruskolina",
+          "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+          "attributes": [],
+          "sku": "5902020661665",
+          "ean": "5902020661665",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 2,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 38.49,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 38.49,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:27:25.945Z",
+        "updatedAt": "2026-12-03T11:02:39.905Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "6401f830-737c-491b-821f-411cc45fe66e",
+      "B": "Fosydyna Plus",
+      "C": "5902020661634",
+      "D": "5902020661634",
+      "E": "4956",
+      "F": "Zdrowie",
+      "G": "Preparaty medycyny naturalnej",
+      "H": "Nieaktywna",
+      "I": "39.59",
+      "J": "5.0",
+      "K": "42.89",
+      "O": "0.0",
+      "P": "5.0",
+      "Q": "42.89"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_EAN_FORBIDDEN",
+            "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "6401f830-737c-491b-821f-411cc45fe66e",
+        "status": "PENDING",
+        "externalId": "4956",
+        "product": {
+          "name": "Fosydyna Plus",
+          "description": "Marka: Fosydyna. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5902020661634. SKU produktu: 5902020661634. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Fosydyna",
+          "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+          "attributes": [],
+          "sku": "5902020661634",
+          "ean": "5902020661634",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 5,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 42.89,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 42.89,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:27:29.455Z",
+        "updatedAt": "2026-12-03T11:04:32.477Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "801d1784-727f-4bc6-a327-7e3dca08d875",
+      "B": "Bepanthen Plus",
+      "C": "5909990683727",
+      "D": "5909990683727",
+      "E": "5879",
+      "F": "Zdrowie",
+      "G": "Kremy do twarzy",
+      "H": "Nieaktywna",
+      "I": "33.44",
+      "J": "1.0",
+      "K": "33.44",
+      "O": "0.0",
+      "P": "1.0",
+      "Q": "33.44"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_EAN_FORBIDDEN",
+            "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "801d1784-727f-4bc6-a327-7e3dca08d875",
+        "status": "PENDING",
+        "externalId": "5879",
+        "product": {
+          "name": "Bepanthen Plus",
+          "description": "Marka: Bepanthen. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do twarzy &gt; Kremy do twarzy. Kod EAN: 5909990683727. SKU produktu: 5909990683727. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Bepanthen",
+          "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+          "attributes": [],
+          "sku": "5909990683727",
+          "ean": "5909990683727",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 33.44,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 33.44,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:29:15.969Z",
+        "updatedAt": "2026-11-19T12:21:27.244Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "d685536f-ba10-47b1-b214-8a6e31d023c0",
+      "B": "Metarecod",
+      "C": "8032472020981",
+      "D": "8032472020981",
+      "E": "16276",
+      "F": "Zdrowie",
+      "G": "Preparaty medycyny naturalnej",
+      "H": "Nieaktywna",
+      "I": "110.15",
+      "J": "5.0",
+      "K": "110.15",
+      "O": "0.0",
+      "P": "5.0",
+      "Q": "110.15"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_PROHIBITED_BY_POLICY",
+            "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży. Grupa produktów: G5: Produkty lecznicze, wyroby medyczne (poza kat. I), substancje pseudomedyczne"
+          }
+        ]
+      },
+      "offer": {
+        "id": "d685536f-ba10-47b1-b214-8a6e31d023c0",
+        "status": "PENDING",
+        "externalId": "16276",
+        "product": {
+          "name": "Metarecod",
+          "description": "Marka: Metarecod. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 8032472020981. SKU produktu: 8032472020981. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Metarecod",
+          "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+          "attributes": [],
+          "sku": "8032472020981",
+          "ean": "8032472020981",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 5,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 110.15,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 110.15,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:55.920Z",
+        "updatedAt": "2026-11-19T12:32:57.820Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+      "B": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+      "C": "3264680046803",
+      "D": "3264680046803",
+      "E": "17256",
+      "F": "Uroda",
+      "G": "Kremy do twarzy",
+      "H": "Nieaktywna",
+      "I": "235.99",
+      "J": "0.0",
+      "K": "235.99",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "235.99"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-11-19T12:35:31.965Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+      "B": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+      "C": "3264680024757",
+      "D": "3264680024757",
+      "E": "1175",
+      "F": "Uroda",
+      "G": "Kremy pod oczy",
+      "H": "Nieaktywna",
+      "I": "119.99",
+      "J": "1.0",
+      "K": "119.99",
+      "O": "0.0",
+      "P": "1.0",
+      "Q": "119.99"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING",
+        "externalId": "1175",
+        "product": {
+          "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+          "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+          "brand": "Nuxe",
+          "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+          "attributes": [],
+          "sku": "3264680024757",
+          "ean": "3264680024757",
+          "dimension": {
+            "width": 220,
+            "height": 60,
+            "length": 60,
+            "weight": 470
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:37.425Z",
+        "updatedAt": "2026-11-24T14:08:07.348Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+      "B": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+      "C": "3264680024771",
+      "D": "3264680024771",
+      "E": "1181",
+      "F": "Uroda",
+      "G": "Serum",
+      "H": "Nieaktywna",
+      "I": "159.99",
+      "J": "1.0",
+      "K": "159.99",
+      "O": "0.0",
+      "P": "1.0",
+      "Q": "159.99"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING",
+        "externalId": "1181",
+        "product": {
+          "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+          "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+          "brand": "Nuxe",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3264680024771",
+          "ean": "3264680024771",
+          "dimension": {
+            "width": 220,
+            "height": 60,
+            "length": 60,
+            "weight": 470
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:38.822Z",
+        "updatedAt": "2026-11-24T14:08:04.343Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "1c139f53-d33c-4875-8d0b-c7bcca2d2ab9",
+      "B": "Immunomix Plus Syrop",
+      "C": "8032472018742",
+      "D": "8032472018742",
+      "E": "4616",
+      "F": "Zdrowie",
+      "G": "Preparaty ziołowe",
+      "H": "Nieaktywna",
+      "I": "87.99",
+      "J": "0.0",
+      "K": "87.99",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "87.99"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "1c139f53-d33c-4875-8d0b-c7bcca2d2ab9",
+        "status": "PENDING",
+        "externalId": "4616",
+        "product": {
+          "name": "Immunomix Plus Syrop",
+          "description": "Marka: Immunomix. Kategoria produktu: Zdrowie &gt; Domowa apteczka &gt; Leki bez recepty &gt; Preparaty ziołowe. Kod EAN: 8032472018742. SKU produktu: 8032472018742. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Immunomix",
+          "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+          "attributes": [],
+          "sku": "8032472018742",
+          "ean": "8032472018742",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 87.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 87.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:32:11.966Z",
+        "updatedAt": "2026-11-19T12:06:39.592Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "8dc14b27-1725-4a47-9b4b-a9d434812853",
+      "B": "Ruskolina",
+      "C": "5902020661658",
+      "D": "5902020661658",
+      "E": "4946",
+      "F": "Zdrowie",
+      "G": "Preparaty medycyny naturalnej",
+      "H": "Nieaktywna",
+      "I": "14.29",
+      "J": "0.0",
+      "K": "14.29",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "14.29"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_EAN_FORBIDDEN",
+            "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8dc14b27-1725-4a47-9b4b-a9d434812853",
+        "status": "PENDING",
+        "externalId": "4946",
+        "product": {
+          "name": "Ruskolina",
+          "description": "Marka: Ruskolina. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5902020661658. SKU produktu: 5902020661658. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Ruskolina",
+          "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+          "attributes": [],
+          "sku": "5902020661658",
+          "ean": "5902020661658",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 14.29,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 14.29,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:32:13.503Z",
+        "updatedAt": "2026-12-03T11:02:53.717Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+      "B": "L'Biotica Home Spa Maska kolagenowa",
+      "C": "5907636934073",
+      "D": "5907636934073",
+      "E": "5203",
+      "F": "Uroda",
+      "G": "Maseczki",
+      "H": "Nieaktywna",
+      "I": "21.99",
+      "J": "6.0",
+      "K": "21.99",
+      "O": "0.0",
+      "P": "6.0",
+      "Q": "21.99"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+        "status": "PENDING",
+        "externalId": "5203",
+        "product": {
+          "name": "L'Biotica Home Spa Maska kolagenowa",
+          "description": "Marka: L'Biotica. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 5907636934073. SKU produktu: 5907636934073. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "L'Biotica",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "5907636934073",
+          "ean": "5907636934073",
+          "dimension": {
+            "width": 220,
+            "height": 60,
+            "length": 60,
+            "weight": 470
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:32:54.833Z",
+        "updatedAt": "2026-11-24T14:07:57.337Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "62956cbc-da18-436f-8163-b8704859c7b8",
+      "B": "Mbrace Good Night",
+      "C": "5711313006737",
+      "D": "5711313006737",
+      "E": "5014",
+      "F": "Zdrowie",
+      "G": "Nasenne, uspokajające",
+      "H": "Nieaktywna",
+      "I": "21.45",
+      "J": "0.0",
+      "K": "21.45",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "21.45"
+    },
+    "error": "Too many requests"
+  },
+  {
+    "row": {
+      "A": "0012efc9-09da-42af-bc27-fa31c84e3d4d",
+      "B": "MultiProsti",
+      "C": "5901720140043",
+      "D": "5901720140043",
+      "E": "5696",
+      "F": "Zdrowie",
+      "G": "Preparaty medycyny naturalnej",
+      "H": "Nieaktywna",
+      "I": "46.75",
+      "J": "0.0",
+      "K": "46.75",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "46.75"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_EAN_FORBIDDEN",
+            "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0012efc9-09da-42af-bc27-fa31c84e3d4d",
+        "status": "PENDING",
+        "externalId": "5696",
+        "product": {
+          "name": "MultiProsti",
+          "description": "Marka: MultiProsti. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5901720140043. SKU produktu: 5901720140043. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "MultiProsti",
+          "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+          "attributes": [],
+          "sku": "5901720140043",
+          "ean": "5901720140043",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 46.75,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 46.75,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:34:40.201Z",
+        "updatedAt": "2026-12-03T11:02:56.865Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+      "B": "Caudalie - Woda winogronowa",
+      "C": "3522930003212",
+      "D": "3522930003212",
+      "E": "15149",
+      "F": "Zdrowie",
+      "G": "Toniki, hydrolaty, wody termalne",
+      "H": "Nieaktywna",
+      "I": "39.99",
+      "J": "0.0",
+      "K": "54.99",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "54.99"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Toniki, hydrolaty, wody termalne' jest nieprawidłowa."
+          }
+        ]
+      },
+      "offer": {
+        "id": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+        "status": "PENDING",
+        "externalId": "15149",
+        "product": {
+          "name": "Caudalie - Woda winogronowa",
+          "description": "Marka: Caudalie. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do twarzy &gt; Toniki, hydrolaty, wody termalne. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+          "attributes": [],
+          "sku": "3522930003212",
+          "ean": "3522930003212",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 54.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:37:20.356Z",
+        "updatedAt": "2026-11-17T12:04:13.569Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "5cdf0300-2da9-4777-b94c-eae3d5b49cc2",
+      "B": "CeraVe Balsam nawilżający - 340g",
+      "C": "v",
+      "E": "3289",
+      "F": "Zdrowie",
+      "G": "Balsamy, masła, kremy do ciała",
+      "H": "Nieaktywna",
+      "I": "63.56",
+      "J": "0.0",
+      "K": "63.56",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "63.56"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "PRODUCT_IDENTIFICATION_NOT_CORRECT",
+            "validationMessage": "Brak identyfikatorów produktu: podaj prawidłowy kod EAN/GTIN (8/12/13/14) lub kombinację numeru producenta oraz marki."
+          }
+        ]
+      },
+      "offer": {
+        "id": "5cdf0300-2da9-4777-b94c-eae3d5b49cc2",
+        "status": "PENDING",
+        "externalId": "3289",
+        "product": {
+          "name": "CeraVe Balsam nawilżający - 340g",
+          "description": "Marka: CeraVe. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do ciała &gt; Balsamy, masła, kremy do ciała. SKU produktu: v. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "CeraVe",
+          "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+          "attributes": [],
+          "sku": "v",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 63.56,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 63.56,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:09:23.198Z",
+        "updatedAt": "2026-11-19T10:52:46.573Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+      "B": "D-Vitum 400 j.m. dla dzieci - 90szt",
+      "C": "5904960017458",
+      "D": "5904960017458",
+      "E": "4227",
+      "F": "Zdrowie",
+      "G": "Pozostałe produkty zdrowotne",
+      "H": "Nieaktywna",
+      "I": "30.79",
+      "J": "0.0",
+      "K": "30.79",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "30.79"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+        "status": "PENDING",
+        "externalId": "4227",
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5904960017458. SKU produktu: 5904960017458. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "sku": "5904960017458",
+          "ean": "5904960017458",
+          "dimension": {
+            "width": 220,
+            "height": 60,
+            "length": 60,
+            "weight": 470
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:11:23.220Z",
+        "updatedAt": "2026-11-24T14:07:40.795Z"
+      }
+    }
+  },
+  {
+    "row": {
+      "A": "c1b96630-8c34-426b-844a-a29cda84bdd1",
+      "B": "Immunomix Plus Kapsułki",
+      "C": "8032472018735",
+      "D": "8032472018735",
+      "E": "4614",
+      "F": "Zdrowie",
+      "G": "Preparaty ziołowe",
+      "H": "Nieaktywna",
+      "I": "74.79",
+      "J": "0.0",
+      "K": "74.79",
+      "O": "0.0",
+      "P": "0.0",
+      "Q": "74.79"
+    },
+    "detail": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "CATEGORY_INCORRECT",
+            "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+          }
+        ]
+      },
+      "offer": {
+        "id": "c1b96630-8c34-426b-844a-a29cda84bdd1",
+        "status": "PENDING",
+        "externalId": "4614",
+        "product": {
+          "name": "Immunomix Plus Kapsułki",
+          "description": "Marka: Immunomix. Kategoria produktu: Zdrowie &gt; Domowa apteczka &gt; Leki bez recepty &gt; Preparaty ziołowe. Kod EAN: 8032472018735. SKU produktu: 8032472018735. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Immunomix",
+          "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+          "attributes": [],
+          "sku": "8032472018735",
+          "ean": "8032472018735",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 74.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-11-16T11:13:13.401Z",
+        "updatedAt": "2026-12-04T10:49:05.749Z"
+      }
+    }
+  }
+]

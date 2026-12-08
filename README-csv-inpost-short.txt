@@ -73,6 +73,9 @@ npm run inpost:generate-sync
 
 ## 3. Aktualizacja po zmianie CSV
 
+Przed aktualizacja uruchom `node server.js` w osobnym terminalu, jesli lokalny
+serwer Suppla jeszcze nie dziala. Zostaw go uruchomionego na czas aktualizacji.
+
 Pelny proces po podmianie `suppla-oferta.csv`, z uzyciem istniejacej mapy marek
 offline, wysylka glownego synca i rescue na koncu:
 
@@ -84,6 +87,14 @@ Wariant kontrolny bez realnej wysylki do InPost:
 
 ```bash
 npm run inpost:update-after-csv:dry-run
+```
+
+W Windows PowerShell uzyj `npm.cmd`, jesli polityka wykonywania blokuje
+`npm.ps1`:
+
+```powershell
+npm.cmd run inpost:update-after-csv
+npm.cmd run inpost:update-after-csv:dry-run
 ```
 
 Ten sam proces rozbity na etapy:

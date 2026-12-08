@@ -1,0 +1,43 @@
+[
+  {
+    "metadata": {
+      "validationErrors": []
+    },
+    "offer": {
+      "id": "4ae23b8c-0b98-4598-92d6-54a991f82fee",
+      "status": "PUBLISHED",
+      "externalId": "16339",
+      "product": {
+        "name": "Multilac - Synbiotyk w kapsułkach dla dorosłych - 20 kapsułek",
+        "description": "Marka: Multilac. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5903031280944. SKU produktu: 5903031280944. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Multilac",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "attributes": [],
+        "sku": "5903031280944",
+        "ean": "5903031280944",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 34,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 33.79,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 33.79,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-07-28T12:16:40.352Z",
+      "updatedAt": "2026-11-27T11:00:50.700Z"
+    }
+  }
+]

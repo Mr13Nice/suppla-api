@@ -71,9 +71,9 @@
   },
   "categoryResolution": {
     "byMethod": {
-      "inpost-hint-ean": 1644,
-      "override-exact": 286,
-      "override-product-external-id": 26,
+      "inpost-hint-ean": 1524,
+      "override-exact": 405,
+      "override-product-external-id": 27,
       "inpost-hint-ean-with-local-warning": 2
     },
     "rejectedHintReasons": {},

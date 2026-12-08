@@ -1,0 +1,777 @@
+[
+  {
+    "id": "c1b96630-8c34-426b-844a-a29cda84bdd1",
+    "status": "PENDING",
+    "externalId": "4614",
+    "product": {
+      "name": "Immunomix Plus Kapsułki",
+      "description": "Marka: Immunomix. Kategoria produktu: Zdrowie &gt; Domowa apteczka &gt; Leki bez recepty &gt; Preparaty ziołowe. Kod EAN: 8032472018735. SKU produktu: 8032472018735. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Immunomix",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+      "attributes": [],
+      "sku": "8032472018735",
+      "ean": "8032472018735",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 74.79,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 74.79,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-11-16T11:13:13.401Z",
+    "updatedAt": "2026-12-04T10:49:05.749Z"
+  },
+  {
+    "id": "4ae23b8c-0b98-4598-92d6-54a991f82fee",
+    "status": "PUBLISHED",
+    "externalId": "16339",
+    "product": {
+      "name": "Multilac - Synbiotyk w kapsułkach dla dorosłych - 20 kapsułek",
+      "description": "Marka: Multilac. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5903031280944. SKU produktu: 5903031280944. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Multilac",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "attributes": [],
+      "sku": "5903031280944",
+      "ean": "5903031280944",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 34,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 33.79,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 33.79,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-07-28T12:16:40.352Z",
+    "updatedAt": "2026-11-27T11:00:50.700Z"
+  },
+  {
+    "id": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+    "status": "PENDING",
+    "externalId": "4227",
+    "product": {
+      "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
+      "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5904960017458. SKU produktu: 5904960017458. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "D-Vitum",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "attributes": [],
+      "sku": "5904960017458",
+      "ean": "5904960017458",
+      "dimension": {
+        "width": 220,
+        "height": 60,
+        "length": 60,
+        "weight": 470
+      }
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 30.79,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 30.79,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-07-28T12:11:23.220Z",
+    "updatedAt": "2026-11-24T14:07:40.795Z"
+  },
+  {
+    "id": "5cdf0300-2da9-4777-b94c-eae3d5b49cc2",
+    "status": "PENDING",
+    "externalId": "3289",
+    "product": {
+      "name": "CeraVe Balsam nawilżający - 340g",
+      "description": "Marka: CeraVe. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do ciała &gt; Balsamy, masła, kremy do ciała. SKU produktu: v. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "CeraVe",
+      "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+      "attributes": [],
+      "sku": "v",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 63.56,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 63.56,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-07-28T12:09:23.198Z",
+    "updatedAt": "2026-11-19T10:52:46.573Z"
+  },
+  {
+    "id": "8be906c0-df11-4575-add2-82a2b7e1c45a",
+    "status": "PENDING",
+    "externalId": "15149",
+    "product": {
+      "name": "Caudalie - Woda winogronowa",
+      "description": "Marka: Caudalie. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do twarzy &gt; Toniki, hydrolaty, wody termalne. Kod EAN: 3522930003212. SKU produktu: 3522930003212. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Caudalie",
+      "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "attributes": [],
+      "sku": "3522930003212",
+      "ean": "3522930003212",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 54.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 54.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-08T14:37:20.356Z",
+    "updatedAt": "2026-11-17T12:04:13.569Z"
+  },
+  {
+    "id": "0012efc9-09da-42af-bc27-fa31c84e3d4d",
+    "status": "PENDING",
+    "externalId": "5696",
+    "product": {
+      "name": "MultiProsti",
+      "description": "Marka: MultiProsti. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5901720140043. SKU produktu: 5901720140043. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "MultiProsti",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "attributes": [],
+      "sku": "5901720140043",
+      "ean": "5901720140043",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 46.75,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 46.75,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-08T14:34:40.201Z",
+    "updatedAt": "2026-12-03T11:02:56.865Z"
+  },
+  {
+    "id": "62956cbc-da18-436f-8163-b8704859c7b8",
+    "status": "PENDING",
+    "externalId": "5014",
+    "product": {
+      "name": "Mbrace Good Night",
+      "description": "Marka: Mbrace. Kategoria produktu: Zdrowie &gt; Domowa apteczka &gt; Leki bez recepty &gt; Pamięć, układ nerwowy &gt; Nasenne, uspokajające. Kod EAN: 5711313006737. SKU produktu: 5711313006737. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Mbrace",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "attributes": [],
+      "sku": "5711313006737",
+      "ean": "5711313006737",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 21.45,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 21.45,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-08T14:32:56.811Z",
+    "updatedAt": "2026-11-19T12:11:21.116Z"
+  },
+  {
+    "id": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+    "status": "PENDING",
+    "externalId": "5203",
+    "product": {
+      "name": "L'Biotica Home Spa Maska kolagenowa",
+      "description": "Marka: L'Biotica. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 5907636934073. SKU produktu: 5907636934073. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "L'Biotica",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "attributes": [],
+      "sku": "5907636934073",
+      "ean": "5907636934073",
+      "dimension": {
+        "width": 220,
+        "height": 60,
+        "length": 60,
+        "weight": 470
+      }
+    },
+    "stock": {
+      "quantity": 6,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 21.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 21.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-08T14:32:54.833Z",
+    "updatedAt": "2026-11-24T14:07:57.337Z"
+  },
+  {
+    "id": "8dc14b27-1725-4a47-9b4b-a9d434812853",
+    "status": "PENDING",
+    "externalId": "4946",
+    "product": {
+      "name": "Ruskolina",
+      "description": "Marka: Ruskolina. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5902020661658. SKU produktu: 5902020661658. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Ruskolina",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "attributes": [],
+      "sku": "5902020661658",
+      "ean": "5902020661658",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 14.29,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 14.29,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-08T14:32:13.503Z",
+    "updatedAt": "2026-12-03T11:02:53.717Z"
+  },
+  {
+    "id": "1c139f53-d33c-4875-8d0b-c7bcca2d2ab9",
+    "status": "PENDING",
+    "externalId": "4616",
+    "product": {
+      "name": "Immunomix Plus Syrop",
+      "description": "Marka: Immunomix. Kategoria produktu: Zdrowie &gt; Domowa apteczka &gt; Leki bez recepty &gt; Preparaty ziołowe. Kod EAN: 8032472018742. SKU produktu: 8032472018742. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Immunomix",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+      "attributes": [],
+      "sku": "8032472018742",
+      "ean": "8032472018742",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 87.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 87.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-08T14:32:11.966Z",
+    "updatedAt": "2026-11-19T12:06:39.592Z"
+  },
+  {
+    "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+    "status": "PENDING",
+    "externalId": "1181",
+    "product": {
+      "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+      "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+      "brand": "Nuxe",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "attributes": [],
+      "sku": "3264680024771",
+      "ean": "3264680024771",
+      "dimension": {
+        "width": 220,
+        "height": 60,
+        "length": 60,
+        "weight": 470
+      }
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 159.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 159.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-02T14:23:38.822Z",
+    "updatedAt": "2026-11-24T14:08:04.343Z"
+  },
+  {
+    "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+    "status": "PENDING",
+    "externalId": "1175",
+    "product": {
+      "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+      "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+      "brand": "Nuxe",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "attributes": [],
+      "sku": "3264680024757",
+      "ean": "3264680024757",
+      "dimension": {
+        "width": 220,
+        "height": 60,
+        "length": 60,
+        "weight": 470
+      }
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 119.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 119.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-06-02T14:23:37.425Z",
+    "updatedAt": "2026-11-24T14:08:07.348Z"
+  },
+  {
+    "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+    "status": "PENDING",
+    "externalId": "17256",
+    "product": {
+      "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+      "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Zestaw",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "attributes": [],
+      "sku": "3264680046803",
+      "ean": "3264680046803",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 0,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 235.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 235.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:31:40.625Z",
+    "updatedAt": "2026-11-19T12:35:31.965Z"
+  },
+  {
+    "id": "d685536f-ba10-47b1-b214-8a6e31d023c0",
+    "status": "PENDING",
+    "externalId": "16276",
+    "product": {
+      "name": "Metarecod",
+      "description": "Marka: Metarecod. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 8032472020981. SKU produktu: 8032472020981. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Metarecod",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "attributes": [],
+      "sku": "8032472020981",
+      "ean": "8032472020981",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 5,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 110.15,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 110.15,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:30:55.920Z",
+    "updatedAt": "2026-11-19T12:32:57.820Z"
+  },
+  {
+    "id": "801d1784-727f-4bc6-a327-7e3dca08d875",
+    "status": "PENDING",
+    "externalId": "5879",
+    "product": {
+      "name": "Bepanthen Plus",
+      "description": "Marka: Bepanthen. Kategoria produktu: Zdrowie &gt; Dermokosmetyki &gt; Dermokosmetyki do twarzy &gt; Kremy do twarzy. Kod EAN: 5909990683727. SKU produktu: 5909990683727. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Bepanthen",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "attributes": [],
+      "sku": "5909990683727",
+      "ean": "5909990683727",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 33.44,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 33.44,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:29:15.969Z",
+    "updatedAt": "2026-11-19T12:21:27.244Z"
+  },
+  {
+    "id": "6401f830-737c-491b-821f-411cc45fe66e",
+    "status": "PENDING",
+    "externalId": "4956",
+    "product": {
+      "name": "Fosydyna Plus",
+      "description": "Marka: Fosydyna. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5902020661634. SKU produktu: 5902020661634. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Fosydyna",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "attributes": [],
+      "sku": "5902020661634",
+      "ean": "5902020661634",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 5,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 42.89,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 42.89,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:27:29.455Z",
+    "updatedAt": "2026-12-03T11:04:32.477Z"
+  },
+  {
+    "id": "52cdd9c6-57d9-4f84-a09e-58bd22fa29c8",
+    "status": "PENDING",
+    "externalId": "4948",
+    "product": {
+      "name": "Ruskolina Plus",
+      "description": "Marka: Ruskolina. Kategoria produktu: Zdrowie &gt; Medycyna naturalna &gt; Preparaty medycyny naturalnej. Kod EAN: 5902020661665. SKU produktu: 5902020661665. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+      "brand": "Ruskolina",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "attributes": [],
+      "sku": "5902020661665",
+      "ean": "5902020661665",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 2,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 38.49,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 38.49,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:27:25.945Z",
+    "updatedAt": "2026-12-03T11:02:39.905Z"
+  },
+  {
+    "id": "614ccd60-1e4a-4347-bdea-4b1a65e34746",
+    "status": "REJECTED",
+    "externalId": "1181",
+    "product": {
+      "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+      "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+      "brand": "Nuxe",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "attributes": [],
+      "sku": "3264680024771",
+      "ean": "3264680024771",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 219.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 219.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:22:31.157Z",
+    "updatedAt": "2026-10-11T12:07:04.654Z"
+  },
+  {
+    "id": "72e416a0-0267-4f89-b277-e8b7c476c39c",
+    "status": "REJECTED",
+    "externalId": "1175",
+    "product": {
+      "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+      "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+      "brand": "Nuxe",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "attributes": [],
+      "sku": "3264680024757",
+      "ean": "3264680024757",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 164.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 164.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-25T13:22:30.135Z",
+    "updatedAt": "2026-10-12T11:10:01.979Z"
+  },
+  {
+    "id": "fd756136-42b0-45b8-816e-986dd98190ef",
+    "status": "REJECTED",
+    "externalId": "1181",
+    "product": {
+      "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+      "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+      "brand": "Nuxe",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "attributes": [],
+      "sku": "3264680024771",
+      "ean": "3264680024771",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 219.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 219.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-22T14:46:32.421Z",
+    "updatedAt": "2026-10-11T12:07:04.660Z"
+  },
+  {
+    "id": "31894314-64af-4e38-bdf2-bf90b3098731",
+    "status": "REJECTED",
+    "externalId": "1175",
+    "product": {
+      "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+      "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+      "brand": "Nuxe",
+      "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "attributes": [],
+      "sku": "3264680024757",
+      "ean": "3264680024757",
+      "dimension": {}
+    },
+    "stock": {
+      "quantity": 1,
+      "unit": "UNIT"
+    },
+    "price": {
+      "grossPrice": {
+        "amount": 164.99,
+        "currency": "PLN"
+      },
+      "finalPrice": {
+        "amount": 164.99,
+        "currency": "PLN"
+      },
+      "taxRateInfo": "23%",
+      "deposits": []
+    },
+    "features": {
+      "refundable": true
+    },
+    "createdAt": "2026-05-22T14:46:30.915Z",
+    "updatedAt": "2026-10-12T11:10:01.979Z"
+  }
+]

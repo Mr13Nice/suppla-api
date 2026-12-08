@@ -1,0 +1,560 @@
+{
+  "5014": {
+    "metadata": {
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ]
+    },
+    "offer": {
+      "id": "62956cbc-da18-436f-8163-b8704859c7b8",
+      "status": "PENDING",
+      "externalId": "5014",
+      "product": {
+        "name": "Mbrace Good Night",
+        "description": "Marka: Mbrace. Kategoria produktu: Zdrowie &gt; Domowa apteczka &gt; Leki bez recepty &gt; Pamięć, układ nerwowy &gt; Nasenne, uspokajające. Kod EAN: 5711313006737. SKU produktu: 5711313006737. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+        "brand": "Mbrace",
+        "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+        "attributes": [],
+        "sku": "5711313006737",
+        "ean": "5711313006737",
+        "dimension": {}
+      },
+      "stock": {
+        "quantity": 0,
+        "unit": "UNIT"
+      },
+      "price": {
+        "grossPrice": {
+          "amount": 21.45,
+          "currency": "PLN"
+        },
+        "finalPrice": {
+          "amount": 21.45,
+          "currency": "PLN"
+        },
+        "taxRateInfo": "23%",
+        "deposits": []
+      },
+      "features": {
+        "refundable": true
+      },
+      "createdAt": "2026-06-08T14:32:56.811Z",
+      "updatedAt": "2026-11-19T12:11:21.116Z"
+    }
+  },
+  "3522930003212": {
+    "status": 404,
+    "error": {
+      "errorCode": "RESOURCE_NOT_FOUND",
+      "errorMessage": "No results found",
+      "details": []
+    }
+  },
+  "3337875597227": {
+    "page": {
+      "limit": 10,
+      "offset": 0,
+      "total": 1
+    },
+    "data": [
+      {
+        "product": {
+          "productId": "6bfb96a9-6342-4340-8ac3-fb02c313b74a",
+          "name": "CeraVe Nawilżający balsam do ciała Ceramidy 340 g",
+          "description": "<h1>CeraVe Nawilżający balsam do ciała Ceramidy 340 g</h1><p>Nawilżający balsam jest przeznaczony do suchej i bardzo suchej skóry twarzy oraz ciała. Bogata formuła pomaga uzupełniać lipidy i wspierać barierę ochronną skóry, dlatego może być stosowana przez dorosłych oraz dzieci powyżej 3. roku życia.</p><ul><li>Trzy ceramidy wspierają odbudowę naturalnej bariery ochronnej skóry.</li><li>Kwas hialuronowy pomaga utrzymać odpowiedni poziom nawilżenia i ograniczyć uczucie suchości.</li><li>Gliceryna wiąże wodę w naskórku, pomagając pozostawić skórę miękką i gładką.</li><li>Technologia MVE wspiera stopniowe uwalnianie składników nawilżających przez cały dzień.</li><li>Formuła bezzapachowa i niekomedogenna jest odpowiednia do pielęgnacji suchej skóry twarzy i ciała.</li><li>Produkt opracowano we współpracy z dermatologami i posiada certyfikat National Eczema Association.</li></ul><p>Nakładać obficie na skórę twarzy i ciała. Stosować regularnie, na dzień lub na noc, w zależności od potrzeb skóry.</p><p>Składniki INCI: Aqua/Water, Glycerin, Cetearyl Alcohol, Caprylic/Capric Triglyceride, Cetyl Alcohol, Ceteareth-20, Petrolatum, Dimethicone, Phenoxyethanol, Behentrimonium Methosulfate, Potassium Phosphate, Ethylhexylglycerin, Sodium Lauroyl Lactylate, Disodium EDTA, Dipotassium Phosphate, Ceramide NP, Ceramide AP, Phytosphingosine, Cholesterol, Xanthan Gum, Carbomer, Sodium Hyaluronate, Tocopherol, Ceramide EOP. Produkt ma gramaturę 340 g. Okres trwałości po otwarciu PAO nie został podany w danych. Producent: L'Oréal Polska.</p><p>CeraVe Nawilżający balsam pomaga kompleksowo pielęgnować suchą i bardzo suchą skórę twarzy oraz ciała.</p>",
+          "brand": "CeraVe",
+          "categoryId": "2253681c-571d-504c-9030-7463006b38b4",
+          "attributes": [
+            {
+              "id": "979cba08-aaf8-5432-b76b-41c97091d9ba",
+              "values": [
+                "128495"
+              ]
+            },
+            {
+              "id": "9e3b0fc4-1efc-5603-a63a-97e148ebcb92",
+              "values": [
+                "340.00g"
+              ]
+            },
+            {
+              "id": "7452b489-7a7d-5eda-bbe1-39f3fc323565",
+              "values": [
+                "słoik"
+              ]
+            },
+            {
+              "id": "07338750-43cb-5e48-9c03-2a65e48cd9a6",
+              "values": [
+                "balsam"
+              ]
+            },
+            {
+              "id": "0222cb53-808a-50d8-9f77-4a23d51955f2",
+              "values": [
+                "3 ceramidy i kwas hialuronowy"
+              ]
+            },
+            {
+              "id": "ca63115d-0b5c-5d14-9829-5df268ee3028",
+              "values": [
+                "substancji zapachowych"
+              ]
+            },
+            {
+              "id": "80075e8c-f115-5368-8016-383ef546d19e",
+              "values": [
+                "340g"
+              ]
+            }
+          ],
+          "model": "128495",
+          "ean": "3337875597227",
+          "dimension": {
+            "width": 80,
+            "height": 100,
+            "length": 80,
+            "weight": 400
+          },
+          "unitOfMeasure": "HUNDRED_G",
+          "deposits": [],
+          "images": [
+            {
+              "id": "8328a407-d807-4c81-93e0-b5a988577fc6",
+              "originalFilename": "image_0845fc5acfc277d54d4a0eff51ffb0d5",
+              "priority": 1,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/6bfb96a9-6342-4340-8ac3-fb02c313b74a/1d1e49c6-9b51-4f38-8569-c18bd6ecf950_image_0845fc5acfc277d54d4a0eff51ffb0d5"
+            },
+            {
+              "id": "3f5d73cb-616e-4d73-914f-f2b17a52fd70",
+              "originalFilename": "image_9a0fadd93832fcbd08bb1df1390222ac",
+              "priority": 2,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/6bfb96a9-6342-4340-8ac3-fb02c313b74a/084be104-5585-45a3-8aab-37484fc0025c_image_9a0fadd93832fcbd08bb1df1390222ac"
+            },
+            {
+              "id": "527c1d1d-391c-47ec-82e4-7a7da2b9dfc5",
+              "originalFilename": "image_d9cb5f22ded1a3e0ae60cb582b5f52e9",
+              "priority": 3,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/6bfb96a9-6342-4340-8ac3-fb02c313b74a/08d989a0-ae34-4e40-8663-375b588eda85_image_d9cb5f22ded1a3e0ae60cb582b5f52e9"
+            },
+            {
+              "id": "3d5264b2-e232-4a50-bd5c-45198b5106f4",
+              "originalFilename": "image_461934e5cc80d59c939753058cca8dfb",
+              "priority": 4,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/6bfb96a9-6342-4340-8ac3-fb02c313b74a/e320a32c-994d-40c8-ba24-282309da3f17_image_461934e5cc80d59c939753058cca8dfb"
+            },
+            {
+              "id": "bc2e3901-4c39-4b93-8228-30d54942ac39",
+              "originalFilename": "image_a0ed2d2c8e6ec79411647283d21ab09e",
+              "priority": 5,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/6bfb96a9-6342-4340-8ac3-fb02c313b74a/92823d14-88f4-4e3c-9544-b8809ab34051_image_a0ed2d2c8e6ec79411647283d21ab09e"
+            }
+          ],
+          "stockUnit": "UNIT"
+        },
+        "gpsr": [
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "L'OREAL POLSKA",
+              "email": "serwis.konsumencki@loreal.com",
+              "unstructuredAddress": "Grzybowska 62, 00-844 Warszawa, PL",
+              "responsiblePerson": "L'OREAL POLSKA"
+            }
+          },
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "L’Oréal Paris",
+              "email": "contact@loreal.com",
+              "unstructuredAddress": "14 Rue Royale, 92110 Clichy, FR"
+            }
+          },
+          {
+            "manuals": [],
+            "doesNotRequireGpsrInfo": true
+          },
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "L'Oréal Polska Sp. z o.o.",
+              "email": "serwis.konsumencki@loreal.com",
+              "unstructuredAddress": "Grzybowska 62"
+            }
+          },
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "CeraVe",
+              "email": "serwis.konsumencki@loreal.com",
+              "unstructuredAddress": "Nie"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "5903031280944": {
+    "page": {
+      "limit": 10,
+      "offset": 0,
+      "total": 4
+    },
+    "data": [
+      {
+        "product": {
+          "productId": "5e4aceef-eca2-485f-adaa-3245aa9b3bcd",
+          "name": "Multilac 4,5 mld CFU synbiotyk kapsułki 20 szt.",
+          "description": "<h1>Multilac – opis produktu</h1>\n<p><strong>Multilac</strong> to suplement diety synbiotyczny łączący probiotyki i prebiotyk (FOS). Zawiera 9 starannie dobranych szczepów bakterii i 4,5 mld CFU w jednej kapsułce. Produkt przeznaczony dla dzieci i dorosłych, szczególnie przydatny w okresie jesienno-zimowym, przy antybiotykoterapii oraz przy zaburzeniach naturalnej flory bakteryjnej jelit.</p>\n<ul>\n  <li><strong>Składniki aktywne:</strong> liofilizaty 9 szczepów bakterii (m.in. Lactobacillus, Bifidobacterium) oraz fruktooligosacharydy (FOS).</li>\n  <li><strong>Dawka:</strong> 4,5 mld CFU na kapsułkę.</li>\n  <li><strong>Postać:</strong> kapsułki, 20 szt. w opakowaniu.</li>\n  <li><strong>Przeznaczenie:</strong> dzieci i dorośli; stosowanie w trakcie i po antybiotykoterapii, w okresach osłabionej odporności.</li>\n  <li><strong>Bez alergenów:</strong> nie zawiera mleka, kazeiny ani laktozy.</li>\n  <li><strong>Technologia:</strong> kapsułki produkowane z wykorzystaniem enkapsulacji MURE® zwiększającej odporność szczepów na niskie pH i sole żółci.</li>\n</ul>\n<p><strong>Korzyści:</strong> przywracanie i utrzymanie równowagi mikroflory jelitowej, wsparcie procesów trawiennych i odpornościowych oraz szybsze namnażanie korzystnych bakterii dzięki prebiotykowi (FOS).</p>\n<p><strong>Sposób użycia:</strong> dzieci i dorośli: 1 kapsułka raz na dobę (najlepiej na noc). Produkt może być stosowany u dzieci, które potrafią połknąć kapsułkę.</p>\n<p><strong>Przeciwwskazania i ostrzeżenia:</strong> nie stosować w przypadku nadwrażliwości na którykolwiek ze składników. Nie przekraczać zalecanej porcji do spożycia. Suplement diety nie może zastępować zróżnicowanej diety.</p>\n<p><strong>Przechowywanie:</strong> przechowywać w suchym miejscu, chronić od światła i wilgoci, w temperaturze nie przekraczającej 25°C, w sposób niedostępny dla małych dzieci. Produkt nie wymaga przechowywania w lodówce.</p>",
+          "brand": "Multilac",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "model": "nie dotyczy",
+          "ean": "5903031280944",
+          "dimension": {
+            "width": 60,
+            "height": 110,
+            "length": 25,
+            "weight": 30
+          },
+          "unitOfMeasure": "PIECE",
+          "deposits": [],
+          "images": [
+            {
+              "id": "588a4476-0e61-44a3-ba95-d2239bb32f5e",
+              "originalFilename": "1.jpg",
+              "priority": 1,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/5e4aceef-eca2-485f-adaa-3245aa9b3bcd/37f7582c-2ec6-43ff-bea7-b7de64d8def4_1.jpg"
+            },
+            {
+              "id": "e3b7ec56-40b4-4cd6-8090-916b0eec5846",
+              "originalFilename": "2.jpg",
+              "priority": 2,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/5e4aceef-eca2-485f-adaa-3245aa9b3bcd/fd19be17-82ca-4de0-9736-c8af2f515a4a_2.jpg"
+            },
+            {
+              "id": "6b42ab7a-5e6b-4b5b-8d19-13244ec6a6c5",
+              "originalFilename": "3.jpg",
+              "priority": 3,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/5e4aceef-eca2-485f-adaa-3245aa9b3bcd/752ba927-5ec4-4227-af94-9a93212adcd8_3.jpg"
+            },
+            {
+              "id": "4a831ec5-eae6-45b4-b1ca-72cf47a75f26",
+              "originalFilename": "4.jpg",
+              "priority": 4,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/5e4aceef-eca2-485f-adaa-3245aa9b3bcd/74443c50-3904-4d3d-acec-a66393881cab_4.jpg"
+            },
+            {
+              "id": "fd2790c6-887c-4e4a-ae4c-d1c045b26ef4",
+              "originalFilename": "5.jpg",
+              "priority": 5,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/5e4aceef-eca2-485f-adaa-3245aa9b3bcd/06e0d69a-30fe-41a9-8271-fdefa8b51ba8_5.jpg"
+            },
+            {
+              "id": "44c581a8-8c0d-4602-9074-aa1f15bec323",
+              "originalFilename": "6.jpg",
+              "priority": 6,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/5e4aceef-eca2-485f-adaa-3245aa9b3bcd/422f7248-0124-4302-9579-c35ecbea9145_6.jpg"
+            }
+          ],
+          "stockUnit": "UNIT"
+        },
+        "gpsr": [
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "USP Zdrowie Sp. z o.o.",
+              "email": "maszpytanie@usp.pl",
+              "unstructuredAddress": "ul. Poleczki 35"
+            }
+          },
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "USP Zdrowie Sp. z o.o.",
+              "email": "maszpytanie@usp.pl",
+              "phone": "+48225436400",
+              "unstructuredAddress": "Poleczki 35, 02-822 Warszawa, PL",
+              "responsiblePerson": "USP Zdrowie Sp. z o.o."
+            }
+          },
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "USP Zdrowie Sp. z o.o",
+              "email": "media@usp.pl",
+              "unstructuredAddress": "Poleczki 35, 02-822 Warszawa, PL",
+              "responsiblePerson": "USP Zdrowie Sp. z o.o"
+            }
+          },
+          {
+            "manuals": [],
+            "doesNotRequireGpsrInfo": true
+          },
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "USP Zdrowie Sp. z o.o.",
+              "email": "info@uspzdrowie.pl",
+              "unstructuredAddress": "ul. Żwirki i Wigury 16, 02-092 Warszawa, PL"
+            },
+            "safetyInformation": "Nie należy przekraczać zalecanej porcji do spożycia w ciągu dnia.\nDla utrzymania prawidłowego stanu zdrowia należy stosować zróżnicowaną dietę i prowadzić zdrowy tryb życia. Suplement diety nie może być stosowany jako substytut (zamiennik) zróżnicowanej diety.\nSuplement diety jest środkiem spożywczym, którego celem jest uzupełnienie normalnej diety.\nSuplement diety nie ma właściwości leczniczych.\nPrzechowywać w sposób niedostępny dla małych dzieci.\nKobiety w ciąży, karmiące, osoby starsze czy osoby przyjmujące leki przed zastosowaniem suplementu powinny skonsultować się z lekarzem lub farmaceutą.\nNie należy stosować w przypadku nadwrażliwości na którykolwiek ze składników suplementu.\nPrzed zastosowaniem produktu należy zapoznać się z dokładnymi informacjami podanymi na opakowaniu lub załączonej ulotce."
+          }
+        ]
+      },
+      {
+        "product": {
+          "productId": "396a894d-45f1-4a38-acab-16d48703a801",
+          "name": "USP Zdrowie Multilac 9 szczepów Probiotyk 20 kapsułek",
+          "description": "<h1>Multilac – synbiotyk w kapsułkach</h1>\n<p>Multilac to suplement diety produkowany przez USP Zdrowie, zawierający liofilizaty 9 szczepów bakterii probiotycznych o łącznej liczbie 4,5 × 10<sup>9</sup> CFU w jednej kapsułce oraz prebiotyczne fruktooligosacharydy (FOS). Produkt nie zawiera mleka, kazeiny ani laktozy, kapsułki są inkapsulowane w technologii zwiększającej odporność szczepów na niskie pH i enzymy trawienne.</p>\n<ul>\n  <li><strong>Skład:</strong> liofilizaty 9 szczepów probiotycznych (między innymi Lactobacillus, Bifidobacterium) oraz FOS (63 mg).</li>\n  <li><strong>Dawka:</strong> 1 kapsułka dziennie dla dzieci i dorosłych (najlepiej na noc).</li>\n  <li><strong>Zawartość:</strong> 20 kapsułek w opakowaniu.</li>\n  <li><strong>Technologia:</strong> enkapsulacja zwiększająca odporność szczepów na sok żołądkowy i sole żółci.</li>\n  <li><strong>Bez składników mlecznych:</strong> produkt nie zawiera mleka, kazeiny ani laktozy.</li>\n</ul>\n<p><strong>Korzyści:</strong> wspiera prawidłową mikroflorę przewodu pokarmowego, może być stosowany podczas i po antybiotykoterapii oraz w okresach zwiększonego ryzyka zaburzeń flory jelit (np. jesień/zima).</p>\n<p><strong>Sposób użycia:</strong> dorośli i dzieci (które potrafią połknąć kapsułkę): 1 kapsułka raz na dobę, najlepiej wieczorem.</p>\n<p><strong>Przechowywanie i bezpieczeństwo:</strong> nie przekraczać zalecanej dawki; suplement diety nie zastępuje zróżnicowanej diety; przechowywać w suchym miejscu, w temperaturze nie przekraczającej 25°C, w sposób niedostępny dla dzieci. Nie stosować w przypadku nadwrażliwości na składniki.</p>\n<p><strong>Dane producenta:</strong> USP Zdrowie Sp. z o.o., ul. Poleczki 35, 02-822 Warszawa. Data ważności (przykładowo w źródle): 2026-05-31.</p>",
+          "brand": "USP Zdrowie",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [
+            {
+              "id": "a3248c62-9ea3-5d05-851b-3c64313e10af",
+              "values": [
+                "5903031280944"
+              ]
+            },
+            {
+              "id": "c91cd02c-cc81-5ccb-96a3-0ca50eef0c06",
+              "values": [
+                "kaps."
+              ]
+            }
+          ],
+          "model": "Multilac",
+          "ean": "5903031280944",
+          "dimension": {
+            "width": 50,
+            "height": 50,
+            "length": 50,
+            "weight": 21
+          },
+          "unitOfMeasure": "PIECE",
+          "deposits": [],
+          "images": [
+            {
+              "id": "a129e772-8fb5-4a44-832d-dd5ff8ddaad5",
+              "originalFilename": "1.jpg",
+              "priority": 1,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/396a894d-45f1-4a38-acab-16d48703a801/2de9162b-0b7b-4773-9c8f-2a49c307153e_1.jpg"
+            },
+            {
+              "id": "6b7020bd-6a5a-450d-ba6d-4d16738e3dee",
+              "originalFilename": "2.jpg",
+              "priority": 2,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/396a894d-45f1-4a38-acab-16d48703a801/15c29b62-0bcd-4c2d-951b-9a111306946f_2.jpg"
+            },
+            {
+              "id": "25e2f130-93e5-46f9-b56b-8a3de5d90253",
+              "originalFilename": "3.jpg",
+              "priority": 3,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/396a894d-45f1-4a38-acab-16d48703a801/ae0edad8-bd02-4779-95b0-3d307a05e7ac_3.jpg"
+            },
+            {
+              "id": "ad707e97-0ccb-4edf-a08a-0282b1278c02",
+              "originalFilename": "4.jpg",
+              "priority": 4,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/396a894d-45f1-4a38-acab-16d48703a801/6810e251-f8ed-4e06-8a46-7e22482e95e8_4.jpg"
+            },
+            {
+              "id": "22d69d05-dc4e-4449-87e9-6103788b8b28",
+              "originalFilename": "5.jpg",
+              "priority": 5,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/396a894d-45f1-4a38-acab-16d48703a801/33b32caa-fba0-4d46-b65b-5e914fd860da_5.jpg"
+            },
+            {
+              "id": "ea8d8ea3-542c-43bb-b83a-79b4966a86c0",
+              "originalFilename": "6.jpg",
+              "priority": 6,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/396a894d-45f1-4a38-acab-16d48703a801/df88cdbf-69ac-43c8-8951-5d4f37f6d01f_6.jpg"
+            }
+          ],
+          "stockUnit": "UNIT"
+        },
+        "gpsr": [
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "USP Zdrowie Sp. z o.o",
+              "email": "media@usp.pl",
+              "unstructuredAddress": "Poleczki 35, 02-822 Warszawa, PL",
+              "responsiblePerson": "USP Zdrowie Sp. z o.o"
+            }
+          }
+        ]
+      },
+      {
+        "product": {
+          "productId": "9b1e56cb-7d46-4cb0-ae5b-42aa78462c58",
+          "name": "Multilac Synbiotyk 20 kapsułek probiotycznych",
+          "description": "<h1>Multilac Synbiotyk</h1><p>Multilac to kompleksowy suplement diety w formie kapsułek łączący probiotyk i prebiotyk dla wsparcia mikroflory jelitowej. Zawiera 9 starannie wyselekcjonowanych szczepów żywych bakterii probiotycznych chronionych technologią MURE odpornych na działanie soku żołądkowego.</p><p><strong>Główne cechy produktu:</strong></p><ul><li>9 szczepów bakterii probiotycznych w każdej kapsułce</li><li>Dodatek fruktooligosacharydów jako prebiotyku</li><li>Bez laktozy i kazeiny</li><li>1 kapsułka dziennie najlepiej na noc</li><li>Ochrona flory jelitowej podczas i po antybiotykoterapii</li><li>Możliwość stosowania u dzieci potrafiących połknąć kapsułkę</li><li>Opakowanie zawiera 20 kapsułek</li></ul><p>Preparat wspomaga równowagę mikroflory jelitowej dzięki połączeniu bakterii z rodzajów Lactobacillus Bifidobacterium i Lactococcus z naturalnymi substancjami prebiotycznymi. Regularne stosowanie pomaga utrzymać prawidłowe funkcjonowanie układu pokarmowego. Suplement nie zastępuje zróżnicowanej diety i zdrowego stylu życia.</p>",
+          "brand": "MULTILAC",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "model": "synbiotyk 20 kaps.",
+          "ean": "5903031280944",
+          "dimension": {
+            "width": 60,
+            "height": 20,
+            "length": 100,
+            "weight": 30
+          },
+          "deposits": [],
+          "images": [
+            {
+              "id": "8f38c640-07cd-46ff-a6fb-a7d4e7c8fa47",
+              "originalFilename": "907a433d474c8b170aab88cb1632.jpg",
+              "priority": 1,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/9b1e56cb-7d46-4cb0-ae5b-42aa78462c58/7e00cf90-8954-4ad9-9e6c-1485a5bb2ba1_907a433d474c8b170aab88cb1632.jpg"
+            }
+          ],
+          "stockUnit": "UNIT"
+        },
+        "gpsr": []
+      },
+      {
+        "product": {
+          "productId": "ac71a756-2510-4cb0-bfc9-325744009cd6",
+          "name": "Multilac Synbiotyk Probiotyk Prebiotyk suplement diety USP Zdrowie 20 kapsułek",
+          "description": "<h1>Multilac Synbiotyk Probiotyk Prebiotyk suplement diety USP Zdrowie 20 kapsułek</h1><p>Multilac Synbiotyk to suplement diety będący połączeniem probiotyku i prebiotyku, w postaci kapsułek.</p><p>Skład: skrobia kukurydziana, skrobia kukurydziana pre-żelowana, kapsułka z hydroksypropylometylocelulozy, fruktooligosacharydy, Bifidobacterium animalis ssp. lactis BIFOLAC®12, Lactococcus lactis LI-23, Lactobacillus plantarum Lp-115, Lactobacillus acidophilus LA-14, substancja glazurująca: guma gella, Lactobacillus rhamnosus BIFOLAC™ GG, substancja przeciwzbrylająca: sole magnezowe kwasów tłuszczowych, Streptococcus thermophilus St-21, Lactobacillus casei Lc-11, Bifidobacterium breve Bb-03, Bifidobacterium bifidum Bb-02.</p><p>W 1 kapsułce znajduje się liofilizat bakterii należących do 9 różnych szczepów w ilości 4,5 miliarda bakterii (4,50 x 10⁹ CFU): Lactococcus lactis LI-23 13 x 10⁸ CFU, Lactobacillus plantarum Lp-115 2,5 x 10⁸ CFU, Lactobacillus rhamnosus BIFOLAC™ GG 1,5 x 10⁸ CFU, Streptococcus thermophilus St-21 1,1 x 10⁸ CFU, Bifidobacterium breve Bb-03 1 x 10⁸ CFU, Lactobacillus casei Lc-11 0,4 x 10⁸ CFU, Bifidobacterium bifidum Bb-02 1 x 10⁸ CFU, Bifidobacterium animalis ssp. lactis BIFOLAC®12 21,5 x 10⁸ CFU, Lactobacillus acidophilus LA-14 2 x 10⁸ CFU. Fruktooligosacharydy: 63 mg. Produkt nie zawiera <strong>mleka ani kazeiny</strong>. Wartości %RWS nie podano.</p><ul><li>Zalecana porcja: dorośli i dzieci 1 kapsułka raz na dobę.</li><li>Najlepiej przyjmować wieczorem.</li><li>Forma: kapsułki.</li><li>Liczba porcji w opakowaniu: 20.</li><li>Masa netto: 20.</li><li>Produkt nie zawiera cukru.</li></ul><p>Nie przekraczać zalecanej porcji do spożycia w ciągu dnia. Suplement diety nie może być stosowany jako substytut zróżnicowanej diety. Produkt nie musi być przechowywany w lodówce. Przechowywać poza zasięgiem dzieci.</p><p>Producent: USP ZDROWIE SP. Z O.O. Adres producenta nie został podany w danych produktu.</p><p>Multilac Synbiotyk zawiera probiotyk w postaci liofilizatu 9 szczepów bakterii oraz prebiotyk w postaci fruktooligosacharydów.</p>",
+          "brand": "USP ZDROWIE SP. Z O.O.",
+          "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+          "attributes": [
+            {
+              "id": "b997fc88-9677-50dd-84a5-89157a80268b",
+              "values": [
+                "probiotyki"
+              ]
+            },
+            {
+              "id": "9a09b5f3-6f7c-5280-8b9e-6ad070ad72d2",
+              "values": [
+                "uniwersalne"
+              ]
+            },
+            {
+              "id": "21f348af-3f94-5c8b-bd5b-3472d11f12ce",
+              "values": [
+                "20"
+              ]
+            },
+            {
+              "id": "d9a1c410-65a3-5c5d-979e-89c4f621e9dd",
+              "values": [
+                "kapsułki"
+              ]
+            },
+            {
+              "id": "458ef85a-ee43-5d0e-b347-08f0bdac8699",
+              "values": [
+                "bez cukru"
+              ]
+            },
+            {
+              "id": "869f9142-14b7-556e-9b8b-f605fee799ef",
+              "values": [
+                "20"
+              ]
+            },
+            {
+              "id": "14a16338-7600-5016-b553-abff1383e637",
+              "values": [
+                "5903031280944"
+              ]
+            },
+            {
+              "id": "a2809103-6120-5e79-8537-4dd756fe77cb",
+              "values": [
+                "1kapsułka"
+              ]
+            },
+            {
+              "id": "99105450-3d11-5718-8473-b62a02b89fd2",
+              "values": [
+                "20"
+              ]
+            },
+            {
+              "id": "ccebd1a9-06fb-572d-9fea-59fd91077c9d",
+              "values": [
+                "20"
+              ]
+            }
+          ],
+          "model": "Multilac Synbiotyk",
+          "ean": "5903031280944",
+          "dimension": {
+            "width": 20,
+            "height": 105,
+            "length": 50,
+            "weight": 20
+          },
+          "deposits": [],
+          "images": [
+            {
+              "id": "766b9a8b-3066-43b1-be2f-b6634fe99788",
+              "originalFilename": "Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-66701cec9e79d.png",
+              "priority": 1,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/ac71a756-2510-4cb0-bfc9-325744009cd6/7407af79-6c83-4fc3-adc9-79b8ffaffb7c_Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-66701cec9e79d.png"
+            },
+            {
+              "id": "64a07e9e-b6bf-470a-b4ac-dedfd8df441d",
+              "originalFilename": "Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecd17584.jpg",
+              "priority": 2,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/ac71a756-2510-4cb0-bfc9-325744009cd6/7847cff5-9ad3-413a-aca1-493f0449c8e0_Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecd17584.jpg"
+            },
+            {
+              "id": "d25bedd2-314f-4a9d-af79-fe3c9cf98172",
+              "originalFilename": "Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecdd98c2.jpg",
+              "priority": 3,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/ac71a756-2510-4cb0-bfc9-325744009cd6/f49e8dfd-9a07-4be3-94e1-8de717c63f34_Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecdd98c2.jpg"
+            },
+            {
+              "id": "7cc8a234-11af-4764-ae94-f93a9eece60a",
+              "originalFilename": "Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecea5dc8.jpg",
+              "priority": 4,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/ac71a756-2510-4cb0-bfc9-325744009cd6/6e49fc16-7478-4070-8bd4-a9e613ffad27_Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecea5dc8.jpg"
+            },
+            {
+              "id": "c00f02bd-6e12-48d6-ab06-7723ee496a13",
+              "originalFilename": "Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecf9059a.jpg",
+              "priority": 5,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/ac71a756-2510-4cb0-bfc9-325744009cd6/021708f0-5ee5-4b18-9475-bc3ed8d159dd_Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ecf9059a.jpg"
+            },
+            {
+              "id": "ab79c5a2-cb9e-4fa6-a1f3-7ee4847c751e",
+              "originalFilename": "Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ed05a4e0.jpg",
+              "priority": 6,
+              "cdnUrl": "https://static-prod.armlab.xyz/cdn-cgi/image/width=624,height=624,fit=contain/https://static-prod.armlab.xyz/products/ac71a756-2510-4cb0-bfc9-325744009cd6/65adb0e9-970a-4c85-b290-66d7eb7b44cf_Multilac-Synbiotyk-Probiotyk-Prebiotyk-20-kapsulek-658d7ed05a4e0.jpg"
+            }
+          ],
+          "stockUnit": "UNIT"
+        },
+        "gpsr": [
+          {
+            "manuals": [],
+            "manufacturer": {
+              "name": "USP ZDROWIE SP. Z O.O.",
+              "email": "hurtownia@usp.pl",
+              "unstructuredAddress": "Poleczki 35, 02-822 Warszawa, PL"
+            },
+            "safetyInformation": "Przeznaczenie: Użytkować zgodnie z przeznaczeniem podanym na opakowaniu lub w załączonej ulotce. Wiek użytkownika podany jest na opakowaniu lub w załączonej ulotce.\nSposób użycia: Przyjmować zgodnie z zalecaną porcją i częstotliwością wskazaną na opakowaniu lub w ulotce.\nOstrzeżenia: Suplementy diety nie mogą być stosowane jako substytut zamiennik zróżnicowanej diety ani zdrowego trybu życia. Nie należy przekraczać zalecanej porcji produktu do spożycia w ciągu dnia. Suplementy diety powinny być przechowywane w sposób niedostępny dla małych dzieci. Przed zastosowaniem produktu sugerujemy zapoznanie się z dokładnymi informacjami podanymi na opakowaniu lub załączonej ulotce. Nie stosować w przypadku nadwrażliwości na składniki; w ciąży i podczas karmienia piersią stosować po konsultacji z lekarzem.\nPrzechowywanie: Przechowywać w suchym i chłodnym miejscu, z dala od światła i źródeł ciepła, chyba że na opakowaniu zalecono inaczej.\nKontakt: Dane producentaimportera oraz numer partii znajdują się na opakowaniu lub w ulotce."
+          }
+        ]
+      }
+    ]
+  },
+  "5711313006737": {
+    "status": 404,
+    "error": {
+      "errorCode": "RESOURCE_NOT_FOUND",
+      "errorMessage": "No results found",
+      "details": []
+    }
+  }
+}

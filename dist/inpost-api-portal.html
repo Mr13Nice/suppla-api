@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>InPost Von Halsky API Portal</title>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <link rel="stylesheet" href="css/uikit.min.css"/>
+    <script src="js/uikit.min.js"></script>
+    <script src="js/uikit-icons.min.js"></script>
+    <style>
+        html, body {
+            height: 100%;
+        }
+
+        iframe {
+            display: block;
+            border: none;
+            height: 100%;
+            width: 100%;
+        }
+
+        .uk-navbar-item.language-switcher a {
+            padding: 0 1rem;
+            text-transform: uppercase;
+        }
+
+        .uk-navbar-item.language-switcher a.active {
+            font-weight: bold;
+            color: #333;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="uk-flex uk-flex-column">
+
+<nav class="uk-navbar-container">
+    <div uk-navbar>
+        <div class="uk-navbar-left">
+            <a href="#home" class="uk-navbar-item uk-logo" style="margin-left: 80px; margin-right: 80px;">
+                <img src="img/InPost_Von_Halsky_logo.svg" alt="InPost Logo" style="width: 250px;"/>
+            </a>
+
+            <ul hidden>
+                <li data-filename="landing.html" data-lang-independent="true" data-pass-lang="true">
+                    <a href="#" data-key="home">Home</a>
+                </li>
+            </ul>
+
+            <div class="uk-navbar-item uk-padding-small">
+                <button type="button" class="uk-button">Docs <span uk-navbar-parent-icon></span></button>
+                <div uk-dropdown>
+                    <ul class="uk-nav uk-dropdown-nav">
+                        <li data-filename="InPost-Von-Halsky-Onboarding.html">
+                            <a href="#" data-key="onboarding">Onboarding</a>
+                        </li>
+                        <li data-filename="InPost-Von-Halsky-Integration-Configuration.html">
+                            <a href="#" data-key="configuration">Configuration</a>
+                        </li>
+                        <li data-filename="Maintenance-And-Versioning.html">
+                            <a href="#" data-key="apiMaintenance">API maintenance and versioning</a>
+                        </li>
+                        <li data-filename="FAQ.html">
+                            <a href="#" data-key="faq">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button type="button" class="uk-button">API Prod <span uk-navbar-parent-icon></span></button>
+                <div uk-dropdown>
+                    <ul class="uk-nav uk-dropdown-nav">
+                        <li data-filename="InPost-Von-Halsky-Integration-Guidelines.html">
+                            <a href="#" data-key="guidelines">Guidelines</a>
+                        </li>
+                        <li data-filename="API-Changelog.html">
+                            <a href="#" data-key="apiChangelog">API Changelog</a>
+                        </li>
+                        <li data-filename="gokart-api.html" data-lang-independent="true">
+                            <a href="#" data-key="apiReference">API Reference (Prod)</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button type="button" class="uk-button">API Next <span uk-navbar-parent-icon></span></button>
+                <div uk-dropdown>
+                    <ul class="uk-nav uk-dropdown-nav">
+                        <li data-filename="API-Changelog-Next.html">
+                            <a href="#" data-key="incomingChanges">Incoming Changes</a>
+                        </li>
+                        <li data-filename="gokart-api-next.html" data-lang-independent="true">
+                            <a href="#" data-key="apiReferenceNext">API Reference (Next)</a>
+                        </li>
+                    </ul>
+                </div>
+                <button type="button" class="uk-button">Plugins <span uk-navbar-parent-icon></span></button>
+                <div uk-dropdown>
+                    <ul class="uk-nav uk-dropdown-nav">
+                        <li data-filename="Plugins.html">
+                            <a href="#" data-key="plugins">Plugins</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="uk-navbar-right uk-padding-small">
+            <div class="uk-navbar-item language-switcher">
+                <a href="#" data-lang="pl" class="uk-button uk-button-text">PL</a>
+                |
+                <a href="#" data-lang="en" class="uk-button uk-button-text">EN</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="uk-flex-auto">
+    <iframe title="Content Rendering iframe" id="content-renderer" src="#"></iframe>
+</div>
+
+<script>
+    // Optional in-page anchor for the next render, set by links like "/#guidelines/authorization".
+    let pendingAnchor = '';
+
+    function renderContent(tabElement, lang) {
+        const iframeContainer = document.querySelector('#content-renderer');
+
+        const filename = tabElement.dataset.filename;
+        const isLangIndependent = tabElement.dataset.langIndependent === 'true';
+
+        iframeContainer.src = '#';
+
+        if (isLangIndependent) {
+            iframeContainer.src = tabElement.dataset.passLang === 'true'
+                ? `${filename}?lang=${lang}` : filename;
+        } else {
+            iframeContainer.src = `${lang}/${filename}${pendingAnchor ? '#' + pendingAnchor : ''}`;
+        }
+        pendingAnchor = '';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const langSwitchers = document.querySelectorAll('.language-switcher a');
+        const tabList = document.querySelectorAll('li[data-filename]');
+        const menuLinks = document.querySelectorAll('li[data-filename] a[data-key]');
+        let currentLang = localStorage.getItem('lang') || 'pl';
+
+        const translations = {
+            pl: {
+                guidelines: "Wytyczne",
+                onboarding: "Onboarding",
+                configuration: "Konfiguracja",
+                apiReference: "Dokumentacja API (Prod, EN)",
+                apiMaintenance: "Utrzymanie i wersjonowanie API",
+                apiChangelog: "Rejestr zmian API",
+                incomingChanges: "Nadchodzące zmiany",
+                apiReferenceNext: "Dokumentacja API (Next, EN)",
+                plugins: "Wtyczki",
+                faq: "FAQ"
+            },
+            en: {
+                guidelines: "Guidelines",
+                onboarding: "Onboarding",
+                configuration: "Configuration",
+                apiReference: "API Reference (Prod)",
+                apiMaintenance: "API maintenance and versioning",
+                apiChangelog: "API Changelog",
+                incomingChanges: "Incoming Changes",
+                apiReferenceNext: "API Reference (Next)",
+                plugins: "Plugins",
+                faq: "FAQ"
+            }
+        };
+
+        function updateMenuTexts(lang) {
+            menuLinks.forEach(link => {
+                const key = link.dataset.key;
+                if (key && translations[lang] && translations[lang][key]) {
+                    link.textContent = translations[lang][key];
+                }
+            });
+        }
+
+        function updateAllContent(lang) {
+            updateMenuTexts(lang);
+
+            document.documentElement.lang = lang;
+            langSwitchers.forEach(switcher => {
+                if (switcher.dataset.lang === lang) {
+                    switcher.classList.add('active');
+                } else {
+                    switcher.classList.remove('active');
+                }
+            });
+
+            // Ponownie załaduj aktywną zakładkę, aby jej iframe odświeżył zawartość w nowym języku
+            const currentActiveTab = document.querySelector('li[data-filename].active');
+            if (currentActiveTab) {
+                const activeIndex = Array.from(tabList).indexOf(currentActiveTab);
+                renderContent(tabList[activeIndex], lang);
+            } else {
+                tabList[0].click();
+            }
+        }
+
+        langSwitchers.forEach(switcher => {
+            switcher.addEventListener('click', (event) => {
+                event.preventDefault();
+                currentLang = event.target.dataset.lang;
+                localStorage.setItem('lang', currentLang);
+                updateAllContent(currentLang);
+            });
+        });
+
+        updateAllContent(currentLang);
+
+        tabList.forEach((tab, index) => {
+            tab.addEventListener('click', () => {
+                tabList.forEach((tab) => {
+                    tab.classList.remove('active');
+                });
+                tab.classList.add('active');
+                renderContent(tab, currentLang);
+            });
+        });
+
+        // Umożliwia dokumentom w iframe linkowanie do konkretnej zakładki portalu
+        // za pomocą linku "index.html#<data-key>" (np. index.html#apiReference).
+        function activateTabByHash() {
+            const [key, anchor] = window.location.hash.slice(1).split('/');
+            pendingAnchor = anchor || '';
+            const link = key && document.querySelector(`li[data-filename] a[data-key="${key}"]`);
+            if (link) {
+                link.closest('li[data-filename]').click();
+                // Clear the hash so the same link works again after navigating via the menu.
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+                return true;
+            }
+            return false;
+        }
+
+        window.addEventListener('hashchange', activateTabByHash);
+
+        // Po załadowaniu strony, uruchamiamy pierwszy iframe (lub zakładkę z hasha)
+        if (!activateTabByHash()) {
+            tabList[0].click();
+        }
+    });
+</script>
+
+</body>
+</html>

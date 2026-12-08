@@ -1,0 +1,2101 @@
+[
+  {
+    "externalId": "3188",
+    "ean": "5907718948844",
+    "name": "Seboradin Forte Maska - przeciw wypadaniu włosów",
+    "offerId": "4542cbbb-7fb2-42d3-9cd0-ef2ce22ba470",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fba41277-4198-5b45-aca6-cbc3c0f153b9"
+    },
+    "desiredCategory": "fba41277-4198-5b45-aca6-cbc3c0f153b9",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3256",
+    "ean": "3337875598767",
+    "name": "CeraVe Emulsja nawilżająca do mycia - 1l",
+    "offerId": "6cdfd594-3745-44f6-a89f-212c36953e46",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    },
+    "desiredCategory": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3302",
+    "ean": "3337875597395",
+    "name": "CeraVe Emulsja nawilżająca - 473ml",
+    "offerId": "5871e40d-7ddb-4873-9c2f-1e3bcd69a691",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "980dff7f-0c9f-5d05-a891-af73ba89084e",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "980dff7f-0c9f-5d05-a891-af73ba89084e"
+    },
+    "desiredCategory": "980dff7f-0c9f-5d05-a891-af73ba89084e",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "980dff7f-0c9f-5d05-a891-af73ba89084e",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3342",
+    "ean": "3337875814652",
+    "name": "CeraVe Krem nawilżający do twarzy SPF 50",
+    "offerId": "d8e150d2-040a-4210-8658-ade7bf07c9eb",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "124ee985-1efd-543c-9205-24b6e61e332d"
+    },
+    "desiredCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3391",
+    "ean": "7640114911255",
+    "name": "Mediket Versi Żel do mycia - 120ml",
+    "offerId": "b3dfd9a5-9b2a-4d68-919a-1ec8e8c3f537",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "27059afd-df03-563f-96c8-9d83a825573f",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    },
+    "desiredCategory": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3420",
+    "ean": "3337875517300",
+    "name": "Cicaplast Baume B5 Balsam kojąco-regenerujący SPF 50",
+    "offerId": "b020168c-866b-438e-9ef9-52317f22e032",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "124ee985-1efd-543c-9205-24b6e61e332d"
+    },
+    "desiredCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3561",
+    "ean": "3401399373237",
+    "name": "Atoderm Gel Douche Żel pod prysznic i do kąpieli - 200ml",
+    "offerId": "d193e316-d0f1-40f5-8589-cc6dbacd4523",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "03232868-0a32-5c66-a17a-cd51fc9e1630",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "03232868-0a32-5c66-a17a-cd51fc9e1630"
+    },
+    "desiredCategory": "03232868-0a32-5c66-a17a-cd51fc9e1630",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "03232868-0a32-5c66-a17a-cd51fc9e1630",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3713",
+    "ean": "3337875537315",
+    "name": "Lipikar Syndet AP+ Krem myjący uzupełniający poziom lipidów - 400ml",
+    "offerId": "f7ae91ed-8b9d-4cd2-8c7c-c6319862b1a6",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "3c405157-1f29-58e5-a3d2-adda328039ae",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "f27dab24-5fef-5096-8fde-0b40ca35cd19",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "f27dab24-5fef-5096-8fde-0b40ca35cd19"
+    },
+    "desiredCategory": "f27dab24-5fef-5096-8fde-0b40ca35cd19",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "f27dab24-5fef-5096-8fde-0b40ca35cd19",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3736",
+    "ean": "3337872418778",
+    "name": "Lipikar Gel Lavant Żel do mycia - 200ml",
+    "offerId": "b06d0d04-2cff-4352-87fc-5a5f4602b729",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    },
+    "desiredCategory": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3748",
+    "ean": "3337872419621",
+    "name": "Ultra Płyn micelarny do skóry wrażliwej - 750ml",
+    "offerId": "0a52ff2e-64d6-44da-a877-37a0e0649d58",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    },
+    "desiredCategory": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3755",
+    "ean": "3337875791885",
+    "name": "Pure Niacinamide 10 Serum skoncentrowane do twarzy przeciw przebarwieniom",
+    "offerId": "cfe6cc0a-7bde-40c6-97b6-2ce2ac7a33f8",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    },
+    "desiredCategory": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3810",
+    "ean": "3701129805367",
+    "name": "Sebium Kerato+ Żel-krem przeciw niedoskonałościom do cery trądzikowej",
+    "offerId": "0265ed19-b12a-4085-8c96-7a70608eec7a",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "124ee985-1efd-543c-9205-24b6e61e332d"
+    },
+    "desiredCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3822",
+    "ean": "3337875807043",
+    "name": "Toleriane Rosaliac AR Concentre Krem korygujący przeciw zaczerwienieniom",
+    "offerId": "ead40695-39c4-42a4-b8dd-2056f12a1ed6",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "124ee985-1efd-543c-9205-24b6e61e332d"
+    },
+    "desiredCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3869",
+    "ean": "3337875797467",
+    "name": "Anthelios Oil Correct Żel-krem przeciw starzeniu się skóry SPF 50+",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "3941",
+    "ean": "5907377138914",
+    "name": "Koenzym Q10 Forte",
+    "offerId": "b754b50b-6fa9-42c5-913c-9919c5d4b760",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "3971",
+    "ean": "5903031285604",
+    "name": "Omega-3 z Alg",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4010",
+    "ean": "5907377136866",
+    "name": "Witamina D3",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4041",
+    "ean": "3337875832724",
+    "name": "Liftactiv Specialist Krem B3 SPF50 redukujący przebarwienia",
+    "offerId": "5ee4c6cc-cc4f-42a6-8568-2eb252213146",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "124ee985-1efd-543c-9205-24b6e61e332d"
+    },
+    "desiredCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4057",
+    "ean": "5907377136934",
+    "name": "Cynk organiczny + C - 60szt",
+    "offerId": "c1386f55-1336-4981-bc6d-94a3492abec4",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8951af7a-0d44-52b4-a877-95d41cce7192"
+    },
+    "desiredCategory": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4060",
+    "ean": "5907377136767",
+    "name": "Czosnek Forte Bezzapachowy",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4074",
+    "ean": "5907377136729",
+    "name": "Potas organiczny",
+    "offerId": "5ee4e5a0-005c-48e0-99b0-711bd647903b",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4100",
+    "ean": "5907377137429",
+    "name": "Żeń-szeń Forte",
+    "offerId": "280cb83c-9948-4723-8f3d-1aae4cd15b03",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4123",
+    "ean": "3337875805025",
+    "name": "Homme Clinical Control Antyperspirant roll-on dla mężczyzn",
+    "offerId": "a310a78d-eb6b-4dc8-8fd9-0f68edf08b54",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "71b2a65e-1d7c-53df-a72d-11f5b00a4c4c",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "71b2a65e-1d7c-53df-a72d-11f5b00a4c4c"
+    },
+    "desiredCategory": "71b2a65e-1d7c-53df-a72d-11f5b00a4c4c",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "71b2a65e-1d7c-53df-a72d-11f5b00a4c4c",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4170",
+    "ean": "3337875585231",
+    "name": "Capital Soleil Krem przeciwstarzeniowy do twarzy SPF50",
+    "offerId": "98ce134a-8877-4169-a677-2b24b7d1b6cf",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    },
+    "desiredCategory": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4183",
+    "ean": "5904960011159",
+    "name": "D-Vitum forte 2000 j.m. - 60szt",
+    "offerId": "2b9572ec-995f-451d-be38-f9c0f3986c25",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4202",
+    "ean": "5904960012088",
+    "name": "D-Vitum forte 2000 j.m. K2 - 60szt",
+    "offerId": "6400b679-05b6-42f6-bed5-abf00234937b",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4267",
+    "ean": "5904960017861",
+    "name": "Collaflex Only 1",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4274",
+    "ean": "5904960012828",
+    "name": "Collaflex Sport",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4278",
+    "ean": "5904960017489",
+    "name": "Destresan Max",
+    "offerId": "54034f24-1ba9-490d-8326-762220835a11",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4280",
+    "ean": "5904960017496",
+    "name": "Destresan noc z melatoniną",
+    "offerId": "28d92294-1e0e-4977-8523-d1a1a968f0cf",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4302",
+    "ean": "5904960016734",
+    "name": "Rekinol Extra D3",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4306",
+    "ean": "5904960018325",
+    "name": "C-Vitum Hot",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4309",
+    "ean": "5904960016123",
+    "name": "C-Vitum 1000mg - 30szt",
+    "offerId": "3338038d-c97f-42ca-9fb7-86ec8498eb96",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4310",
+    "ean": "5904960018837",
+    "name": "C-Vitum 1000mg - 60szt",
+    "offerId": "c203f9ba-b169-4113-8154-d665baf35562",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8951af7a-0d44-52b4-a877-95d41cce7192"
+    },
+    "desiredCategory": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4345",
+    "ean": "5904960019278",
+    "name": "Omega-Vitum 3-6-9 Max",
+    "offerId": "4a944612-834c-47a6-9b25-37aa5195d091",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "c344a95f-6783-5189-983a-505ec3c77bd2",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "c344a95f-6783-5189-983a-505ec3c77bd2"
+    },
+    "desiredCategory": "c344a95f-6783-5189-983a-505ec3c77bd2",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "c344a95f-6783-5189-983a-505ec3c77bd2",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4369",
+    "ean": "5907774335077",
+    "name": "Sanprobi Stress",
+    "offerId": "f086918a-6798-41de-ac91-63b3a5a5a138",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4387",
+    "ean": "3337875678094",
+    "name": "Dercos Energising Wzmacniająca odżywka do włosów",
+    "offerId": "f8b54f71-5297-4d3a-b279-01a9f7492e02",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "26b93d9e-7926-5018-ba32-1ccfbe717288",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "26b93d9e-7926-5018-ba32-1ccfbe717288"
+    },
+    "desiredCategory": "26b93d9e-7926-5018-ba32-1ccfbe717288",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "26b93d9e-7926-5018-ba32-1ccfbe717288",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4391",
+    "ean": "3337875796583",
+    "name": "Liftactiv Supreme Vitamin C Serum rozświetlające",
+    "offerId": "2aa1c830-59fe-43a5-8015-eb05565d959d",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    },
+    "desiredCategory": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4447",
+    "ean": "5900558000307",
+    "name": "Linocomplex NNKT",
+    "action": "terminal-only"
+  },
+  {
+    "externalId": "4458",
+    "ean": "3337875774017",
+    "name": "Neovadiol Post-Menopause Odbudowujący krem na noc przeciw wiotczeniu skóry",
+    "offerId": "4b565214-c971-48c5-a785-e69e2a9bd011",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "124ee985-1efd-543c-9205-24b6e61e332d"
+    },
+    "desiredCategory": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "action": "already-correct",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4479",
+    "ean": "5907698301622",
+    "name": "Debutir",
+    "offerId": "fc4d4d56-2d91-46b8-9018-7c1abc275e83",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4483",
+    "ean": "5903060616158",
+    "name": "Debutir Forte",
+    "offerId": "a94d7dc6-43f9-4746-a885-1fed852d3605",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4603",
+    "ean": "8032472010227",
+    "name": "Coligas Fast Kapsułki",
+    "offerId": "87748360-f754-4472-b514-61ed5da9f55d",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "already-correct",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4672",
+    "ean": "5907546536343",
+    "name": "Colostrum Genactiv Proszek i mleko klaczy",
+    "offerId": "ed3835fe-bb3b-4302-b03d-c457a2174c5f",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8951af7a-0d44-52b4-a877-95d41cce7192"
+    },
+    "desiredCategory": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "action": "already-correct",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4696",
+    "ean": "8001841896489",
+    "name": "ZzzQuil Natura Żelki o smaku owoców leśnych - 60szt",
+    "offerId": "3061140d-112d-4f7a-b25d-3aadea76a307",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4731",
+    "ean": "5702071502463",
+    "name": "Bodymax Plus - 30szt",
+    "offerId": "6cbf20ef-f27a-4335-89fb-2a388218f506",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4775",
+    "ean": "7070866024383",
+    "name": "Möller’s Gold Tran Norweski",
+    "offerId": "cf3596fd-d49f-40ec-b5ee-4b767067859b",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4806",
+    "ean": "5906716507770",
+    "name": "Ovarin",
+    "offerId": "2980ba78-2ecf-4741-b41a-7c19fcbb5ce1",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "already-correct",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4817",
+    "ean": "5901384806118",
+    "name": "Inofem - 60szt",
+    "offerId": "60eeb1c2-029a-46a7-b72a-729a86bdf085",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "9e7a71ca-82b4-56ba-9840-37fcabb17c3e",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "9e7a71ca-82b4-56ba-9840-37fcabb17c3e",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4849",
+    "ean": "5702071358237",
+    "name": "Litozin Forte",
+    "offerId": "43456d95-5b99-4b0b-b947-90b1e52935ab",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "already-correct",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4886",
+    "ean": "4009932575309",
+    "name": "Doppelherz System Kollagen Beauty",
+    "offerId": "be3a8821-7427-4d57-b4b1-3aed1cb39974",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4913",
+    "ean": "5902020661719",
+    "name": "Lipiforma Bergamia",
+    "offerId": "634b770c-6497-42bb-bd61-fcfa59b1332b",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "already-correct",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4923",
+    "ean": "5903031288384",
+    "name": "Berimal Forte - 60szt",
+    "offerId": "034dc077-a0b2-40de-ab8e-c866394b5699",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "already-correct",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4946",
+    "ean": "5902020661658",
+    "name": "Ruskolina",
+    "offerId": "8dc14b27-1725-4a47-9b4b-a9d434812853",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PENDING",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4956",
+    "ean": "5902020661634",
+    "name": "Fosydyna Plus",
+    "offerId": "6401f830-737c-491b-821f-411cc45fe66e",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PENDING",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4987",
+    "ean": "5906071008448",
+    "name": "Liporedium",
+    "offerId": "4739131c-9ac3-4bdb-9d9d-077640d4aeaa",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "already-correct",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "4989",
+    "ean": "5902802706041",
+    "name": "Liporedium 40+",
+    "offerId": "4f8e973c-dc93-4d2a-b6b8-f61fe032aa0a",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "3ccc18b9-2ef8-557c-92aa-798b05f5575a",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5006",
+    "ean": "5904960018479",
+    "name": "Ligunin Meno Comfort",
+    "offerId": "32088d30-67bf-47dd-8c6c-4b8c2b98bfff",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5057",
+    "ean": "5903263900924",
+    "name": "Arthron Complex - 60szt",
+    "offerId": "665a5158-7666-4406-9f50-b41f2f86785f",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5068",
+    "ean": "5903031286472",
+    "name": "Jasnum Comfort",
+    "offerId": "93db726a-938c-4f6c-a949-b2f5e0958ec4",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "bc5fc414-0464-55f4-89b2-f62e2c5c3d12",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "980dff7f-0c9f-5d05-a891-af73ba89084e",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "980dff7f-0c9f-5d05-a891-af73ba89084e"
+    },
+    "desiredCategory": "980dff7f-0c9f-5d05-a891-af73ba89084e",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "980dff7f-0c9f-5d05-a891-af73ba89084e",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5088",
+    "ean": "5907377131922",
+    "name": "Artresan Optima",
+    "offerId": "ff5a6d62-712a-43a5-b4c4-1a40bea449b8",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5120",
+    "ean": "5901330003721",
+    "name": "Olimp Zielona Herbata",
+    "offerId": "6d521c49-0ec2-4323-80cc-33e0f7a96bda",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "3ccc18b9-2ef8-557c-92aa-798b05f5575a",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "3ccc18b9-2ef8-557c-92aa-798b05f5575a"
+    },
+    "desiredCategory": "3ccc18b9-2ef8-557c-92aa-798b05f5575a",
+    "action": "patched",
+    "after": {
+      "status": "PENDING",
+      "categoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5136",
+    "ean": "5901330064203",
+    "name": "Olimp Perceptin",
+    "offerId": "fdd6c438-654d-4e73-b619-dd97a09820fc",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5149",
+    "ean": "5901330040245",
+    "name": "Olimp Essentix",
+    "offerId": "279d7cfc-61ff-48fc-9d94-41de7c66901f",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5178",
+    "ean": "5901330030574",
+    "name": "Olimp Forsen",
+    "offerId": "c6fda5f0-b647-49e7-8238-bcfa2df7734b",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Produkt jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5203",
+    "ean": "5907636934073",
+    "name": "L'Biotica Home Spa Maska kolagenowa",
+    "offerId": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    },
+    "desiredCategory": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5225",
+    "ean": "5900116095547",
+    "name": "L'Biotica Lifting Strefy Y Maska do twarzy odżywczo-rozjaśniająca",
+    "offerId": "237cd3d5-49e0-4931-bad6-630433f3fadb",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    },
+    "desiredCategory": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5408",
+    "ean": "5901330026423",
+    "name": "Olimp Chela-Ferr Med",
+    "offerId": "4d56ce6f-f35b-43be-847e-1828e88039d0",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "854749ea-9ce3-5d73-8826-5f37967fc334"
+    },
+    "desiredCategory": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5444",
+    "ean": "5901330043505",
+    "name": "Olimp Gold Żeń-szeń Complex",
+    "offerId": "9123b91e-9e11-4878-a59d-cb27f7681873",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5462",
+    "ean": "0033984001503",
+    "name": "Solgar L-arginina 1000 mg",
+    "offerId": "d0967f10-4f34-4b7a-8e72-c5485c4dfb96",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d6498227-1474-58e2-a4cc-cfeaff56622d",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d6498227-1474-58e2-a4cc-cfeaff56622d"
+    },
+    "desiredCategory": "d6498227-1474-58e2-a4cc-cfeaff56622d",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d6498227-1474-58e2-a4cc-cfeaff56622d",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5470",
+    "ean": "0033984005204",
+    "name": "Solgar Wapń Magnez Cynk",
+    "offerId": "925f4982-c340-4d84-831e-a93046e009a8",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5564",
+    "ean": "0033984004085",
+    "name": "Solgar Witamina C 500mg pastylki do ssania żurawinowo-malinowe",
+    "offerId": "5a77ed7a-1fcb-4e08-a97b-87974d05327d",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5623",
+    "ean": "0033984017870",
+    "name": "Solgar Błonnik",
+    "offerId": "36bfd2ff-5d88-4bff-8ce9-83e0e614ebe8",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5653",
+    "ean": "5903060616417",
+    "name": "Ibuvit Żelazo + C",
+    "offerId": "82f8d523-71b3-4710-821f-73e5b933b897",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "8951af7a-0d44-52b4-a877-95d41cce7192"
+    },
+    "desiredCategory": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5692",
+    "ean": "5901720140258",
+    "name": "MultiUri",
+    "offerId": "b27a97d9-f338-45b4-9fb1-2c45ccab7e29",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "34c92fe8-b153-5814-b3ce-1688668dd190",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "34c92fe8-b153-5814-b3ce-1688668dd190"
+    },
+    "desiredCategory": "34c92fe8-b153-5814-b3ce-1688668dd190",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "34c92fe8-b153-5814-b3ce-1688668dd190",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5696",
+    "ean": "5901720140043",
+    "name": "MultiProsti",
+    "offerId": "0012efc9-09da-42af-bc27-fa31c84e3d4d",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    },
+    "desiredCategory": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+    "action": "patched",
+    "after": {
+      "status": "PENDING",
+      "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "validationErrors": [
+        {
+          "validationCode": "PRODUCT_EAN_FORBIDDEN",
+          "validationMessage": "Produkt o podanym kodzie EAN jest obecnie niedozwolony do sprzedaży zgodnie z regulaminem i polityką sprzedaży."
+        }
+      ],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5764",
+    "ean": "5906071022918",
+    "name": "Bioliq Krem ujędrniająco-wygładzający do skóry oczu i ust",
+    "offerId": "5e405a27-5ac1-4960-be6e-c8beea1b8ea1",
+    "before": {
+      "status": "PENDING",
+      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+      "validationErrors": [
+        {
+          "validationCode": "CATEGORY_INCORRECT",
+          "validationMessage": "Kategoria oferty 'Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki' jest nieprawidłowa."
+        }
+      ],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    },
+    "desiredCategory": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5808",
+    "ean": "5906071043784",
+    "name": "Bioliq Płyn micelarny do każdego typu cery",
+    "offerId": "2990da7e-7bfa-40e1-87f6-358688cc3590",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    },
+    "desiredCategory": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5868",
+    "ean": "5904386000881",
+    "name": "Tisane Classic Tubka",
+    "offerId": "10690ec8-717e-4e05-8e81-00c599852e45",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+    },
+    "desiredCategory": "1563b6f0-b584-57d4-a677-49cca69bddfb",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5913",
+    "ean": "5907501110090",
+    "name": "Gal Tran - 100 tabletek",
+    "offerId": "95ca7472-1ac2-40e9-9810-d789cf2b50d2",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5927",
+    "ean": "5906681440003",
+    "name": "MagVit D3 Forte",
+    "offerId": "cfb6df62-8309-4995-9792-773a381dcfc7",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "854749ea-9ce3-5d73-8826-5f37967fc334"
+    },
+    "desiredCategory": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5981",
+    "ean": "5902709520184",
+    "name": "Synergia Witamina A + E",
+    "offerId": "8c4a530d-e331-47a3-9114-fc37b81b38f3",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5990",
+    "ean": "5902709520153",
+    "name": "Naturalna Witamina D3",
+    "offerId": "9db743b6-027c-49cc-940e-b1cb3f491b85",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "5992",
+    "ean": "5902709520740",
+    "name": "Witamina B12",
+    "offerId": "83160649-950f-48f5-a931-72192106c342",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "6073",
+    "ean": "5906204019655",
+    "name": "Ascorvita Max 1000mg",
+    "offerId": "f6a872f0-3e2c-4e02-9616-6ae3640856fb",
+    "before": {
+      "status": "PUBLISHED",
+      "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    },
+    "desiredCategory": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "action": "patched",
+    "after": {
+      "status": "PUBLISHED",
+      "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "6155",
+    "ean": "5902502219728",
+    "name": "Purritin Pianka oczyszczająca",
+    "offerId": "469b8ec4-acee-47ac-b73a-78e7d0c0d987",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    },
+    "desiredCategory": "6c7d5941-7811-5e75-a9b4-684b247304ae",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "6192",
+    "ean": "5903263249184",
+    "name": "Rosacin Łagodzący Krem na dzień SPF 15",
+    "offerId": "34d573e3-0b41-49bf-b33d-1e38a6895276",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    },
+    "desiredCategory": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  },
+  {
+    "externalId": "14531",
+    "ean": "5903246241907",
+    "name": "Biovax kreatyna & jedwab - Jedwab w płynie",
+    "offerId": "2751d812-281b-4c05-bf01-6638b8caf665",
+    "before": {
+      "status": "SOLDOUT",
+      "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "validationErrors": [],
+      "referenceCategory": null
+    },
+    "categoryDecision": {
+      "categoryId": "816065e5-f4ad-506f-93cf-a96a279d8abd",
+      "matchedBy": "inpost-hint-ean",
+      "hint": "816065e5-f4ad-506f-93cf-a96a279d8abd"
+    },
+    "desiredCategory": "816065e5-f4ad-506f-93cf-a96a279d8abd",
+    "action": "patched",
+    "after": {
+      "status": "SOLDOUT",
+      "categoryId": "816065e5-f4ad-506f-93cf-a96a279d8abd",
+      "validationErrors": [],
+      "referenceCategory": null
+    }
+  }
+]

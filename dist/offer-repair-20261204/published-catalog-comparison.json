@@ -1,0 +1,1032 @@
+[
+  {
+    "externalId": "16356",
+    "offerId": "321c594e-8b18-4579-a234-951b62133a2b",
+    "ean": "5903031282627",
+    "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 2x5ml",
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "0b11a3fb-d762-41b6-91d9-218394dafea5",
+        "name": "MULTILAC Baby Synbiotyk krople 2 szt.",
+        "ean": "5903031282627",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 70,
+          "height": 35,
+          "length": 100,
+          "weight": 30
+        }
+      },
+      {
+        "id": "35ab945f-e9ac-405a-8f5e-116c0f76e6b0",
+        "name": "Multilac Baby Synbiotyk 2x5 ml Krople",
+        "ean": "5903031282627",
+        "categoryId": "39091cd2-cb9c-5bd4-b2c3-3001cc1e60bc",
+        "dimension": {
+          "width": 30,
+          "height": 25,
+          "length": 65,
+          "weight": 25
+        }
+      },
+      {
+        "id": "2a4029f2-bfcd-4394-aeb3-19a5557b0172",
+        "name": "Multilac Baby Synbiotyk krople 2 szt.",
+        "ean": "5903031282627",
+        "categoryId": "39091cd2-cb9c-5bd4-b2c3-3001cc1e60bc",
+        "dimension": {
+          "width": 40,
+          "height": 80,
+          "length": 40,
+          "weight": 60
+        }
+      },
+      {
+        "id": "2beb29d8-ce90-4719-bef1-a1ca63853577",
+        "name": "Multilac Baby Synbiotyk krople 2 szt.",
+        "ean": "5903031282627",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 40,
+          "height": 80,
+          "length": 60,
+          "weight": 60
+        }
+      },
+      {
+        "id": "c819a8a5-5c1e-408b-9b38-f3551fd665ca",
+        "name": "USP ZDROWIE Multilac Baby Synbiotyk krople 10 ml",
+        "ean": "5903031282627",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 50,
+          "height": 30,
+          "length": 100,
+          "weight": 20
+        }
+      },
+      {
+        "id": "d324e140-4e30-4ac3-8dcb-36fd648ce52c",
+        "name": "USP Zdrowie Multilac Baby Synbiotyk krople 10 ml",
+        "ean": "5903031282627",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 40,
+          "height": 130,
+          "length": 70,
+          "weight": 80
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "16339",
+    "offerId": "4ae23b8c-0b98-4598-92d6-54a991f82fee",
+    "ean": "5903031280944",
+    "name": "Multilac - Synbiotyk w kapsułkach dla dorosłych - 20 kapsułek",
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "5e4aceef-eca2-485f-adaa-3245aa9b3bcd",
+        "name": "Multilac 4,5 mld CFU synbiotyk kapsułki 20 szt.",
+        "ean": "5903031280944",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 60,
+          "height": 110,
+          "length": 25,
+          "weight": 30
+        }
+      },
+      {
+        "id": "396a894d-45f1-4a38-acab-16d48703a801",
+        "name": "USP Zdrowie Multilac 9 szczepów Probiotyk 20 kapsułek",
+        "ean": "5903031280944",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 50,
+          "height": 50,
+          "length": 50,
+          "weight": 21
+        }
+      },
+      {
+        "id": "9b1e56cb-7d46-4cb0-ae5b-42aa78462c58",
+        "name": "Multilac Synbiotyk 20 kapsułek probiotycznych",
+        "ean": "5903031280944",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 60,
+          "height": 20,
+          "length": 100,
+          "weight": 30
+        }
+      },
+      {
+        "id": "ac71a756-2510-4cb0-bfc9-325744009cd6",
+        "name": "Multilac Synbiotyk Probiotyk Prebiotyk suplement diety USP Zdrowie 20 kapsułek",
+        "ean": "5903031280944",
+        "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+        "dimension": {
+          "width": 20,
+          "height": 105,
+          "length": 50,
+          "weight": 20
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "15059",
+    "offerId": "b890eda8-f6a5-4203-bdbe-7ab1bd1f5aae",
+    "ean": "3522930004486",
+    "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 35ml",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": {
+      "status": 404
+    }
+  },
+  {
+    "externalId": "5913",
+    "offerId": "95ca7472-1ac2-40e9-9810-d789cf2b50d2",
+    "ean": "5907501110090",
+    "name": "Gal Tran - 100 tabletek",
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "1f96825d-30a8-4c83-85ba-dfb2caf2bbe7",
+        "name": "Gal Tran 100 kapsułek Olej z wątroby dorsza Suplement diety",
+        "ean": "5907501110090",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 50,
+          "height": 50,
+          "length": 50,
+          "weight": 21
+        }
+      },
+      {
+        "id": "c4f350fe-d4a3-4a06-b4f7-41ab2508038f",
+        "name": "Gal Tran Olej z wątroby dorsza 100 kapsułek",
+        "ean": "5907501110090",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 50,
+          "height": 50,
+          "length": 50,
+          "weight": 20830
+        }
+      },
+      {
+        "id": "752986e6-0c42-40ca-80de-1a205c4f2f76",
+        "name": "Gal Tran Olej z wątroby dorsza 100 kapsułek",
+        "ean": "5907501110090",
+        "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+        "dimension": {
+          "width": 50,
+          "height": 80,
+          "length": 50,
+          "weight": 180
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "3411",
+    "offerId": "26d6814d-6c93-4f7b-ae39-24acdd4f758f",
+    "ean": "3337875816809",
+    "name": "Cicaplast Baume B5+ Balsam kojąco-regenerujący - 40ml",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "6cb8e5bc-8f62-429e-80e7-c36b670c0424",
+        "name": "La Roche-Posay Cicaplast Baume B5+ Balsam do twarzy Pantenol 5% 40 ml",
+        "ean": "3337875816809",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 125,
+          "length": 35,
+          "weight": 50
+        }
+      },
+      {
+        "id": "2c2b4a28-072d-41aa-9ae1-de95d35b1e0d",
+        "name": "La Roche-Posay Cicaplast Baume B5+ balsam kojący pantenol 40 ml",
+        "ean": "3337875816809",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 125,
+          "length": 35,
+          "weight": 50
+        }
+      },
+      {
+        "id": "c7442385-9c80-4318-add1-725155a4c5cc",
+        "name": "La Roche-Posay Cicaplast Baume B5+ Balsam kojący Pantenol 5% 40 ml",
+        "ean": "3337875816809",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 125,
+          "length": 35,
+          "weight": 55
+        }
+      },
+      {
+        "id": "5d15ed40-4547-4c9b-95a5-8e34ded25095",
+        "name": "La Roche-Posay Cicaplast Baume B5+ balsam do ciała i twarzy pantenol 40 ml",
+        "ean": "3337875816809",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 120,
+          "length": 35,
+          "weight": 55
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "3401",
+    "offerId": "6f188611-82d2-49e6-9ab9-99dba0c5dcb9",
+    "ean": "7640114911118",
+    "name": "Vitella Ictamo Krem gojący - 30ml",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "f857462f-dbbe-4131-9893-4bbcd7693ced",
+        "name": "Vitella Ictamo Krem do twarzy Ichtiol jasny 3% tlenek cynku 10% 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 120,
+          "length": 35,
+          "weight": 45
+        }
+      },
+      {
+        "id": "fd35b9c2-7f48-4b56-9e8f-4b36388d1af6",
+        "name": "Vitella Ictamo Krem do twarzy Ichtiol jasny 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 35,
+          "length": 120,
+          "weight": 40
+        }
+      },
+      {
+        "id": "3c03a1f6-739a-42be-b064-273ed9520670",
+        "name": "Vitella Ictamo krem do twarzy ichtiol jasny 3% 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 35,
+          "height": 120,
+          "length": 25,
+          "weight": 45
+        }
+      },
+      {
+        "id": "5c302226-01e9-44ed-a0fd-486e8217689a",
+        "name": "IC MEDICARE Vitella Ictamo krem do twarzy z ichtiolem jasnym 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 50,
+          "height": 50,
+          "length": 50,
+          "weight": 21
+        }
+      },
+      {
+        "id": "58fb062d-a7ba-411b-be46-7614fec17418",
+        "name": "IC MEDICARE Vitella Ictamo krem do twarzy Ichtioł jasny 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 50,
+          "height": 50,
+          "length": 50,
+          "weight": 21
+        }
+      },
+      {
+        "id": "8a542ab0-c7c5-4390-bc4b-17cd917706eb",
+        "name": "Vitella Ictamo krem do twarzy ichtiol jasny 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 45,
+          "height": 45,
+          "length": 45,
+          "weight": 45
+        }
+      },
+      {
+        "id": "a2fdc1e7-4863-4c07-a7cb-6f4ec17f629e",
+        "name": "Benemedo Vitella Ictamo Krem do twarzy Ichtiol jasny 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 300,
+          "height": 300,
+          "length": 1100,
+          "weight": 30000
+        }
+      },
+      {
+        "id": "89029537-8bc1-4b07-8be9-b3c4456206f0",
+        "name": "IC MEDICARE Vitella Ictamo krem do twarzy ichtiol jasny 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 30,
+          "height": 30,
+          "length": 110,
+          "weight": 30
+        }
+      },
+      {
+        "id": "1a9bb1fb-83fe-43e4-86ae-41a4223dbb19",
+        "name": "Mediket vitella Vitella Ictamo krem do twarzy Ichtiol jasny 30 g",
+        "ean": "7640114911118",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 60,
+          "height": 30,
+          "length": 50,
+          "weight": 30
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "17306",
+    "offerId": "494cc2d1-171b-4a9a-a1d0-e978c8cfe6fa",
+    "ean": "3264680046414",
+    "name": "Nuxe Men Boost - Serum energizujące Youth & Energy",
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "23b082b6-de24-451c-8849-6d22a4a274b8",
+        "name": "Nuxe Men Boost Youth & Energy serum energetyzujące oleo-ekstrakt z kory jesionu 30 ml",
+        "ean": "3264680046414",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 35,
+          "height": 110,
+          "length": 35,
+          "weight": 150
+        }
+      },
+      {
+        "id": "f707ecc5-7353-4816-8e18-9529b0e1cf7f",
+        "name": "Nuxe Men Boost Serum energizujące Youth & Energy Kwas hialuronowy 30 ml",
+        "ean": "3264680046414",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 35,
+          "height": 120,
+          "length": 35,
+          "weight": 80
+        }
+      },
+      {
+        "id": "3b87044b-c68b-4a4a-aec1-33047f10f0a9",
+        "name": "Nuxe Men Boost Youth & Energy serum energizujące kwas hialuronowy 30 ml",
+        "ean": "3264680046414",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 40,
+          "height": 120,
+          "length": 40,
+          "weight": 80
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "5286",
+    "offerId": "ee1c2dcc-58e8-4a4c-aeca-00b04833285c",
+    "ean": "5907636934103",
+    "name": "L'Biotica Kolagenowe płatki pod oczy przeciwzmarszczkowe",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "7c0a3a5f-ae26-4a92-ae30-084e4e613a57",
+        "name": "L'biotica Kolagenowe płatki pod oczy Hydrożelowe",
+        "ean": "5907636934103",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 80,
+          "height": 10,
+          "length": 120,
+          "weight": 20
+        }
+      },
+      {
+        "id": "4f582508-4a9a-4b04-a581-da95c74ce6f2",
+        "name": "LBiotica Kolagenowe płatki pod oczy Kolagen",
+        "ean": "5907636934103",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 100,
+          "height": 20,
+          "length": 150,
+          "weight": 30
+        }
+      },
+      {
+        "id": "1c789667-bc2f-4754-a479-6f049d555826",
+        "name": "L'Biotica Home Spa płatki pod oczy kolagen efekt wygładzenia 3 x 2 szt.",
+        "ean": "5907636934103",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 75,
+          "height": 20,
+          "length": 100,
+          "weight": 30
+        }
+      },
+      {
+        "id": "2f1e99bd-a339-4119-84c0-298286e1f424",
+        "name": "L`Biotica Home Spa Hydrożelowe płatki pod oczy Kolagen 6 szt.",
+        "ean": "5907636934103",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 100,
+          "height": 150,
+          "length": 20,
+          "weight": 35
+        }
+      },
+      {
+        "id": "f96f7849-d53c-4afb-9f80-255cb0b88816",
+        "name": "L'Biotica Biovax Home Spa Płatki hydrożelowe pod oczy Kolagen retinol 6 szt.",
+        "ean": "5907636934103",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 70,
+          "height": 20,
+          "length": 100,
+          "weight": 40
+        }
+      },
+      {
+        "id": "26757ac5-d9d0-4164-b5be-09f27650faa3",
+        "name": "L'biotica Płatki pod oczy kolagenowe 6 szt.",
+        "ean": "5907636934103",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 100,
+          "height": 20,
+          "length": 150,
+          "weight": 80
+        }
+      },
+      {
+        "id": "ea3fde11-574a-4b8c-bdf8-4c20f04a4220",
+        "name": "L'Biotica Home Spa kolagenowe płatki pod oczy 6 szt.",
+        "ean": "5907636934103",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 120,
+          "height": 10,
+          "length": 170,
+          "weight": 30
+        }
+      },
+      {
+        "id": "a0d2813e-8293-4fb5-8e30-8e41b1a6326e",
+        "name": "L'Biotica Kolagenowe płatki pod oczy 6 szt.",
+        "ean": "5907636934103",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 147,
+          "height": 78,
+          "length": 20,
+          "weight": 20
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "5283",
+    "offerId": "a032bf5c-c502-4559-bc4a-2f375e29ab72",
+    "ean": "5907636934783",
+    "name": "L'Biotica Hialuronowe płatki pod oczy intensywnie nawilżające",
+    "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "ebe817e2-da49-4ba5-92a9-d1037ab8f056",
+        "name": "L'biotica Płatki pod oczy hydrożelowe kwas hialuronowy",
+        "ean": "5907636934783",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 80,
+          "height": 20,
+          "length": 100,
+          "weight": 30
+        }
+      },
+      {
+        "id": "a04cb592-bb76-46de-9c9f-1ae51412668e",
+        "name": "L'Biotica Home Spa płatki pod oczy kwas hialuronowy 3 szt.",
+        "ean": "5907636934783",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 100,
+          "height": 30,
+          "length": 120,
+          "weight": 100
+        }
+      },
+      {
+        "id": "9f15028a-ced9-4b80-a4a3-e702c8f09f14",
+        "name": "LBiotica Hialuronowe Płatki pod oczy hydrożelowe intensywnie nawilżające 3 x 2 szt.",
+        "ean": "5907636934783",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 80,
+          "height": 10,
+          "length": 100,
+          "weight": 30
+        }
+      },
+      {
+        "id": "87c662bf-4b5f-45b5-8485-5e7825c77217",
+        "name": "LBiotica Hialuronowe płatki pod oczy hydrożelowe kwas hialuronowy",
+        "ean": "5907636934783",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 80,
+          "height": 25,
+          "length": 110,
+          "weight": 30
+        }
+      },
+      {
+        "id": "e6ace57a-7e93-495e-ac03-d62d0710a6d5",
+        "name": "L'biotica Hialuronowe płatki pod oczy Hydrożelowe 3 szt.",
+        "ean": "5907636934783",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 100,
+          "height": 10,
+          "length": 150,
+          "weight": 20
+        }
+      },
+      {
+        "id": "acce13de-52cb-42a1-9ba2-bc44b1c1040c",
+        "name": "L'biotica Płatki pod oczy hialuronowe 3 pary",
+        "ean": "5907636934783",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 100,
+          "height": 20,
+          "length": 150,
+          "weight": 80
+        }
+      },
+      {
+        "id": "c56bc776-bcac-4867-9acb-68036847b67e",
+        "name": "L'biotica Płatki pod oczy Hialuronowe Nawilżające 3 szt.",
+        "ean": "5907636934783",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 120,
+          "height": 5,
+          "length": 160,
+          "weight": 20
+        }
+      },
+      {
+        "id": "e2db07e0-5fae-45b8-9e38-b125f36d1088",
+        "name": "L'biotica hialuronowe płatki pod oczy hydrożelowe 3×2 szt.",
+        "ean": "5907636934783",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 120,
+          "height": 5,
+          "length": 160,
+          "weight": 20
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "5280",
+    "offerId": "80efa90e-f9b0-4218-9f73-9c5904cf79dc",
+    "ean": "5907636934110",
+    "name": "L'Biotica Płatki pod oczy redukcja cieni i obrzęków",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "d7c2af89-8c11-44b9-a156-c0a9d1f71802",
+        "name": "L'Biotica Biovax Home Spa Płatki pod oczy Kolagenowe",
+        "ean": "5907636934110",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 80,
+          "height": 212,
+          "length": 148,
+          "weight": 20
+        }
+      },
+      {
+        "id": "53388f7a-f1ce-4b9c-9fc7-b8d73be4e72d",
+        "name": "L'Biotica Home Spa Płatki kolagenowe pod oczy Cienie i obrzęki",
+        "ean": "5907636934110",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 90,
+          "height": 20,
+          "length": 120,
+          "weight": 35
+        }
+      },
+      {
+        "id": "bb72f30a-42c6-4c41-9fcc-59c154283684",
+        "name": "L'Biotica Home Spa Płatki pod oczy kolagenowe",
+        "ean": "5907636934110",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 100,
+          "height": 25,
+          "length": 150,
+          "weight": 80
+        }
+      },
+      {
+        "id": "14a851ab-75ad-4c60-989d-94a7ff1d2d80",
+        "name": "L'biotica Kolagenowe hydrożelowe płatki pod oczy Redukcja cieni",
+        "ean": "5907636934110",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 80,
+          "height": 20,
+          "length": 120,
+          "weight": 80
+        }
+      },
+      {
+        "id": "b52f9b8a-acd2-4b43-8479-c4e8ebfd4200",
+        "name": "L'biotica Płatki pod oczy kolagenowe redukcja cieni",
+        "ean": "5907636934110",
+        "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+        "dimension": {
+          "width": 100,
+          "height": 20,
+          "length": 150,
+          "weight": 100
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "5222",
+    "offerId": "36a6fe63-deb6-4eeb-95d5-1f91564c8d81",
+    "ean": "5900116095554",
+    "name": "L'Biotica Lifting Strefy Y Maska do twarzy łagodząco-ujędrniająca",
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "bae97bd2-90e7-4987-b2d4-f765aad474af",
+        "name": "L'biotica Lifting Strefy Y Maska do twarzy Kolagen Centella asiatica",
+        "ean": "5900116095554",
+        "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+        "dimension": {
+          "width": 100,
+          "height": 5,
+          "length": 150,
+          "weight": 30
+        }
+      },
+      {
+        "id": "60bc4412-2ae0-4ce1-a617-8a224532a813",
+        "name": "L'biotica Lifting Strefy Y maska na tkaninie dla skóry dojrzałej kolagen Centella asiatica 25 ml",
+        "ean": "5900116095554",
+        "categoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+        "dimension": {
+          "width": 100,
+          "height": 5,
+          "length": 150,
+          "weight": 30
+        }
+      },
+      {
+        "id": "5aa9c320-6a47-4060-b821-7c733f80705b",
+        "name": "L'biotica Lifting Strefy Y ujędrniająca maska na tkaninie dla cery dojrzałej",
+        "ean": "5900116095554",
+        "categoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+        "dimension": {
+          "width": 100,
+          "height": 5,
+          "length": 150,
+          "weight": 30
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "4524",
+    "offerId": "ff3e32b3-84a0-4f2e-8444-f6c770ab2766",
+    "ean": "3337875774123",
+    "name": "Neovadiol Peri-Menopause Ujędrniający krem na dzień przywracający gęstość skóra normalna i mieszana",
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "b7a5f3c9-1f6e-45e0-9261-e8ff17e0520a",
+        "name": "Vichy Neovadiol Przed Menopauzą krem na dzień ujędrniający 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 65,
+          "height": 55,
+          "length": 65,
+          "weight": 85
+        }
+      },
+      {
+        "id": "34398c3b-7f39-4505-a555-9bc43523883b",
+        "name": "Vichy Neovadiol krem do twarzy ujędrniający 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 65,
+          "height": 55,
+          "length": 65,
+          "weight": 100
+        }
+      },
+      {
+        "id": "2f129021-37ac-4936-95e1-0ea6fb432402",
+        "name": "Vichy Neovadiol Krem na dzień Ujędrniający do skóry normalnej i mieszanej 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 55,
+          "height": 55,
+          "length": 55,
+          "weight": 75
+        }
+      },
+      {
+        "id": "d8ae94e7-f1da-4772-bf84-e7bddab24b07",
+        "name": "Vichy Neovadiol krem na dzień ujędrniający skóra normalna i mieszana 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 55,
+          "height": 60,
+          "length": 55,
+          "weight": 90
+        }
+      },
+      {
+        "id": "2f7f1e1a-009c-4598-82e8-4ece1ed0f75c",
+        "name": "Vichy Neovadiol Peri-Menopause krem na dzień skóra normalna i mieszana 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 65,
+          "height": 55,
+          "length": 65,
+          "weight": 95
+        }
+      },
+      {
+        "id": "0e4a4b69-8c48-4bf7-bc37-75f96d12edb2",
+        "name": "Vichy Neovadiol Kompleks Uzupełniający krem na dzień Kwas hialuronowy 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 65,
+          "height": 55,
+          "length": 65,
+          "weight": 80
+        }
+      },
+      {
+        "id": "4ff0343c-4f92-4d94-8d1f-d730dcf4ebfb",
+        "name": "Vichy Neovadiol Peri-Menopause Ujędrniający krem na dzień",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 75,
+          "height": 60,
+          "length": 75,
+          "weight": 200
+        }
+      },
+      {
+        "id": "89b05a96-128d-4328-adad-5294c7572e17",
+        "name": "Vichy Neovadiol Peri krem do twarzy na dzień Skóra dojrzała 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 60,
+          "height": 55,
+          "length": 60,
+          "weight": 70
+        }
+      },
+      {
+        "id": "2f223c03-8614-4d14-afef-9dd0771ab6e6",
+        "name": "Neovadiol Peri-Menopause Krem na dzień Kwas hialuronowy 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 65,
+          "height": 55,
+          "length": 65,
+          "weight": 100
+        }
+      },
+      {
+        "id": "3288b9d2-52db-4edd-aaa5-537c0ca47593",
+        "name": "Neovadiol Peri-Menopause krem na dzień skóra normalna i mieszana 50 ml",
+        "ean": "3337875774123",
+        "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+        "dimension": {
+          "width": 60,
+          "height": 55,
+          "length": 60,
+          "weight": 100
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "17089",
+    "offerId": "4a860f69-2c3b-486e-ba0b-b31c82ee85f5",
+    "ean": "3282770400861",
+    "name": "Avène Hyaluron Activ Procedure - Serum ujędrniające",
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "c64e4b2d-5e3e-453c-b7ea-cdab8fdf8e0a",
+        "name": "Avene Hyaluron Activ Procedure serum niacynamid 6% 18 ml + 2 ml",
+        "ean": "3282770400861",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 115,
+          "height": 105,
+          "length": 40,
+          "weight": 680
+        }
+      },
+      {
+        "id": "facdfe7e-cb69-487a-9bd5-e4880084860b",
+        "name": "Avène Hyaluron Activ Procedure serum ujędrniające heksapeptyd niacynamid 18 ml + 2 ml",
+        "ean": "3282770400861",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 40,
+          "height": 110,
+          "length": 40,
+          "weight": 120
+        }
+      },
+      {
+        "id": "c62ac6ca-0bd1-4e0b-ab38-d44669f85c3f",
+        "name": "Avène Hyaluron Activ Procedure Serum ujędrniające Heksapeptyd niacynamid kwas hialuronowy",
+        "ean": "3282770400861",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 115,
+          "height": 105,
+          "length": 40,
+          "weight": 680
+        }
+      },
+      {
+        "id": "d73b5c37-0eb5-4cba-a19b-79bfe31be9ae",
+        "name": "Avene Hyaluron Active Procedure serum ujędrniające heksapeptyd 18 ml + 2 ml",
+        "ean": "3282770400861",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 115,
+          "height": 105,
+          "length": 40,
+          "weight": 680
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "15519",
+    "offerId": "bc7fc3ac-aef0-4409-9558-f0f719b5b1cc",
+    "ean": "3522930004240",
+    "name": "Caudalie Resveratrol-lift - Serum liftingująco-ujedrniające",
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "317f0956-8e3c-47c0-b0d4-a1838ebd9ef7",
+        "name": "Caudalie Resveratrol-Lift serum do twarzy przeciwstarzeniowe 30 ml",
+        "ean": "3522930004240",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 40,
+          "height": 120,
+          "length": 40,
+          "weight": 80
+        }
+      },
+      {
+        "id": "296fb15d-433d-41e8-abc8-c76a61858c3d",
+        "name": "Caudalie Resveratrol-Lift serum do twarzy resweratrol kwas hialuronowy 30 ml",
+        "ean": "3522930004240",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 40,
+          "height": 120,
+          "length": 40,
+          "weight": 80
+        }
+      },
+      {
+        "id": "fd84666b-a7a2-4534-92a9-718d1d671bfe",
+        "name": "Caudalie Resveratrol-Lift serum do twarzy wegański kolagen 30 ml",
+        "ean": "3522930004240",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 40,
+          "height": 120,
+          "length": 40,
+          "weight": 80
+        }
+      },
+      {
+        "id": "53a17d3b-226d-4740-a7ab-3c583eb2e497",
+        "name": "Caudalie Resveratrol-Lift serum do twarzy Wegański kolagen typu 1 30 ml",
+        "ean": "3522930004240",
+        "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+        "dimension": {
+          "width": 40,
+          "height": 120,
+          "length": 40,
+          "weight": 80
+        }
+      }
+    ]
+  },
+  {
+    "externalId": "5793",
+    "offerId": "8fab5d69-825f-4d82-ada6-0dcb626c6985",
+    "ean": "5906071028798",
+    "name": "Bioliq Intensywne serum pod oczy",
+    "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+    "status": "PUBLISHED",
+    "offerDimension": {},
+    "catalog": [
+      {
+        "id": "df573b00-d2c2-4505-bf97-3ee1fd7182c2",
+        "name": "BIOLIQ Bioliq Pro serum pod oczy kwas hialuronowy 15 ml",
+        "ean": "5906071028798",
+        "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+        "dimension": {
+          "width": 35,
+          "height": 110,
+          "length": 35,
+          "weight": 45
+        }
+      }
+    ]
+  }
+]

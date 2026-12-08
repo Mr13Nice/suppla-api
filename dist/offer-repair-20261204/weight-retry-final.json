@@ -1,0 +1,1112 @@
+[
+  {
+    "offerId": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+    "externalId": "17256",
+    "ean": "3264680046803",
+    "weight": 650,
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:51:43.867Z"
+      }
+    },
+    "patch": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3264680046803",
+          "manufacturerProductNumber": null,
+          "ean": "3264680046803",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "17256",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:52:03.277347373Z"
+      }
+    },
+    "afterPatch": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:52:03.790Z"
+      }
+    },
+    "reopen": {
+      "commandId": "7cc9fa6e-fefe-4f02-a434-68e23f181bb2",
+      "status": "PENDING"
+    },
+    "command": {
+      "commandId": "7cc9fa6e-fefe-4f02-a434-68e23f181bb2",
+      "status": "SUCCESS"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:52:03.790Z"
+      }
+    }
+  },
+  {
+    "offerId": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+    "externalId": "1175",
+    "ean": "3264680024757",
+    "weight": 80,
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING",
+        "externalId": "1175",
+        "product": {
+          "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+          "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+          "brand": "Nuxe",
+          "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+          "attributes": [],
+          "sku": "3264680024757",
+          "ean": "3264680024757",
+          "dimension": {
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:37.425Z",
+        "updatedAt": "2026-12-04T12:51:20.205Z"
+      }
+    },
+    "patch": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING",
+        "product": {
+          "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+          "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+          "brand": "Nuxe",
+          "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3264680024757",
+          "manufacturerProductNumber": null,
+          "ean": "3264680024757",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "1175",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-06-02T14:23:37.425Z",
+        "updatedAt": "2026-12-04T12:52:05.61634295Z"
+      }
+    },
+    "afterPatch": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING",
+        "externalId": "1175",
+        "product": {
+          "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+          "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+          "brand": "Nuxe",
+          "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+          "attributes": [],
+          "sku": "3264680024757",
+          "ean": "3264680024757",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:37.425Z",
+        "updatedAt": "2026-12-04T12:52:05.854Z"
+      }
+    },
+    "reopen": {
+      "commandId": "cbbd9ea5-ffa3-4147-a4bd-571380f09139",
+      "status": "PENDING"
+    },
+    "command": {
+      "commandId": "cbbd9ea5-ffa3-4147-a4bd-571380f09139",
+      "status": "SUCCESS"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING",
+        "externalId": "1175",
+        "product": {
+          "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+          "description": "Nuxe Merveillance Lift to liftingujący krem pod oczy, który wygładza zmarszczki, powieki oraz kontur oczu zostają uniesione, co pozwala uzyskać powiększony wygląd. Wegańska receptura kosmetyku zawiera aż 97% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany dzięki nowoczesnej biotechnologii, z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności pielęgnacyjne, regeneracyjne i wzmacniające skórę. Formuła bogata w naturalne aktywne składniki wykazuje działanie przeciwstarzeniowe, wzmacnia skórę i zwiększa jej elastyczność. Krem niweluje obrzęki i oznaki zmęczenia, wygładza zmarszczki oraz poprawia kontur oka, zapewniając młodszy wygląd już od pierwszej aplikacji. Kosmetyk jest przeznaczony do stosowania dla każdego rodzaju skóry, zarówno na dzień jak i na noc. Aplikacja produktu jest niezwykle przyjemna, dzięki niepodrażniającej oczu formule oraz delikatnemu zapachowi.",
+          "brand": "Nuxe",
+          "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+          "attributes": [],
+          "sku": "3264680024757",
+          "ean": "3264680024757",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 119.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:37.425Z",
+        "updatedAt": "2026-12-04T12:52:05.854Z"
+      }
+    }
+  },
+  {
+    "offerId": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+    "externalId": "1181",
+    "ean": "3264680024771",
+    "weight": 110,
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING",
+        "externalId": "1181",
+        "product": {
+          "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+          "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+          "brand": "Nuxe",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3264680024771",
+          "ean": "3264680024771",
+          "dimension": {
+            "weight": 110
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:38.822Z",
+        "updatedAt": "2026-12-04T12:51:22.420Z"
+      }
+    },
+    "patch": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING",
+        "product": {
+          "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+          "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+          "brand": "Nuxe",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3264680024771",
+          "manufacturerProductNumber": null,
+          "ean": "3264680024771",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 110
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "1181",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-06-02T14:23:38.822Z",
+        "updatedAt": "2026-12-04T12:52:07.984376627Z"
+      }
+    },
+    "afterPatch": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING",
+        "externalId": "1181",
+        "product": {
+          "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+          "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+          "brand": "Nuxe",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3264680024771",
+          "ean": "3264680024771",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 110
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:38.822Z",
+        "updatedAt": "2026-12-04T12:52:08.639Z"
+      }
+    },
+    "reopen": {
+      "commandId": "d8c44ad4-f93f-4f76-bcde-b9c169cee1e1",
+      "status": "PENDING"
+    },
+    "command": {
+      "commandId": "d8c44ad4-f93f-4f76-bcde-b9c169cee1e1",
+      "status": "SUCCESS"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING",
+        "externalId": "1181",
+        "product": {
+          "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+          "description": "Nuxe Merveillance Lift to olejowe serum liftingujące do pielęgnacji każdego rodzaju cery. Opracowana formuła kosmetyku sprawdza się idealnie do aplikacji zarówno rano, jak i wieczorem. Wegańska receptura kosmetyku, zaprojektowana we Francji, zawiera aż 98% składników pochodzenia naturalnego, a wśród nich olej z mikroalg, pozyskiwany z mikroskopijnych zielonych alg słodkowodnych Chlorella Vulgaris. Olej ten posiada wyjątkowe zdolności regeneracyjne i wzmacniające skórę. Produkt zapewnia bardzo dobrą przeciwstarzeniową pielęgnację cery, sprawiając, że skóra staje się wyraźnie gładsza, elastyczna i bardziej jędrna. Aplikacja serum jest niezwykle przyjemna, ponieważ posiada nietłustą i nieklejącą się konsystencję oraz subtelny, kwiatowy zapach z nutą piżma.",
+          "brand": "Nuxe",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3264680024771",
+          "ean": "3264680024771",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 110
+          }
+        },
+        "stock": {
+          "quantity": 1,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 159.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-02T14:23:38.822Z",
+        "updatedAt": "2026-12-04T12:52:08.639Z"
+      }
+    }
+  },
+  {
+    "offerId": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+    "externalId": "5203",
+    "ean": "5907636934073",
+    "weight": 51,
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+        "status": "PENDING",
+        "externalId": "5203",
+        "product": {
+          "name": "L'Biotica Home Spa Maska kolagenowa",
+          "description": "Marka: L'Biotica. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 5907636934073. SKU produktu: 5907636934073. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "L'Biotica",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "5907636934073",
+          "ean": "5907636934073",
+          "dimension": {
+            "weight": 51
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:32:54.833Z",
+        "updatedAt": "2026-12-04T12:51:24.792Z"
+      }
+    },
+    "patch": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+        "status": "PENDING",
+        "product": {
+          "name": "L'Biotica Home Spa Maska kolagenowa",
+          "description": "Marka: L'Biotica. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 5907636934073. SKU produktu: 5907636934073. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "L'Biotica",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "5907636934073",
+          "manufacturerProductNumber": null,
+          "ean": "5907636934073",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 51
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "5203",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-06-08T14:32:54.833Z",
+        "updatedAt": "2026-12-04T12:52:10.421723863Z"
+      }
+    },
+    "afterPatch": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+        "status": "PENDING",
+        "externalId": "5203",
+        "product": {
+          "name": "L'Biotica Home Spa Maska kolagenowa",
+          "description": "Marka: L'Biotica. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 5907636934073. SKU produktu: 5907636934073. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "L'Biotica",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "5907636934073",
+          "ean": "5907636934073",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 51
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:32:54.833Z",
+        "updatedAt": "2026-12-04T12:52:10.803Z"
+      }
+    },
+    "reopen": {
+      "commandId": "cb154d03-c8a4-4195-a85a-5177dde1d690",
+      "status": "PENDING"
+    },
+    "command": {
+      "commandId": "cb154d03-c8a4-4195-a85a-5177dde1d690",
+      "status": "SUCCESS"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "b18c1f2f-ef67-4390-aa8f-044830c002c4",
+        "status": "PENDING",
+        "externalId": "5203",
+        "product": {
+          "name": "L'Biotica Home Spa Maska kolagenowa",
+          "description": "Marka: L'Biotica. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 5907636934073. SKU produktu: 5907636934073. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "L'Biotica",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "5907636934073",
+          "ean": "5907636934073",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 51
+          }
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 21.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-06-08T14:32:54.833Z",
+        "updatedAt": "2026-12-04T12:52:10.803Z"
+      }
+    }
+  },
+  {
+    "offerId": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+    "externalId": "4227",
+    "ean": "5904960017458",
+    "weight": 80,
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+        "status": "PENDING",
+        "externalId": "4227",
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5904960017458. SKU produktu: 5904960017458. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "sku": "5904960017458",
+          "ean": "5904960017458",
+          "dimension": {
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:11:23.220Z",
+        "updatedAt": "2026-12-04T12:51:27.096Z"
+      }
+    },
+    "patch": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+        "status": "PENDING",
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5904960017458. SKU produktu: 5904960017458. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "5904960017458",
+          "manufacturerProductNumber": null,
+          "ean": "5904960017458",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "4227",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-07-28T12:11:23.22Z",
+        "updatedAt": "2026-12-04T12:52:12.770648912Z"
+      }
+    },
+    "afterPatch": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+        "status": "PENDING",
+        "externalId": "4227",
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5904960017458. SKU produktu: 5904960017458. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "sku": "5904960017458",
+          "ean": "5904960017458",
+          "dimension": {
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:11:23.220Z",
+        "updatedAt": "2026-12-04T12:51:27.096Z"
+      }
+    },
+    "error": {
+      "detail": "Saved dimensions differ from requested fields"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "4114dc43-7fec-4c9a-83b7-c721bb73d24a",
+        "status": "PENDING",
+        "externalId": "4227",
+        "product": {
+          "name": "D-Vitum 400 j.m. dla dzieci - 90szt",
+          "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie &gt; Pozostałe produkty zdrowotne. Kod EAN: 5904960017458. SKU produktu: 5904960017458. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "D-Vitum",
+          "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+          "attributes": [],
+          "sku": "5904960017458",
+          "ean": "5904960017458",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 80
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 30.79,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:11:23.220Z",
+        "updatedAt": "2026-12-04T12:52:13.302Z"
+      }
+    },
+    "explicitReopen": {
+      "commandId": "28219113-c1f1-426e-b4af-3268a897ab5d",
+      "status": "PENDING"
+    },
+    "explicitCommand": {
+      "commandId": "28219113-c1f1-426e-b4af-3268a897ab5d",
+      "status": "SUCCESS"
+    }
+  }
+]

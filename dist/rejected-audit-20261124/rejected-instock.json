@@ -1,0 +1,4162 @@
+[
+  {
+    "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+    "externalId": "15057",
+    "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+    "ean": "3522930004349",
+    "liveStock": 6,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [],
+    "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+    "detail": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "07021f7a-3b18-4872-b170-3f751939c7ac",
+        "status": "REJECTED",
+        "externalId": "15057",
+        "product": {
+          "name": "Caudalie Vinoclean - Maseczka detoksykująca instant - 75ml",
+          "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Maseczki. Kod EAN: 3522930004349. SKU produktu: 3522930004349. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+          "attributes": [],
+          "sku": "3522930004349",
+          "ean": "3522930004349",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 75.85,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-07-28T12:15:37.404Z",
+        "updatedAt": "2026-11-23T10:28:48.188Z"
+      }
+    }
+  },
+  {
+    "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+    "externalId": "15011",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "ean": "3522930004400",
+    "liveStock": 8,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "detail": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "31f3194b-3e22-4151-808c-4b4379214cdc",
+        "status": "REJECTED",
+        "externalId": "15011",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3522930004400. SKU produktu: 3522930004400. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004400",
+          "ean": "3522930004400",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 8,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:21.296Z",
+        "updatedAt": "2026-11-23T10:28:45.676Z"
+      }
+    }
+  },
+  {
+    "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+    "externalId": "14932",
+    "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+    "ean": "3522930004356",
+    "liveStock": 6,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+    "detail": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "8c2535bf-db37-4675-bdbf-d93e263c85c3",
+        "status": "REJECTED",
+        "externalId": "14932",
+        "product": {
+          "name": "Caudalie VinoHydra - Krem intensywne nawilżenie",
+          "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3522930004356. SKU produktu: 3522930004356. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3522930004356",
+          "ean": "3522930004356",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 6,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 62.35,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:15.270Z",
+        "updatedAt": "2026-11-23T10:28:35.140Z"
+      }
+    }
+  },
+  {
+    "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+    "externalId": "14916",
+    "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+    "ean": "3522930004325",
+    "liveStock": 17,
+    "csvStock": 17,
+    "csvMatched": true,
+    "activeDuplicates": [],
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+    "detail": {
+      "metadata": {
+        "validationErrors": []
+      },
+      "offer": {
+        "id": "e8cab518-2378-4994-9932-a42d1f029c79",
+        "status": "REJECTED",
+        "externalId": "14916",
+        "product": {
+          "name": "Caudalie Vinoperfect - Serum rozjaśniające przebarwienia",
+          "description": "Marka: Caudalie. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Serum. Kod EAN: 3522930004325. SKU produktu: 3522930004325. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Caudalie",
+          "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+          "attributes": [],
+          "sku": "3522930004325",
+          "ean": "3522930004325",
+          "dimension": {}
+        },
+        "stock": {
+          "quantity": 17,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 148.59,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:30:14.276Z",
+        "updatedAt": "2026-11-23T10:28:32.637Z"
+      }
+    }
+  },
+  {
+    "id": "48f54105-5584-4c64-84c7-307392c6fe2c",
+    "externalId": "4578",
+    "name": "Dercos Szampon przeciwłupieżowy włosy suche",
+    "ean": "3337875492799",
+    "liveStock": 10,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1c0a8b61-6696-4556-868e-fb12e3edc9a3",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "5d972d8a-4fd6-41c8-92e2-3b90316f2594",
+    "externalId": "4550",
+    "name": "Dercos PSOlution Keratolityczny szampon do włosów",
+    "ean": "3337875787222",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f840d3a7-d070-478f-b7dc-618a98c1c68f",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "105a57b2-9f94-4289-84a3-48f207c4c222",
+    "externalId": "4532",
+    "name": "Dercos Anti Dandruff K Szampon przeciwłupieżowy głęboko oczyszczający",
+    "ean": "3337875736459",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4e62b2a5-de54-412e-a6c9-41d738a1519b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "d374ab9b-da17-42d5-8b7e-c660f8961170",
+    "externalId": "4524",
+    "name": "Neovadiol Peri-Menopause Ujędrniający krem na dzień przywracający gęstość skóra normalna i mieszana",
+    "ean": "3337875774123",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ff3e32b3-84a0-4f2e-8444-f6c770ab2766",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "ecd5c841-f63b-4a4f-9c73-4e721c3349d7",
+    "externalId": "4472",
+    "name": "Neovadiol Peri-Menopause Ujędrniający krem na dzień przywracający gęstość skóra sucha",
+    "ean": "3337875774161",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "74c94f84-9dd0-4967-b8bc-678aab6ed393",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "7e44005f-2a01-4236-8922-97ad583730b9",
+    "externalId": "4466",
+    "name": "Neovadiol Peri-Menopause Ujędrniający krem na noc przywracający gęstość",
+    "ean": "3337875774086",
+    "liveStock": 0,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "14c0f054-c72c-4f1d-adf5-7779c7f10457",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "035930c3-49d3-4948-830e-c04bd332238c",
+    "externalId": "4463",
+    "name": "Neovadiol Post-Menopause Odbudowujący krem na dzień przeciw wiotczeniu skóry",
+    "ean": "3337875774031",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e137c8c7-1319-47a1-966c-2d91b3ab2d31",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "061046c1-2796-4c36-9c92-cea911f6cfcc",
+    "externalId": "4133",
+    "name": "Vichy Clinical Control Antyperspirant roll-on dla kobiet 96-godzinna ochrona",
+    "ean": "3337875804431",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a09c2e96-bd34-495a-acb1-0026b5ace0e2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59"
+  },
+  {
+    "id": "ab589fe1-6962-48e8-a48d-f11d4e470196",
+    "externalId": "4123",
+    "name": "Vichy Homme Clinical Control Antyperspirant roll-on dla mężczyzn",
+    "ean": "3337875805025",
+    "liveStock": 3,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a310a78d-eb6b-4dc8-8fd9-0f68edf08b54",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59"
+  },
+  {
+    "id": "302fd651-bdc9-4dd7-a98c-0040377995e4",
+    "externalId": "3810",
+    "name": "Sebium Kerato+ Żel-krem przeciw niedoskonałościom do cery trądzikowej",
+    "ean": "3701129805367",
+    "liveStock": 6,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0265ed19-b12a-4085-8c96-7a70608eec7a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "3bb87650-1ae2-4a65-840c-bafc5ca5ec70",
+    "externalId": "2750",
+    "name": "Huile Prodigieuse Suchy olejek do pielęgnacji ciała, twarzy i włosów",
+    "ean": "3264680009761",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6a6ccbf8-2043-411d-a526-837d8c5ef185",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "ab41839a-dde4-4a8a-acb9-6126068638ed",
+    "externalId": "2739",
+    "name": "Huile Prodigieuse Or Suchy olejek ze złotymi drobinkami do ciała, twarzy i włosów",
+    "ean": "3264680009778",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f20663bb-60f8-43fd-a7af-8ce96ec4fa01",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "2f0a03ca-dbec-40a0-9be4-ea88b8f6b3ee",
+    "externalId": "2007",
+    "name": "Men Wielofunkcyjny balsam po goleniu",
+    "ean": "3264680003592",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1fd456bc-a1be-4854-82f2-a5707214b148",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c1ef2384-5293-5738-bda7-4d8be1a25612"
+  },
+  {
+    "id": "6fd9618d-4a44-4439-96d8-bd18ef350945",
+    "externalId": "1810",
+    "name": "Reve De Miel Miodowy olejek do ust",
+    "ean": "3264680027901",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b94ffedb-2346-46db-a204-611a320fce2a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+  },
+  {
+    "id": "427d09a0-43d5-49f5-9dac-f90e565050f1",
+    "externalId": "1235",
+    "name": "Sun Pielęgnacyjny żel pod prysznic po opalaniu",
+    "ean": "3264680008726",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5dd59948-678d-4989-ba84-55f30c610e7b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "94a30f61-e729-42d1-8848-81674ad50a03",
+    "externalId": "1202",
+    "name": "Nuxe Reve De Miel Cica Krem do rąk",
+    "ean": "3264680026171",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e51f1c70-8bd2-43d6-8b4e-d9ea45b02715",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6bbabeff-7c85-520e-9b5b-ea7f36974775"
+  },
+  {
+    "id": "98ff1c69-64e8-4cc3-89e4-77e045853550",
+    "externalId": "1191",
+    "name": "Nuxe Sun Lekki krem z wysoką ochroną SPF 50, skóra normalna i mieszana",
+    "ean": "3264680022166",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1adcf918-2065-4b82-85a2-63dcecbe6472",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "5bc600a1-9081-50dd-b3ee-e4697f1b74c0"
+  },
+  {
+    "id": "614ccd60-1e4a-4347-bdea-4b1a65e34746",
+    "externalId": "1181",
+    "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+    "ean": "3264680024771",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING"
+      }
+    ],
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+  },
+  {
+    "id": "72e416a0-0267-4f89-b277-e8b7c476c39c",
+    "externalId": "1175",
+    "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+    "ean": "3264680024757",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING"
+      }
+    ],
+    "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89"
+  },
+  {
+    "id": "320e79ab-c17e-4dc4-aea3-a79b2df98669",
+    "externalId": "1102",
+    "name": "Merveillance Lift Krem liftingujący na noc",
+    "ean": "3264680024818",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8cc09672-7fc3-4418-ba9f-f6f2c45a3d73",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "772fd307-de0c-4d07-9620-4c3c38a1922a",
+    "externalId": "961",
+    "name": "Merveillance Lift Krem liftingujący, do skóry suchej",
+    "ean": "3264680024795",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ee4ce788-8f9c-49ae-9590-b59568b346d4",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "8a9c904f-a883-4c8c-83cc-df9bc45b8657",
+    "externalId": "944",
+    "name": "Huile Prodigieuse Or Suchy olejek ze złotymi drobinkami do ciała, twarzy i włosów",
+    "ean": "3264680009785",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "45daeba2-9654-4211-b408-3e83da498947",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "33c82884-9e91-5c61-939c-4b81e871cb00"
+  },
+  {
+    "id": "c85d9df6-3df3-4892-a5a9-45e213ee1328",
+    "externalId": "940",
+    "name": "Huile Prodigieuse Florale Suchy olejek do ciała, twarzy i włosów",
+    "ean": "3264680015946",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "32a58f35-12ea-4cd2-b8bc-4db5bb98fc3a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "09fca4de-aade-4813-8ddf-f6db02931427",
+    "externalId": "934",
+    "name": "Merveillance Lift Krem liftingujący, do skóry mieszanej",
+    "ean": "3264680026089",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e315393d-8ee3-4300-bed3-6ad6e944c7d2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "0d5a3bfd-27d8-490d-91bd-a302ac8c9a31",
+    "externalId": "914",
+    "name": "Huile Prodigieuse Florale Olejek kwiatowy",
+    "ean": "3264680024382",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b6d1eef1-44d5-4f09-94f6-b9ea85559f28",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "9bc7b930-b10c-46e9-973d-dede3893d29b",
+    "externalId": "868",
+    "name": "Nuxe Reve de Miel Odżywczo-regenerujący balsam do ust",
+    "ean": "3264680015809",
+    "liveStock": 9,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2fca2633-480a-4246-89ab-fba54a539b21",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+  },
+  {
+    "id": "d0cb4e52-5351-4be8-a477-e3d78d9bcc7a",
+    "externalId": "824",
+    "name": "Ducray Anaphase Szampon – Uzupełnienie kuracji przeciw wypadaniu włosów",
+    "ean": "3282770075533",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0fdf97ad-2cf2-4020-9e07-afa9be1ca8fc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "4e1bd95f-8a73-4b6d-8c76-5766a70666dc",
+    "externalId": "807",
+    "name": "Kelual DS Szampon do postępowania w ciężkich stanach łupieżowych",
+    "ean": "3282770140453",
+    "liveStock": 14,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a1a94819-5b60-441f-912d-80bfbb31a6bc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "180b5961-018c-4180-8ae1-ed8dc62bb83f",
+    "externalId": "788",
+    "name": "Ducray Anaphase Szampon – Uzupełnienie kuracji przeciw wypadaniu włosów",
+    "ean": "3282770075526",
+    "liveStock": 14,
+    "csvStock": 15,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9961322f-9dc2-49dd-9835-de0b48924254",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "997f220f-0148-4fb0-8210-bedf58d799af",
+    "externalId": "782",
+    "name": "Kelual DS Krem kojący redukujący łuszczenie się naskórka",
+    "ean": "3282770392371",
+    "liveStock": 4,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "cf005555-99ef-415a-8ebd-641bf83ee134",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "897f9c04-c524-4db2-8d2a-479ddabdc8f9",
+    "externalId": "759",
+    "name": "Keracnyl PP+ Krem przeciw niedoskonałościom",
+    "ean": "3282770141320",
+    "liveStock": 10,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "24d31fe9-7412-4ab0-892f-00f566644d48",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "2a672e78-f605-4918-8cc8-555fc77baa3f",
+    "externalId": "748",
+    "name": "Kertyol P.S.O. Szampon normalizujący",
+    "ean": "3282770148466",
+    "liveStock": 3,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0f7a7577-fc0d-4792-9c7c-c8d9cf2d289e",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "6018d1cb-8938-4b72-8099-c28380ec5cf8",
+    "externalId": "730",
+    "name": "Ducray Elution Delikatny szampon przywracający równowagę skórze głowy",
+    "ean": "3282770390032",
+    "liveStock": 14,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d15eb914-14c6-42bc-b9ae-973ff60dbba8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "349fb544-9532-49d5-b33a-59c64ecb7c9a",
+    "externalId": "713",
+    "name": "Keracnyl Repair Balsam do ust",
+    "ean": "3282770038521",
+    "liveStock": 7,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b5fbb872-39f2-41e9-8dc6-1e326d9bf901",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+  },
+  {
+    "id": "aae47ae5-7e3f-4867-9a01-ecb543eb6cc2",
+    "externalId": "683",
+    "name": "Ducray Kertyol P.S.O. - Koncentrat do stosowania miejscowego",
+    "ean": "3282770148480",
+    "liveStock": 4,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8e67a98f-3962-4126-a00c-383081a6c32d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+  },
+  {
+    "id": "451a4fae-3191-4199-83ef-7c6941c35efd",
+    "externalId": "675",
+    "name": "Hydrian3 Hialuro nawilżający fizjotonik",
+    "ean": "5901643175382",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "808a3300-e255-4f0f-a89a-7da3c344c21d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df"
+  },
+  {
+    "id": "d9d49bf1-c4a7-4531-837f-d2054f06a451",
+    "externalId": "637",
+    "name": "Aderma A-Derma - Exomega Control Żel emolient do mycia 2 w 1 - przeciw drapaniu",
+    "ean": "3282770144314",
+    "liveStock": 4,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5e1d2d4c-76b6-48f3-9228-8bf6ce1d854b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+  },
+  {
+    "id": "2bf8f154-7aa1-4d6e-b2ef-60ddc9ce4109",
+    "externalId": "559",
+    "name": "Dermalibour+ CICA Krem regenerujący",
+    "ean": "3282770141962",
+    "liveStock": 31,
+    "csvStock": 17,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ff71ff94-92ae-400d-90b5-8cfcd29abf6b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+  },
+  {
+    "id": "4b338d76-5d78-41bb-9c28-09730eb72a4f",
+    "externalId": "520",
+    "name": "Baby masło intensywnie natłuszczające",
+    "ean": "5901643174033",
+    "liveStock": 5,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "15e91911-1fb6-480a-b6a2-eb02dde93009",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "628ff1d5-9834-5532-9309-f67f0a932179"
+  },
+  {
+    "id": "00ae2dc4-aacd-4ee7-bb08-ad859a599606",
+    "externalId": "517",
+    "name": "Baby ochronny krem specjalny",
+    "ean": "5901643170813",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "906d18db-f871-4688-8d95-87a1a727c690",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "628ff1d5-9834-5532-9309-f67f0a932179"
+  },
+  {
+    "id": "ffcac4c9-a1e1-4bb5-a323-7162d46861ce",
+    "externalId": "487",
+    "name": "Capilarte Sebu-Balance Szampon przywracający równowagę mikrobiomu skóry",
+    "ean": "5901643176945",
+    "liveStock": 7,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b60210a5-8b98-4c26-a2c7-f06bf332b3f5",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "cf2e1921-f40e-4bfd-94f3-7335e6996134",
+    "externalId": "477",
+    "name": "Capilarte Szampon kojący do włosów i nadwrażliwej skóry",
+    "ean": "5901643174217",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6ba0019a-c442-467b-afc4-e56d558f1d65",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "230ac907-32d5-4d6d-b60d-dec2bf6aa5ce",
+    "externalId": "470",
+    "name": "Capilarte Kuracyjny szampon stymulujący wzrost włosów",
+    "ean": "5901643174194",
+    "liveStock": 5,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e5a1e693-5507-4a44-9879-029eedb2be80",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "b9af3c42-63c2-480f-8c52-e2f23249ff71",
+    "externalId": "443",
+    "name": "Hydrain 3 Hialuro Kremowy żel do mycia",
+    "ean": "5901643170691",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "61342beb-fb5f-4bb6-8ff8-4311a5e2fbf8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "ab143637-81f9-49be-905b-7c409aa2a254",
+    "externalId": "441",
+    "name": "Normance Tonik oczyszczająco-regulujący",
+    "ean": "5901643173173",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "47dc30e2-8c54-4718-8314-7bbe71f20680",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918"
+  },
+  {
+    "id": "a0fece35-b762-455d-9c42-c984eb7dfcc3",
+    "externalId": "432",
+    "name": "Oilage Syndet do mycia twarzy",
+    "ean": "5901643174682",
+    "liveStock": 1,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b65c1785-250c-4bd8-9342-6be6664eb139",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "7fdd9116-4105-4232-9008-d9b198fa9a2f",
+    "externalId": "429",
+    "name": "Redness Calm Pianka oczyszczająca",
+    "ean": "5901643176228",
+    "liveStock": 4,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6bd3e2d9-a335-4664-b13d-69adb4f0e96c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "44d82f48-334c-4eda-8361-d44b1dad4a98",
+    "externalId": "424",
+    "name": "Linum Emollient Cicatopy Krem do rąk",
+    "ean": "5901643176471",
+    "liveStock": 22,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3bc337f0-bbe6-468a-ae8d-73c8016c11b7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6bbabeff-7c85-520e-9b5b-ea7f36974775"
+  },
+  {
+    "id": "1ee301c0-2789-4d3a-8bde-3ec07fb55685",
+    "externalId": "421",
+    "name": "Redness Calm Płyn micelarny H2O",
+    "ean": "5901643176389",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "183b5508-8c76-47b1-909b-746aac50d559",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "8d9e5664-c74c-46a3-981a-2350649800e9",
+    "externalId": "412",
+    "name": "Hydarin 3 Hialuro Krem-żel ultranawilżający",
+    "ean": "5901643172718",
+    "liveStock": 23,
+    "csvStock": 12,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3bc3481e-cce1-450c-8952-9a45e1e92a24",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "2203e0d2-ed1a-47ca-b65a-d570dfc067d7",
+    "externalId": "393",
+    "name": "Hydrain 2 Hialuro Krem nawilżający",
+    "ean": "5906739780013",
+    "liveStock": 11,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "c3f3ee2b-c0ee-4fd8-9582-558315608e02",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "dc682a0c-8940-43f9-a6d7-d65e8ab50077",
+    "externalId": "4492",
+    "name": "Litorsal Grejpfrut",
+    "ean": "5906204019921",
+    "liveStock": 8,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "07a7068c-298c-4da9-a7fa-342579538ec9",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "3da1ca22-a561-41f3-be7d-cd8e7ea763ee",
+    "externalId": "4488",
+    "name": "Litorsal Cherry",
+    "ean": "5906204021696",
+    "liveStock": 6,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5e103ee5-988d-4f1e-acd1-b7a405261b20",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334"
+  },
+  {
+    "id": "12fa2551-cb89-4c7e-b0eb-ad9569b65876",
+    "externalId": "4483",
+    "name": "Debutir Forte",
+    "ean": "5903060616158",
+    "liveStock": 14,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a94d7dc6-43f9-4746-a885-1fed852d3605",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "94856222-e5d2-5c83-9a01-4f5ad5059821"
+  },
+  {
+    "id": "edbd8896-a940-4324-bb32-85b9ac4255c2",
+    "externalId": "4479",
+    "name": "Debutir",
+    "ean": "5907698301622",
+    "liveStock": 5,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "fc4d4d56-2d91-46b8-9018-7c1abc275e83",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "56cf8092-1d6b-4b4d-8334-d8753bb1ea7f",
+    "externalId": "4472",
+    "name": "Neovadiol Peri-Menopause Ujędrniający krem na dzień przywracający gęstość skóra sucha",
+    "ean": "3337875774161",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "74c94f84-9dd0-4967-b8bc-678aab6ed393",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "837210b1-957e-4101-a3ed-40cef546a423",
+    "externalId": "4466",
+    "name": "Neovadiol Peri-Menopause Ujędrniający krem na noc przywracający gęstość",
+    "ean": "3337875774086",
+    "liveStock": 0,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "14c0f054-c72c-4f1d-adf5-7779c7f10457",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "9ad55e4b-3ced-4f3d-ad98-c8e5d64b5f66",
+    "externalId": "4463",
+    "name": "Neovadiol Post-Menopause Odbudowujący krem na dzień przeciw wiotczeniu skóry",
+    "ean": "3337875774031",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e137c8c7-1319-47a1-966c-2d91b3ab2d31",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "542bef01-bc82-4126-926d-7e2d2a816784",
+    "externalId": "4458",
+    "name": "Neovadiol Post-Menopause Odbudowujący krem na noc przeciw wiotczeniu skóry",
+    "ean": "3337875774017",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4b565214-c971-48c5-a785-e69e2a9bd011",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "33f5a5a6-cab4-4c48-beb6-baf8bc5bcd91",
+    "externalId": "4431",
+    "name": "Tributron",
+    "ean": "5902020661610",
+    "liveStock": 23,
+    "csvStock": 17,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "34df49bb-7598-4b9a-9d99-22bda2e3eb0d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+  },
+  {
+    "id": "538e2c4d-1e14-41ac-805a-362a39a02afb",
+    "externalId": "4415",
+    "name": "Sanprobi 4 Enteric",
+    "ean": "5907774335060",
+    "liveStock": 0,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2fb6a1ad-41bb-4345-b5c1-7f8b92b860bb",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+  },
+  {
+    "id": "38223989-09be-4ecb-8f3f-8da12b95cb52",
+    "externalId": "4375",
+    "name": "Sanprobi Super Formula",
+    "ean": "5907774335022",
+    "liveStock": 21,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6ab3047f-9268-454d-b325-9012a5577ffc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+  },
+  {
+    "id": "bdf9bdbf-1690-4671-99af-a98ea8b06446",
+    "externalId": "4369",
+    "name": "Sanprobi Stress",
+    "ean": "5907774335077",
+    "liveStock": 2,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f086918a-6798-41de-ac91-63b3a5a5a138",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "a27f869e-f338-4f42-b2d0-78be581c2dff",
+    "externalId": "4356",
+    "name": "Sanprobi IBS Krople",
+    "ean": "5907774335091",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b6f8c3c6-6c12-4d5e-9980-c2f2dc2ad8e2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+  },
+  {
+    "id": "efc07ed4-13e6-44a0-bfb0-1054d2f092a5",
+    "externalId": "4343",
+    "name": "Omega-Vitum 3-6-9",
+    "ean": "5904960017731",
+    "liveStock": 8,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "815e79ac-f8a2-4413-8443-6c7b711399d8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c"
+  },
+  {
+    "id": "14d1dafd-d644-44a5-9ec9-198a93190491",
+    "externalId": "4340",
+    "name": "Czarnuszka CCD",
+    "ean": "5904960016925",
+    "liveStock": 2,
+    "csvStock": 11,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "45f3952c-fe1f-4e5c-92af-fbe47b43dfa7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c344a95f-6783-5189-983a-505ec3c77bd2"
+  },
+  {
+    "id": "4c0168fb-6700-4f7a-888c-171d35f3400a",
+    "externalId": "4336",
+    "name": "OleoVitum Czarnuszka",
+    "ean": "5904960015386",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "75e53ebb-c9ac-4d45-b3d8-4acdf3b25af9",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c344a95f-6783-5189-983a-505ec3c77bd2"
+  },
+  {
+    "id": "1aa630ea-dbf7-4d87-a154-9bd579731b4b",
+    "externalId": "4322",
+    "name": "K2-Vitum Forte",
+    "ean": "5904960012071",
+    "liveStock": 7,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6ef9c0fb-eec7-4bd9-82bd-b52e3ee4a779",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "62631c10-c93a-4ea8-a488-86f7db8410dc",
+    "externalId": "4133",
+    "name": "Vichy Clinical Control Antyperspirant roll-on dla kobiet 96-godzinna ochrona",
+    "ean": "3337875804431",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a09c2e96-bd34-495a-acb1-0026b5ace0e2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59"
+  },
+  {
+    "id": "c57e7ca7-8c93-4cae-87c7-ab14bf4bab8c",
+    "externalId": "4123",
+    "name": "Vichy Homme Clinical Control Antyperspirant roll-on dla mężczyzn",
+    "ean": "3337875805025",
+    "liveStock": 3,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a310a78d-eb6b-4dc8-8fd9-0f68edf08b54",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59"
+  },
+  {
+    "id": "68e78142-b812-4603-9e81-8b9f90b3ac75",
+    "externalId": "4100",
+    "name": "Żeń-szeń Forte",
+    "ean": "5907377137429",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "280cb83c-9948-4723-8f3d-1aae4cd15b03",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "09cbde2e-fa36-410a-baae-72bae5a0367f",
+    "externalId": "4080",
+    "name": "Beta-karoten + E",
+    "ean": "5907377136903",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5bd319da-c4c5-49b8-aca2-bd12306f840e",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "17753d65-a160-4cf3-afdc-ac1a0fb577d7",
+    "externalId": "4078",
+    "name": "Silica Biotyna Max",
+    "ean": "5907377137726",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2bfabe96-2fd0-469b-ba63-c9b9e9f6c22a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "82333083-822e-4959-b4ac-f4d40e18e2cf",
+    "externalId": "4074",
+    "name": "Potas organiczny",
+    "ean": "5907377136729",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5ee4e5a0-005c-48e0-99b0-711bd647903b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "51630c36-85b0-46cb-8a63-beb79c0ce1c8",
+    "externalId": "4068",
+    "name": "Selen organiczny 200",
+    "ean": "5907377138372",
+    "liveStock": 8,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3932faa8-6a3a-4a52-8398-0e46c8d6367c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "9257e6a9-7503-4824-a988-72a81e2bb727",
+    "externalId": "4066",
+    "name": "Selen organiczny 100",
+    "ean": "5903031280906",
+    "liveStock": 8,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "699d1422-bcbe-4184-ab0b-590bf5469a89",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "e40b694d-6640-4e42-b849-291945ead2fb",
+    "externalId": "4064",
+    "name": "Selen organiczny + E",
+    "ean": "5907377136958",
+    "liveStock": 8,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "82df8b0b-b53e-4fef-b6bd-58daf2e9c490",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "4554d244-b326-4c6d-9e1e-db5665594c1c",
+    "externalId": "4062",
+    "name": "Czosnek Max Bezzapachowy",
+    "ean": "5903031280265",
+    "liveStock": 6,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3b040deb-823c-44e3-b7a2-4bb7b8a221c1",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "49496570-e367-5cf8-b10d-31a786263c0c"
+  },
+  {
+    "id": "99b2b718-514a-443f-a90f-2e7cd9e182ed",
+    "externalId": "4015",
+    "name": "Witamina D3 4000",
+    "ean": "5907377136873",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "455e1861-cc39-4f1a-9b69-4d881f54e602",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "2debd0a1-5319-4c87-8137-3b2b4e535543",
+    "externalId": "4003",
+    "name": "Witamina C Kids",
+    "ean": "5903031283945",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "04f3b349-2cf9-4a90-ac44-b937fa77f071",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "39091cd2-cb9c-5bd4-b2c3-3001cc1e60bc"
+  },
+  {
+    "id": "3e36271b-8d83-4006-b5bc-0cb5c81f525a",
+    "externalId": "3994",
+    "name": "Witamina B Complex Forte",
+    "ean": "5907377136743",
+    "liveStock": 5,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "57eb1a4d-66b4-4984-9aa6-1507da370260",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "bcc2e8af-a927-403a-9b45-cc292d541656",
+    "externalId": "3987",
+    "name": "Witamina B12 Forte",
+    "ean": "5907377136897",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2b3517f2-e796-4599-96f3-b1646bd0beb4",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334"
+  },
+  {
+    "id": "351fbdc7-0525-4e42-9d6b-7870c7f40970",
+    "externalId": "3985",
+    "name": "Metylo-B12 500",
+    "ean": "5907377138365",
+    "liveStock": 12,
+    "csvStock": 15,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d09f6330-ee26-469f-acdc-d5852ad9eca9",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "d35f25d8-af56-45aa-8776-97dc4d8c5a22",
+    "externalId": "3983",
+    "name": "Folian Forte",
+    "ean": "5903031281606",
+    "liveStock": 9,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6f4d5c6e-51e9-40c3-a463-42f5fdd5f295",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "854749ea-9ce3-5d73-8826-5f37967fc334"
+  },
+  {
+    "id": "11a1b553-9e6b-406e-8b9f-04db99c297eb",
+    "externalId": "3981",
+    "name": "Folian",
+    "ean": "5903031280852",
+    "liveStock": 6,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e7099073-6ee3-4eea-abb8-a18da8d6a6de",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "00da754b-a3cf-435c-a605-2bf6aabf7ed3",
+    "externalId": "3976",
+    "name": "Chrom organiczny+B3",
+    "ean": "5907377136941",
+    "liveStock": 3,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "cd110555-7db4-47e6-af9f-24cfd36171b2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "314fccf0-c329-4919-9b65-64d5e4d44f2d",
+    "externalId": "3964",
+    "name": "Omega-3",
+    "ean": "5907377136712",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "35e7d9e1-1631-42b3-80c2-224c8ac7b9f7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+  },
+  {
+    "id": "984c2b94-4ea8-4035-b07b-61ebe188d5c0",
+    "externalId": "3900",
+    "name": "Anthelios Niewidoczny spray SPF 50+",
+    "ean": "3337875696838",
+    "liveStock": 6,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "fae96abb-fcef-429a-bb6d-649807842f11",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "a7e8f568-42ca-5fa6-b29c-cc86a957dcf1"
+  },
+  {
+    "id": "f13c3752-c9e0-4df1-b097-a6eafe7129a2",
+    "externalId": "3894",
+    "name": "La Roche-Posay Anthelios Niewidoczna mgiełka SPF 50",
+    "ean": "3337875549530",
+    "liveStock": 6,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b33ae6c3-28f7-455a-b4cd-fd5ded4f1aa7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "1f87a496-048e-41d7-a57e-55f2a6f6b093",
+    "externalId": "3877",
+    "name": "La Roche-Posay Anthelios Mleczko nawilżające SPF 50+",
+    "ean": "3337875761123",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "fbdfe61f-f583-4013-ace9-259f141a6ad0",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "ffdbd89a-5323-4099-8889-607067a2131b",
+    "externalId": "3862",
+    "name": "La Roche-Posay Anthelios Uvmune 400 Oil Control Żel-krem SPF 50+",
+    "ean": "3337875546430",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9173a567-ecb1-4ab6-a096-e9b12457e1da",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "43c5b7ca-85b7-4e2a-8fe9-d1ba437b1e8c",
+    "externalId": "3838",
+    "name": "Toleriane Sensitive Krem nawilżający",
+    "ean": "3337875578486",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3a859e5a-0980-4cd6-bbc9-2c7ca336f9ec",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6ec86709-bd13-5454-8345-3ac543ebf480"
+  },
+  {
+    "id": "a84164a3-2754-46a7-b635-3067c5370562",
+    "externalId": "3827",
+    "name": "Toleriane Rosaliac AR Krem ochronny SPF 30",
+    "ean": "3337875806961",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5001f6de-705e-4e5d-bfeb-73dd38096852",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "ec64d2af-3e52-44e9-82fa-8724fe658762",
+    "externalId": "3822",
+    "name": "Toleriane Rosaliac AR Concentre Krem korygujący przeciw zaczerwienieniom",
+    "ean": "3337875807043",
+    "liveStock": 12,
+    "csvStock": 10,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ead40695-39c4-42a4-b8dd-2056f12a1ed6",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "c32bef4c-192a-44e2-8c80-c6fe3419b641",
+    "externalId": "3810",
+    "name": "Sebium Kerato+ Żel-krem przeciw niedoskonałościom do cery trądzikowej",
+    "ean": "3701129805367",
+    "liveStock": 6,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0265ed19-b12a-4085-8c96-7a70608eec7a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "591d2daf-7aca-4758-b8a8-52cd87e3b432",
+    "externalId": "3761",
+    "name": "Toleriane Dermallergo Krem regenerująco-nawilżający",
+    "ean": "3337875757614",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ae67bc9a-87cc-47d3-963e-38b3a4d12df2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "93808ec1-e81a-413b-8f08-f5bc1fe5c8d0",
+    "externalId": "3730",
+    "name": "La roche posay Lipikar Xerand Krem do rąk",
+    "ean": "3337872412684",
+    "liveStock": 6,
+    "csvStock": 16,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "dd66f084-e38c-42ee-9e08-b1716024d48c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd"
+  },
+  {
+    "id": "cc65a9b1-8aa5-4235-9d70-97293a660bbb",
+    "externalId": "3495",
+    "name": "Effaclar Duo+ Krem zwalczający niedoskonałości SPF 30",
+    "ean": "3337875549493",
+    "liveStock": 2,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8e70d413-c0ce-4871-b706-5582a3b29982",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "a7e8f568-42ca-5fa6-b29c-cc86a957dcf1"
+  },
+  {
+    "id": "796c9234-5b90-4557-b3dd-17bd359a0b53",
+    "externalId": "3453",
+    "name": "La Roche-Posay Effaclar Tonik mikrozłuszczający",
+    "ean": "3433422408159",
+    "liveStock": 3,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4914f035-8bac-4e3d-aa83-80d9f0e38e3c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "bef9580e-3c9c-41c2-9dc6-0f19182bdc7f",
+    "externalId": "3428",
+    "name": "Cicaplast Krem regenerujący do rąk",
+    "ean": "3337872414145",
+    "liveStock": 2,
+    "csvStock": 11,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6ee105c6-c5df-4439-90d8-8e68c30c0e36",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6bbabeff-7c85-520e-9b5b-ea7f36974775"
+  },
+  {
+    "id": "037c7812-a9cc-49e9-86b1-eb7d6edf2937",
+    "externalId": "3405",
+    "name": "Vitella Zn Krem witaminowy",
+    "ean": "7640114911095",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "bd4cb5e6-ed40-4e65-89d6-3e88fd37a395",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "3cef0570-8f2b-4453-9049-10f9b053a81d",
+    "externalId": "3398",
+    "name": "Vitella Ictamo Forte Krem łagodzący",
+    "ean": "7640114911538",
+    "liveStock": 13,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2236b929-5d5b-4ed2-8eb5-61062b9c6bf6",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "83353133-107b-4360-9a81-334df28cd880",
+    "externalId": "3382",
+    "name": "Mediket Ictamo Szampon dla podrażnionej i tłustej skóry głowy",
+    "ean": "7640114911446",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e15d9c91-b0ef-4e72-92f5-d170ac411c33",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+  },
+  {
+    "id": "899a0b6f-c80e-49bb-9103-3e6bfc1ae142",
+    "externalId": "3376",
+    "name": "Anthelios Uvmune400 Krem nawilżający SPF 50+",
+    "ean": "3337875797719",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "24d16328-3d1b-4bc8-93d3-cb43f475c905",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "5c791fc9-73ff-4f02-843b-a6889da5e523",
+    "externalId": "3370",
+    "name": "CeraVe Żel przeciw niedoskonałościom",
+    "ean": "3337875782357",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e92e0d00-69b3-4bbf-a8e0-3fbc660a345c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "60e7ca0f-ace4-5f6e-be7a-f00000833d6b"
+  },
+  {
+    "id": "8549702b-020d-4230-aa39-66ff73336d52",
+    "externalId": "3357",
+    "name": "CeraVe Żel myjący przeciw niedoskonałościom",
+    "ean": "3337875784054",
+    "liveStock": 12,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "886e2dd4-dd5e-465d-8886-e009acd09030",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "0791c74f-05c4-416c-9b49-b17735710736",
+    "externalId": "3342",
+    "name": "CeraVe Krem nawilżający do twarzy SPF 50",
+    "ean": "3337875814652",
+    "liveStock": 5,
+    "csvStock": 9,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d8e150d2-040a-4210-8658-ade7bf07c9eb",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "acffbfb1-b7b3-46fe-aca9-eb41ac38c642",
+    "externalId": "3335",
+    "name": "CeraVe Krem nawilżający do twarzy SPF 25",
+    "ean": "3337875840620",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "78ec5869-a263-4f92-b94e-96b0f2e727f9",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "7b7d96d9-0836-46dd-8656-077172744f29",
+    "externalId": "3308",
+    "name": "CeraVe SA Regenerujący krem do stóp",
+    "ean": "3337875597296",
+    "liveStock": 4,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "404518ab-e86d-4c05-831c-be754d7bef17",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "a7c0df0a-e36b-5268-9130-8664f702ed4a"
+  },
+  {
+    "id": "d42fcda6-5335-4e00-91f5-47aa6b71ad5e",
+    "externalId": "3235",
+    "name": "Seboradin Men Forte - Ampułki przeciw wypadaniu włosów",
+    "ean": "5907718948622",
+    "liveStock": 7,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "424df6c0-469c-4e2f-a322-4c4bcf83ceb5",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2cc600df-24c6-5e5a-a35f-10fa2528b776"
+  },
+  {
+    "id": "256833e1-64b9-48b0-9146-0d5a3af29663",
+    "externalId": "3233",
+    "name": "Seboradin Men Forte - Serum przeciw wypadaniu włosów",
+    "ean": "5902751586800",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "964f407a-baa1-4a74-8146-25acb2b27ab9",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2cc600df-24c6-5e5a-a35f-10fa2528b776"
+  },
+  {
+    "id": "9382383d-576f-4d64-951d-671e248b73ed",
+    "externalId": "3035",
+    "name": "Wax Henna Daily Odżywka keratynowa do włosów suchych i zniszczonych",
+    "ean": "5906948846876",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5b218abd-4f41-41e7-bc5f-c9531fff2f01",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "26b93d9e-7926-5018-ba32-1ccfbe717288"
+  },
+  {
+    "id": "c698cb18-cf9d-4c2d-8558-c3cef32ba6f8",
+    "externalId": "3192",
+    "name": "Seboradin Oily Hair - Lotion",
+    "ean": "5907718948981",
+    "liveStock": 7,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "31db4b28-1800-46d0-9625-41aa1467b128",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2cc600df-24c6-5e5a-a35f-10fa2528b776"
+  },
+  {
+    "id": "29ceedd1-99b9-42fc-a474-275e91aa5843",
+    "externalId": "3190",
+    "name": "Seboradin FitoCell - Maska do włosów z roślinnymi komórkami macierzystymi",
+    "ean": "5907718948677",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "dfab5f35-84e5-4f43-ad44-155183a51a54",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9"
+  },
+  {
+    "id": "84940ad0-5b91-46cc-80cd-9b7807f54a07",
+    "externalId": "3188",
+    "name": "Seboradin Forte Maska - przeciw wypadaniu włosów",
+    "ean": "5907718948844",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4542cbbb-7fb2-42d3-9cd0-ef2ce22ba470",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "fba41277-4198-5b45-aca6-cbc3c0f153b9"
+  },
+  {
+    "id": "e55442ed-b0a4-4fc1-a7d9-e3381531bac1",
+    "externalId": "2986",
+    "name": "Wax Daily Szampon do włosów cienkich i bez objętości",
+    "ean": "5901986060192",
+    "liveStock": 4,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a1024f3d-72f3-4d64-b247-0da6590d1903",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "a4419bc8-a8b6-48c6-8b2e-088293ed17cb",
+    "externalId": "3138",
+    "name": "Sensibio Defensive Rich Kojący krem do twarzy skóra wrażliwa",
+    "ean": "3701129804469",
+    "liveStock": 7,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d62aa1c2-6b6e-4b5c-abe1-43009d854de0",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "e6c3adf7-2ba1-4201-837c-d0454b38e84e",
+    "externalId": "2894",
+    "name": "Wax Med Esencja pielęgnacyjna",
+    "ean": "5901986060987",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4ba05466-a5d9-48a5-aa2e-f3c8a7796438",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1b538d2a-b507-59c6-b218-4e3c4628f7c2"
+  },
+  {
+    "id": "3c041674-7ad0-4a5a-8ae7-0e04ca4931dd",
+    "externalId": "3113",
+    "name": "Seboradin Sensitive - Szampon do atopowej skóry głowy",
+    "ean": "5904730878463",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "34c8f376-6bef-48f5-ac61-4b93c6a82aa8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "70f29adf-eb1b-404f-b5ac-e57ce85d4739",
+    "externalId": "3097",
+    "name": "Seboradin Anti-Dandruff - Szampon przeciwłupieżowy",
+    "ean": "5904730878005",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "62a25386-7d6f-4290-8ecf-76618428fee1",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "9ebf9081-a4d6-4cec-a30f-6e81d8560b19",
+    "externalId": "3015",
+    "name": "Wax Olamin Szampon przeciwłupieżowy",
+    "ean": "5901986060048",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ef8f8315-0575-42f2-a246-f3ab2cde5cd0",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "c9e311a8-291a-4dec-b536-2a67b77b17c0",
+    "externalId": "3012",
+    "name": "Wax Daily Szampon do włosów przetłuszczających się",
+    "ean": "5901986060208",
+    "liveStock": 1,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3e007013-e0a5-4092-9083-40805e1d1694",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "7c578b2c-64d5-4fcb-974a-1c9de737dd37",
+    "externalId": "2999",
+    "name": "Wax Daily Odżywka kolagenowa do włosów zniszczonych",
+    "ean": "5906948846975",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "494b84f7-967c-4977-8289-7fd90559d908",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931"
+  },
+  {
+    "id": "55999316-cf8d-4372-a705-ad8c3ba63c4a",
+    "externalId": "2967",
+    "name": "Wax Daily Szampon do włosów ciemnych",
+    "ean": "5906948846821",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d02be91b-1ebd-4a4e-9510-87f92f11d4bb",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "f3a0c8c6-1a83-46e3-960a-7482bac0ec4d",
+    "externalId": "2942",
+    "name": "Wax Daily Szampon do włosów jasnych",
+    "ean": "5906948846838",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "34774c3e-c60f-44e2-a59e-ba9bb319370f",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "221b015e-905a-4b72-be72-6fe600aa7ed6",
+    "externalId": "2927",
+    "name": "Wax Tricho Szampon wzmacniający przeciw wypadaniu włosów",
+    "ean": "5901986060420",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b989d3bb-ac1f-4582-af5f-83062cffc2d4",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "aad3dfde-ec67-4a0d-b877-1076e011ff95",
+    "externalId": "2921",
+    "name": "Wax Med Szampon hipoalergiczny",
+    "ean": "5901986061311",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5a91b470-b32b-4654-9f43-1d2110b81e7d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "7cc103cb-7f92-4b11-b877-516da2f901b6",
+    "externalId": "2811",
+    "name": "Classic Em Emulsja micelarna do mycia",
+    "ean": "3499320013833",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "137133a9-bad9-4beb-8158-31613239dc1d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "cc42d392-5e1a-4896-beb8-41bf8989134f",
+    "externalId": "2804",
+    "name": "Classic Krem nawilżający do twarzy na noc",
+    "ean": "3499320008006",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ca5c2d55-e7bc-4313-985c-b80f418e7ff3",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "526f3194-d1a2-4aaa-8534-c67e758148d6",
+    "externalId": "2791",
+    "name": "Classic Ps Lipoaktywny krem nawilżający",
+    "ean": "3499320013864",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2931cf59-dde7-4d6b-8977-275c9f8f5487",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "5d29b70b-6cd7-43b1-b0a9-b9411587610b",
+    "externalId": "2774",
+    "name": "Classic Md Dermoprotektor Balsam",
+    "ean": "3499320013826",
+    "liveStock": 2,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1cd8997c-1d78-43f5-ae50-f5dd1900a461",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "f587e268-426f-48db-8509-625004bc89e2",
+    "externalId": "2750",
+    "name": "Huile Prodigieuse Suchy olejek do pielęgnacji ciała, twarzy i włosów",
+    "ean": "3264680009761",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6a6ccbf8-2043-411d-a526-837d8c5ef185",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "c04f5c4e-f581-4fd1-b9f9-aa442af355f3",
+    "externalId": "2739",
+    "name": "Huile Prodigieuse Or Suchy olejek ze złotymi drobinkami do ciała, twarzy i włosów",
+    "ean": "3264680009778",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f20663bb-60f8-43fd-a7af-8ce96ec4fa01",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "a9cd42d5-d28d-4be3-8b0f-b6b5d0cb48ec",
+    "externalId": "2431",
+    "name": "E Emotopic Preparat na ciemieniuchę MED+",
+    "ean": "5900717690752",
+    "liveStock": 5,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "7dd18955-61e2-4886-8113-2ae14f8cb7ac",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "628ff1d5-9834-5532-9309-f67f0a932179"
+  },
+  {
+    "id": "426f5242-e10a-4d50-98fb-3634105f145d",
+    "externalId": "2424",
+    "name": "E Emotopic Przeciwświądowy preparat kojący",
+    "ean": "5900717692114",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9c12c386-9a99-4910-a0dd-f1bfb74a7975",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "48b8170f-f6af-587f-8157-b73a25ffb09e"
+  },
+  {
+    "id": "6a7caaf2-e9d8-499d-b264-847f92cc8b3f",
+    "externalId": "2410",
+    "name": "E Emotopic Preparat 3w1 intensywnie natłuszczający MED+",
+    "ean": "5900717691612",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0b0ecbe4-10f7-44ab-9006-329b1454b688",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2253681c-571d-504c-9030-7463006b38b4"
+  },
+  {
+    "id": "d3a22fbc-3aa0-460d-80df-ea31d52f64d0",
+    "externalId": "2407",
+    "name": "E Emotopic Krem natłuszczający MED+",
+    "ean": "5900717691216",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2dab6b21-00da-47a3-a835-f7ae481bddbc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+  },
+  {
+    "id": "a0b34cb7-addf-469c-bd37-a1d8e34e1881",
+    "externalId": "2405",
+    "name": "E Emotopic Krem barierowy MED+",
+    "ean": "5900717691315",
+    "liveStock": 6,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1343c76d-0932-4874-acfd-1877a1ef80ce",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2253681c-571d-504c-9030-7463006b38b4"
+  },
+  {
+    "id": "c8aa0e51-aea1-4260-8bff-08e1e729fe33",
+    "externalId": "2402",
+    "name": "E Emotopic Krem emolientowy kojąco-zmiękczający MED+",
+    "ean": "5900717691513",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f24dbe37-fdaa-44a5-926c-666283298400",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2253681c-571d-504c-9030-7463006b38b4"
+  },
+  {
+    "id": "94d16004-ca47-4f7f-8732-cd1cb38f24af",
+    "externalId": "2363",
+    "name": "E Emotopic 3-Zadaniowa Pianka myjąca MED+",
+    "ean": "5900717691711",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a2495a2c-d454-411c-98bf-08aff92586a2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "49d3ef42-15d2-411f-889b-cff7a426ae61",
+    "externalId": "2331",
+    "name": "S Baby Emulsja ochronna SPF 50+ z aplikacją 360°",
+    "ean": "5900717149120",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "22436cce-2f6f-4212-83e3-90f77ab8d3ff",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1d4767dd-f4b8-5688-b6c8-8e583ae04c6f"
+  },
+  {
+    "id": "440769a3-089b-4ba7-88a9-88deec512f61",
+    "externalId": "2323",
+    "name": "S Baby Dermo-ochronny krem SPF 50+",
+    "ean": "5900717149618",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "202e790c-63be-476d-9e45-725d2713033d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1d4767dd-f4b8-5688-b6c8-8e583ae04c6f"
+  },
+  {
+    "id": "a0a63c9b-3f6a-400a-86b0-5581204eb8cd",
+    "externalId": "2303",
+    "name": "Very Rose Balsam do ust różany",
+    "ean": "3264680027178",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0e60b48b-bc74-42ba-b59d-efb464a42b1c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+  },
+  {
+    "id": "09046cf4-f293-4116-a4f7-52896284c2a5",
+    "externalId": "2290",
+    "name": "S Sun-Body-Protect Balsam ochronny SPF 50+",
+    "ean": "5900717149519",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f65fabe2-7841-448a-bc75-d68935ba5920",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "6eb86905-d63b-4a30-9e99-7cb5ccb7b993",
+    "externalId": "2283",
+    "name": "S Sun-Body-Protect Emulsja ochronno-nawilżająca SPF 30",
+    "ean": "5900717149212",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "c4c734db-4069-4d32-a351-91f6750dcd8f",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "497753a7-4065-4890-b7ba-5e8c94aafcb2",
+    "externalId": "2273",
+    "name": "S Sun-Protect Olejek Ochronny SPF 50+",
+    "ean": "5900717149007",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4481c090-ab91-4306-879f-9f3916d2bc3c",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "bdccb53b-9f91-4b02-9a1c-40fab57cd56b",
+    "externalId": "2266",
+    "name": "S After-Sun-Sensitive Balsam kojąco-regenerujący po opalaniu",
+    "ean": "5900717149144",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4713ee6e-4ca5-4eef-9500-cbdb828df9af",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "1822e293-f0a8-4516-bdbf-c30825d2df82",
+    "externalId": "2254",
+    "name": "V Viti-Melo-Night Krem dla skóry z problemem bielactwa na noc",
+    "ean": "5900717167117",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1a3f3e1c-76e5-4da8-bc60-0ed367218caa",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "ba6f0cd8-ab40-49cc-a103-900258c882a4",
+    "externalId": "2237",
+    "name": "H H-Stimutone Szampon o podwójnym działaniu spowalniający proces siwienia i stymulujący wzrost włosów",
+    "ean": "5900717158818",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4a29982c-13ce-494f-9ee7-c28206d08324",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "c7d44fdc-1158-48c1-8c81-722a5b97d2e9",
+    "externalId": "2201",
+    "name": "H H-Stimupurin Specjalistyczny szampon stymulujący wzrost włosów",
+    "ean": "5900717158214",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9cf5a1d6-95dc-4d3b-b79b-914a35f87894",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "d6e82da2-0dbc-41a7-952c-decaee8a952d",
+    "externalId": "2195",
+    "name": "H H-Keratineum Skoncentrowany szampon wzmacniający łodygę włosa",
+    "ean": "5900717157217",
+    "liveStock": 5,
+    "csvStock": 9,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8a0d0d8a-dc78-49cc-85f9-88b9fb2f4388",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "53ca8edb-234f-42e5-867f-0b9e7e299405",
+    "externalId": "2178",
+    "name": "H H-Sensitonin Micelarny szampon kojąco-nawilżający",
+    "ean": "5900717157118",
+    "liveStock": 3,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "43eb9c7e-523f-4ccb-a03c-32b400d20bf5",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "7b1d10cb-48d8-4d23-a279-a448302cf678",
+    "externalId": "2166",
+    "name": "H H-Purin-Special Specjalistyczny szampon przeciwłupieżowy",
+    "ean": "5900717159112",
+    "liveStock": 4,
+    "csvStock": 12,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ce17038c-a111-46f2-b22d-b287cd304b56",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "25ab7547-3833-4429-aff0-44af1282185b",
+    "externalId": "2146",
+    "name": "P Psoritar-Intensive Wielofunkcyjny krem na łuszczycę",
+    "ean": "5900717146419",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "79f2ed91-f252-4ef1-a2ed-617e67e15fd5",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2253681c-571d-504c-9030-7463006b38b4"
+  },
+  {
+    "id": "78f4cb6f-7dc2-4793-83af-084fb394ef08",
+    "externalId": "2139",
+    "name": "P Ichtilix-Forte Płyn keratolityczny zmniejszający łuszczyce",
+    "ean": "5900717146310",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "903922ae-101e-4b83-b3b1-f4a36f3fd5a7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918"
+  },
+  {
+    "id": "84e0c6e8-5ca5-4f55-a626-95102c644915",
+    "externalId": "2117",
+    "name": "R Calm-Rosalgin Krem redukujący zaczerwienienia na noc",
+    "ean": "5900717144811",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "3f19068a-26be-4d34-9478-9aa3ca36a851",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "a7dcae18-4849-4caf-98d2-4ac0b2f74eaf",
+    "externalId": "2107",
+    "name": "R Lipo-Rosalgin Multikojący krem na dzień",
+    "ean": "5900717144415",
+    "liveStock": 0,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "810a5a54-faa3-4e50-8e3b-83e675abe698",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "c19ea11b-9e7d-4708-9d7f-44b72b3e23b0",
+    "externalId": "2098",
+    "name": "R Rosalgin-Active+ Żel na rumień i zmiany grudkowo-krostkowe",
+    "ean": "5900717144910",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "aa7d3003-39ff-41a8-b914-6ead853c4859",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "a7e8f568-42ca-5fa6-b29c-cc86a957dcf1"
+  },
+  {
+    "id": "bc8bf921-52f8-4440-985a-9cd79725f517",
+    "externalId": "2035",
+    "name": "DS Octopirox Kojący krem",
+    "ean": "5900717141711",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "733a5ef2-98c9-4a69-a276-3d3fe5e60abe",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "15e74820-ee01-4078-8935-b9f69c56024e",
+    "externalId": "2024",
+    "name": "T Medi-Acne-Pointgel Żel punktowy",
+    "ean": "5900717140011",
+    "liveStock": 3,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6127de41-6be6-4c19-a35d-3459143d5eb2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+  },
+  {
+    "id": "d5425215-9ca9-4bf3-9786-3d2b62d0099e",
+    "externalId": "2007",
+    "name": "Men Wielofunkcyjny balsam po goleniu",
+    "ean": "3264680003592",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1fd456bc-a1be-4854-82f2-a5707214b148",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c1ef2384-5293-5738-bda7-4d8be1a25612"
+  },
+  {
+    "id": "b38447c2-97e1-454c-9336-d7cd28c2c8e9",
+    "externalId": "1978",
+    "name": "T Sebo-Almond Peel 5% Krem na noc",
+    "ean": "5900717142718",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ee66da40-0f8e-4dbd-b8da-5307abefdc04",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "8009ce75-e8e9-4ec9-920c-17089a5e43dd",
+    "externalId": "1972",
+    "name": "T Pure-Retinol 0.3 Krem z retinolem",
+    "ean": "5900717140073",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "bbf86988-dcd9-4981-a1e4-1e92a1b26608",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "b918078d-e589-4ff6-88b9-1895624c766b",
+    "externalId": "1966",
+    "name": "T Comedo-Acne Krem przeciw zaskórnikom",
+    "ean": "5900717140103",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6e9075bf-36ea-4730-a04e-4b2a262316d3",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "daf7183c-bc72-4444-af0e-a55c87d77c67",
+    "externalId": "1952",
+    "name": "T Sebo-Moistatic Krem nawilżająco-kojący",
+    "ean": "5900717142619",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "70b65676-f3f8-4083-8c78-5fdcfeaa5682",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "40632025-aaed-4e3c-83df-8a53822b750a",
+    "externalId": "1943",
+    "name": "T Puri-Sebotonique Tonik Normalizujący",
+    "ean": "5900717142114",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "da65bd04-87e7-4fef-96f0-4182d42f7948",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "6e0bb4c0-1151-404f-9e7e-b2ebf862c02a",
+    "externalId": "1931",
+    "name": "T Puri-Sebogel Antybakteryjny żel myjący",
+    "ean": "5900717142428",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "af6150fb-0759-419a-a427-c7396de55042",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "36af9034-05d5-4e69-a791-6dff474a64cd",
+    "externalId": "1924",
+    "name": "T Puri-Sebostatic Pianka głęboko oczyszczająca",
+    "ean": "5900717141810",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "faa85d3d-8c62-45e8-9183-684d6e05005a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "4106fd91-be73-42b0-a0d1-5618c92e8672",
+    "externalId": "1915",
+    "name": "A Mineral-Biotic Dezodorant",
+    "ean": "5900717160118",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "61ae729f-6f33-4a93-b70c-8a781e30b41d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59"
+  },
+  {
+    "id": "cd3353ea-4424-4ee7-847a-2f33513baf74",
+    "externalId": "1909",
+    "name": "A A&E–Sensilix Duokoncentrat z witaminą A i E",
+    "ean": "5900717160019",
+    "liveStock": 1,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "59085c8b-6147-46a5-b80e-68d9d06e320d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+  },
+  {
+    "id": "4f5c7de8-a2fc-43c4-b7d8-e59cd3c239dc",
+    "externalId": "1898",
+    "name": "A Medic-Protection Krem specjalna ochrona SPF100+",
+    "ean": "5900717160071",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "565a4bed-a44c-4241-87ba-279899fef7a4",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "63ff2271-7891-494e-95de-00e21e84c3ac",
+    "externalId": "1892",
+    "name": "A Opti-sensilium Duoaktywny krem przeciw­zmarszczkowy",
+    "ean": "5900717164314",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "175c0b35-982e-44ed-980d-f421c4d473e8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89"
+  },
+  {
+    "id": "14d25e8f-0bd1-4aaf-9ae6-5e24c4de32f0",
+    "externalId": "1874",
+    "name": "A Lipo-Sensilium Multilipidowy krem odżywczy",
+    "ean": "5900717163416",
+    "liveStock": 4,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "7e804fe2-f1a5-44c3-a114-bd13b0e57496",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "ad459b9e-b293-4785-9379-5bd5db85263e",
+    "externalId": "1866",
+    "name": "A Sensireneal Regenerujący krem przeciw­zmarszczkowy",
+    "ean": "5900717164017",
+    "liveStock": 1,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8e119341-eadc-48db-8d6d-b35f43fd4964",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "60d872f4-aa94-4031-a8c9-320b01bd9951",
+    "externalId": "1855",
+    "name": "A Vita-Sensilium Krem głęboko nawilżający",
+    "ean": "5900717163317",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d65438c2-fdb0-4003-877f-e8a727c7bd38",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "ab770e40-62e0-4148-92bd-a3a94be1ca5c",
+    "externalId": "1845",
+    "name": "A Sensi-Relastine-E Krem napinająco-ujędrniający",
+    "ean": "5900717160026",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "021c4ccf-86c0-42d7-a3ac-998eacd6acd7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "a7e8f568-42ca-5fa6-b29c-cc86a957dcf1"
+  },
+  {
+    "id": "ecbf9c60-3282-455e-9a39-524e5bb3f4f3",
+    "externalId": "1839",
+    "name": "A Hyaluro-Sensilium Krem z kwasem hialuronowym",
+    "ean": "5900717160057",
+    "liveStock": 3,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b7c42b16-7475-411e-9737-b58b451454f0",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "91ef0a45-29de-533d-b3d6-483b166b9dec"
+  },
+  {
+    "id": "08515b80-96b6-43d9-acb9-1d9004eb6e46",
+    "externalId": "1832",
+    "name": "A Puri-Sensilique Tonik nawilżająco-łagodzący",
+    "ean": "5900717163829",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "fd79f265-053c-4cd8-8a55-9942dab1d3e4",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df"
+  },
+  {
+    "id": "40f38241-1f42-4b2b-b426-abceacfea463",
+    "externalId": "1820",
+    "name": "A Prebio-Sensilique Płyn micelarny",
+    "ean": "5900717160064",
+    "liveStock": 4,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ad3708c2-b63b-46c5-b1d5-3465249c7fdf",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "4addeb99-337d-4fe7-b579-3b72b8f0b632",
+    "externalId": "1810",
+    "name": "Reve De Miel Miodowy olejek do ust",
+    "ean": "3264680027901",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b94ffedb-2346-46db-a204-611a320fce2a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+  },
+  {
+    "id": "b43bb0f7-a202-4b92-85c6-9b696cbdd0ea",
+    "externalId": "1806",
+    "name": "A Puri-Sensilium Łagodząca pianka myjąca",
+    "ean": "5900717163515",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2ecea7ed-ec7d-4791-a2a1-0958ed7141d5",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "38cafecd-44d1-4203-8246-6dea6450a9a1",
+    "externalId": "1794",
+    "name": "A Physiopuric-Gel Żel nawilżająco-fizjologiczny",
+    "ean": "5900717165618",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "56e67263-65bb-4a35-8ef4-449cc42cbce1",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "980dff7f-0c9f-5d05-a891-af73ba89084e"
+  },
+  {
+    "id": "899a8bdc-32f8-4c86-b610-0b7fc0c6fbb2",
+    "externalId": "1783",
+    "name": "A Puri-Sensimil Mikrosferyczne mleczko oczyszczające",
+    "ean": "5900717163621",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "c5b26770-dcc9-4f74-88c8-a41ac97b10ff",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6c7d5941-7811-5e75-a9b4-684b247304ae"
+  },
+  {
+    "id": "4b5a44dd-047d-40bd-9008-279f5267a0bf",
+    "externalId": "1740",
+    "name": "N Active-Capilaril Forte Krem kojąco-wzmacniający",
+    "ean": "5900717152717",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9648becb-cf59-4b5c-955c-fffb264629f0",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "24de332d-bae3-4d01-b455-4c5948d7a40b",
+    "externalId": "1730",
+    "name": "N Opti-Capilaril Krem intensywnie redukujący",
+    "ean": "5900717152915",
+    "liveStock": 1,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d8f3f27e-fa2e-4cc6-bc07-fd98f892bf7d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+  },
+  {
+    "id": "785998b6-d24c-491d-aa58-768fd6dbecad",
+    "externalId": "1718",
+    "name": "N Capilar-Tone Krem tonujący CC",
+    "ean": "5900717150812",
+    "liveStock": 1,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "79c0b694-4e15-438c-bf9a-464ead5a312f",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c5c6e436-4f60-5e84-8d09-aa2fdca0d919"
+  },
+  {
+    "id": "49f2a31a-7800-4bb4-a173-48c30dc1a154",
+    "externalId": "1710",
+    "name": "N Magni-Capilaril Aktywny krem przeciw­zmarszczkowy",
+    "ean": "5900717152519",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "27777fbc-4a1a-4b77-90b1-ae5d60f1a85f",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "38f320db-0bfd-4c14-8ba3-9ec40f6bc053",
+    "externalId": "1703",
+    "name": "N Capi-Hialuron-C Krem korygujący zmarszczki",
+    "ean": "5900717150713",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "66bdc1ad-0954-4bef-bdc3-5dbec9c97a81",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "7fe605c3-3a31-418f-a59d-2eaeed7198ca",
+    "externalId": "1697",
+    "name": "N Nutri-Capilaril Intensywny krem odżywczy",
+    "ean": "5900717152410",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "fbb618b2-c4b7-4556-a882-5c19d33f2455",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "cc28fb47-ece5-48ea-b6b7-3a85d34522d6",
+    "externalId": "1691",
+    "name": "N Vita-Capilaril Krem nawilżająco-wzmacniający",
+    "ean": "5900717152311",
+    "liveStock": 2,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "026dfb5a-69c7-4261-8a66-ced9151993d6",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "97904a21-3a70-4d3f-9594-a446fb53ed98",
+    "externalId": "1685",
+    "name": "N Puri-Capilique Mgiełka tonizująca wzmacniająco-kojąca",
+    "ean": "5900717152229",
+    "liveStock": 3,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "bb404a32-531e-4c33-9152-6af7af6bc337",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "853ab193-27c8-5fac-a5d7-5250066fe918"
+  },
+  {
+    "id": "aa3ff6c1-90c0-4897-b6cc-20c9a58a7c56",
+    "externalId": "1679",
+    "name": "N Puri-Micellar Kojący płyn micelarny",
+    "ean": "5900717015012",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "30a01824-c259-4517-b632-e23a50b22a3d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "76b17ab6-60f9-4e3f-9046-4795341f0690",
+    "externalId": "1664",
+    "name": "N Puri-Capilium Żel kojący zaczerwienienia",
+    "ean": "5900717152021",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "4662b267-7003-48c4-b876-694642bc6603",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "81c02d4e-4aea-405e-99a1-1bde49fa2dc9",
+    "externalId": "1650",
+    "name": "N Puri-Capiliqmusse Delikatna pianka wzmacniająca naczynka",
+    "ean": "5900717150423",
+    "liveStock": 3,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "82155122-9a2a-4037-bbd6-29ff1818c689",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "39f2e006-70b9-4286-8968-131477aedfc3",
+    "externalId": "1581",
+    "name": "Tolérance Żel-balsam oczyszczający",
+    "ean": "3282770142280",
+    "liveStock": 5,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "fb8f9e5f-b746-4d52-9fd6-0549e430c448",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "a7b6a36c-ce39-4429-9713-dca026274b03",
+    "externalId": "1575",
+    "name": "Avène Tolérance Control Krem łagodząco-regenerujący",
+    "ean": "3282770138801",
+    "liveStock": 7,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "c3c0092b-60f0-490f-b8e1-f764b6f85c02",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "4527fa47-46c0-4b5d-8664-07b394dc7e0c",
+    "externalId": "1566",
+    "name": "Tolérance Control Balsam łagodząco-regenerujący",
+    "ean": "3282770138856",
+    "liveStock": 1,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2458fe32-29ce-48f6-91ec-a55cbb22b1e9",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "ecdf8e1d-e5c4-411d-ac72-dfcb928258d8",
+    "externalId": "1543",
+    "name": "SunsiStick Sztyft ochronny SPF50+",
+    "ean": "3282770207576",
+    "liveStock": 2,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e1a40aaf-c506-4bfd-8a43-bca963c2d667",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "d4785dd2-ac7b-44d0-b52b-40eea297c1d3",
+    "externalId": "1491",
+    "name": "Avène Bardzo wysoka ochrona przeciwsłoneczna Pomadka do ust SPF50+",
+    "ean": "3282770204797",
+    "liveStock": 7,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "385d1ee4-3318-4f69-9db2-a09d6e9dc564",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "88cc3246-d538-4fc0-b2c6-e11daa363d63",
+    "externalId": "1487",
+    "name": "Eau Thermale Avène - Bardzo wysoka ochrona przeciwsłoneczna Ochronne mleczko mineralne SPF50+",
+    "ean": "3282779355872",
+    "liveStock": 3,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b122f901-7fea-48d2-be48-8256221d8530",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "e79a32bf-8470-4926-88ba-a4e1c59d36a8",
+    "externalId": "1439",
+    "name": "LesEssentiels Pianka oczyszczająca",
+    "ean": "3282770152371",
+    "liveStock": 15,
+    "csvStock": 12,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "29f72d7e-d29c-4211-bbb1-ca80b97f1ad6",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "7c9db397-1853-4917-aaa6-e3057987c98a",
+    "externalId": "1407",
+    "name": "Avène Hydrance Skoncentrowane serum nawilżające",
+    "ean": "3282770388954",
+    "liveStock": 5,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "afa1b9b3-d19f-4ede-9df5-c18d727c6eb3",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+  },
+  {
+    "id": "cae400dc-b9c3-4b80-91ff-d4088c514247",
+    "externalId": "1395",
+    "name": "Hydrance Krem nawilżający z bogatą konsystencją",
+    "ean": "3282779390132",
+    "liveStock": 7,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "858c57b5-1b16-4404-974f-4051f69b9ac7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "6902165a-4105-4968-8685-a934d38a816f",
+    "externalId": "1374",
+    "name": "Hyaluron Activ B3 Skoncentrowane serum wypełniające",
+    "ean": "3282770153101",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "f44a9d46-2ca1-4cd7-994a-46a090652a35",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+  },
+  {
+    "id": "eac477c4-6d80-40ed-b180-a22728f6a935",
+    "externalId": "1369",
+    "name": "Avène Hyaluron Activ B3 Multi intensywny krem na noc",
+    "ean": "3282770153200",
+    "liveStock": 2,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "953b0e06-ab9a-44af-a58a-9c7d1a27cffc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "1f1ff474-2d02-4f86-880b-1a99fe8cc753",
+    "externalId": "1361",
+    "name": "Eau Thermale Avene Hyaluron Active B3 Krem odbudowujący komórki",
+    "ean": "3282770153170",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "51472a69-c1d5-4d78-b851-85d7cefd0320",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "fe403efc-354c-4c0f-82c0-9fbb4cba9910",
+    "externalId": "1354",
+    "name": "Hyaluron Activ B3 Krem pod oczy o potrójnym działaniu korygującym",
+    "ean": "3282770153217",
+    "liveStock": 4,
+    "csvStock": 12,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ba5db093-a75d-4ad4-bed3-077d6c8f9846",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "91ef0a45-29de-533d-b3d6-483b166b9dec"
+  },
+  {
+    "id": "6f9c5462-8721-4e05-a428-7ef22ce28dab",
+    "externalId": "1304",
+    "name": "Cold Cream Nutrition Odżywcza pomadka do ust",
+    "ean": "3282770142112",
+    "liveStock": 7,
+    "csvStock": 9,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ee71c7d0-9395-48d6-99d6-20343bb98331",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "aaf70d45-42dd-508d-a8b8-d4e949e02812"
+  },
+  {
+    "id": "cdaf393b-0425-4cf8-a0d3-f8ee40972e3d",
+    "externalId": "1235",
+    "name": "Sun Pielęgnacyjny żel pod prysznic po opalaniu",
+    "ean": "3264680008726",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5dd59948-678d-4989-ba84-55f30c610e7b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "e07804b5-f5bb-48b6-8b90-3546f93b57a5",
+    "externalId": "1202",
+    "name": "Nuxe Reve De Miel Cica Krem do rąk",
+    "ean": "3264680026171",
+    "liveStock": 4,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e51f1c70-8bd2-43d6-8b4e-d9ea45b02715",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "6bbabeff-7c85-520e-9b5b-ea7f36974775"
+  },
+  {
+    "id": "ed8d7002-eac6-408d-94ed-69de7b59ce41",
+    "externalId": "1191",
+    "name": "Nuxe Sun Lekki krem z wysoką ochroną SPF 50, skóra normalna i mieszana",
+    "ean": "3264680022166",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "1adcf918-2065-4b82-85a2-63dcecbe6472",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "5bc600a1-9081-50dd-b3ee-e4697f1b74c0"
+  },
+  {
+    "id": "fd756136-42b0-45b8-816e-986dd98190ef",
+    "externalId": "1181",
+    "name": "Nuxe Merveillance Lift Olejowe serum liftingujące, do każdego typu cery",
+    "ean": "3264680024771",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9a8236fe-7556-453b-8196-03ff0577b2c7",
+        "status": "PENDING"
+      }
+    ],
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+  },
+  {
+    "id": "31894314-64af-4e38-bdf2-bf90b3098731",
+    "externalId": "1175",
+    "name": "Nuxe Merveillance Lift Krem liftingujący pod oczy",
+    "ean": "3264680024757",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "aada2e8b-b301-4864-b90d-1a48ce363b1d",
+        "status": "PENDING"
+      }
+    ],
+    "categoryId": "65e3ce84-7c3f-564c-b549-b9f729fbca89"
+  },
+  {
+    "id": "5c276a06-00b5-406c-813d-18b901c4b0a8",
+    "externalId": "1102",
+    "name": "Merveillance Lift Krem liftingujący na noc",
+    "ean": "3264680024818",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8cc09672-7fc3-4418-ba9f-f6f2c45a3d73",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "a7b4ea80-57bc-45ce-9420-43c1c6e7bb1c",
+    "externalId": "1089",
+    "name": "Avène Cicalfate+ Oczyszczający żel do mycia",
+    "ean": "3282770150261",
+    "liveStock": 7,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a158acfd-7fa6-423f-96ac-284bf046524d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "45627b4f-05c1-56b6-b814-85b444014da1"
+  },
+  {
+    "id": "7dee9c93-0e33-4328-b05b-2f63caf9b57d",
+    "externalId": "1082",
+    "name": "Cicalfate+ Emulsja nawilżająco-regenerująca po zabiegach/tatuażu",
+    "ean": "3282770148763",
+    "liveStock": 11,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8f821687-8fb2-44d4-94db-8e29b59a4dc7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "97882755-a8a5-401a-8178-841c44cb333c",
+    "externalId": "1076",
+    "name": "Avène Cicalfate+ Regenerujący krem do rąk",
+    "ean": "3282779416139",
+    "liveStock": 5,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5d5fd98d-d65b-4058-8678-505e49fe8b37",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd"
+  },
+  {
+    "id": "5dd681b5-e1e0-4a05-9ba8-2148f429f418",
+    "externalId": "1071",
+    "name": "Avène Cicalfate+ Spray oczyszczająco-regenerujący",
+    "ean": "3282770205633",
+    "liveStock": 6,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "07c349d4-2d74-401f-95b3-01f5a195e926",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "48b8170f-f6af-587f-8157-b73a25ffb09e"
+  },
+  {
+    "id": "81cc4946-0077-458c-a43e-3b14add7d88e",
+    "externalId": "988",
+    "name": "Sunbrella SPF 50+ skóra tłusta i mieszana",
+    "ean": "5906739783014",
+    "liveStock": 5,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d75c4f82-78ed-47ba-908c-642750bb2eb8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+  },
+  {
+    "id": "7ad34ab8-f9d8-42c0-9475-fc3871332c07",
+    "externalId": "977",
+    "name": "Oilage Serum antyoksydacyjne",
+    "ean": "5901643176044",
+    "liveStock": 5,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "61e30177-0a12-4ef7-afbf-ba6a37cebbe6",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+  },
+  {
+    "id": "45c05382-000a-4b28-81c4-742d330bc929",
+    "externalId": "966",
+    "name": "Oilage Krem odżywczy przywracający gęstość skóry",
+    "ean": "5901643174521",
+    "liveStock": 4,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "df1087f5-285f-4670-ace3-749022803c19",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "a43d0218-f888-4f0e-a420-fae498d0adee",
+    "externalId": "961",
+    "name": "Merveillance Lift Krem liftingujący, do skóry suchej",
+    "ean": "3264680024795",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "ee4ce788-8f9c-49ae-9590-b59568b346d4",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "4e2eabc8-3043-486b-9337-75f05088dcb4",
+    "externalId": "957",
+    "name": "Oilage Krem naprawczy przywracający gęstość skóry",
+    "ean": "5901643174545",
+    "liveStock": 1,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8f918218-e68a-43ad-9ccf-d8f504e330f7",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "f0507c18-327d-4235-abed-9471615c93e9",
+    "externalId": "944",
+    "name": "Huile Prodigieuse Or Suchy olejek ze złotymi drobinkami do ciała, twarzy i włosów",
+    "ean": "3264680009785",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "45daeba2-9654-4211-b408-3e83da498947",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "33c82884-9e91-5c61-939c-4b81e871cb00"
+  },
+  {
+    "id": "190e4e7d-b20c-4cda-883e-1b3bb990c1a3",
+    "externalId": "940",
+    "name": "Huile Prodigieuse Florale Suchy olejek do ciała, twarzy i włosów",
+    "ean": "3264680015946",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "32a58f35-12ea-4cd2-b8bc-4db5bb98fc3a",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "81d613bd-43dd-4232-b890-7360a5a2af96",
+    "externalId": "935",
+    "name": "Melumin Krem koncentrat przeciw przebarwieniom",
+    "ean": "5901643177102",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e3318155-33be-44bf-af99-30cd805fc051",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "3f0a15f1-b046-4596-98b0-59f59288bf2f",
+    "externalId": "934",
+    "name": "Merveillance Lift Krem liftingujący, do skóry mieszanej",
+    "ean": "3264680026089",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "e315393d-8ee3-4300-bed3-6ad6e944c7d2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d"
+  },
+  {
+    "id": "29b501ad-2b42-4d88-b921-4c6540f60f83",
+    "externalId": "914",
+    "name": "Huile Prodigieuse Florale Olejek kwiatowy",
+    "ean": "3264680024382",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b6d1eef1-44d5-4f09-94f6-b9ea85559f28",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "f4fd7700-6276-55f1-91c8-92912a82eded"
+  },
+  {
+    "id": "9bc13c9d-ae54-436d-8671-7b84f9e07974",
+    "externalId": "868",
+    "name": "Nuxe Reve de Miel Odżywczo-regenerujący balsam do ust",
+    "ean": "3264680015809",
+    "liveStock": 9,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "2fca2633-480a-4246-89ab-fba54a539b21",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "1563b6f0-b584-57d4-a677-49cca69bddfb"
+  },
+  {
+    "id": "53a2ac2b-d0be-48a3-b5fa-d71b30e832e2",
+    "externalId": "846",
+    "name": "Normance Matujący krem nawilżający",
+    "ean": "5901643175603",
+    "liveStock": 3,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6b5caba6-068e-4114-a032-3307e83af0e2",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "45bff8f5-73a6-4d2e-b1f7-c49ea4b897aa",
+    "externalId": "827",
+    "name": "Normance Krem wspierający farmakoterapię",
+    "ean": "5901643175641",
+    "liveStock": 1,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "cfaf8792-0753-456b-803b-fd9be20ed53d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "cf4fef2e-10c4-4519-be1c-8884716fc5ed",
+    "externalId": "824",
+    "name": "Ducray Anaphase Szampon – Uzupełnienie kuracji przeciw wypadaniu włosów",
+    "ean": "3282770075533",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0fdf97ad-2cf2-4020-9e07-afa9be1ca8fc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "18e3e21e-503c-4ac4-b8f8-b5a7e2de4ba0",
+    "externalId": "807",
+    "name": "Kelual DS Szampon do postępowania w ciężkich stanach łupieżowych",
+    "ean": "3282770140453",
+    "liveStock": 14,
+    "csvStock": 4,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "a1a94819-5b60-441f-912d-80bfbb31a6bc",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8f113915-61d7-5b63-82fc-0e3fc440296a"
+  },
+  {
+    "id": "1b7241fb-5caa-4f37-b2ca-91349d23db2d",
+    "externalId": "788",
+    "name": "Ducray Anaphase Szampon – Uzupełnienie kuracji przeciw wypadaniu włosów",
+    "ean": "3282770075526",
+    "liveStock": 14,
+    "csvStock": 15,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "9961322f-9dc2-49dd-9835-de0b48924254",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "01e40f3c-9ad0-4808-8607-c73d7c4d20cc",
+    "externalId": "782",
+    "name": "Kelual DS Krem kojący redukujący łuszczenie się naskórka",
+    "ean": "3282770392371",
+    "liveStock": 3,
+    "csvStock": 5,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "cf005555-99ef-415a-8ebd-641bf83ee134",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "b2229aba-f5d1-4821-b654-592efc99f96d",
+    "externalId": "759",
+    "name": "Keracnyl PP+ Krem przeciw niedoskonałościom",
+    "ean": "3282770141320",
+    "liveStock": 10,
+    "csvStock": 8,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "24d31fe9-7412-4ab0-892f-00f566644d48",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "938d7cb6-a725-41c0-8fd2-94a76b9560ab",
+    "externalId": "748",
+    "name": "Kertyol P.S.O. Szampon normalizujący",
+    "ean": "3282770148466",
+    "liveStock": 3,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "0f7a7577-fc0d-4792-9c7c-c8d9cf2d289e",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "1aa0a436-9aff-4181-8561-cf1bd698ea98",
+    "externalId": "730",
+    "name": "Ducray Elution Delikatny szampon przywracający równowagę skórze głowy",
+    "ean": "3282770390032",
+    "liveStock": 12,
+    "csvStock": 6,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "d15eb914-14c6-42bc-b9ae-973ff60dbba8",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+  },
+  {
+    "id": "d76b7e03-da13-4169-af4c-47da320d2ebe",
+    "externalId": "713",
+    "name": "Keracnyl Repair Balsam do ust",
+    "ean": "3282770038521",
+    "liveStock": 7,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "b5fbb872-39f2-41e9-8dc6-1e326d9bf901",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+  },
+  {
+    "id": "4d811ab8-200c-4d35-8625-0d8bfc8353c1",
+    "externalId": "685",
+    "name": "Redness Calm Bogaty krem na dzień UV + IR",
+    "ean": "5901643176525",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "089b3e93-bb87-4ed0-8318-175eb002f640",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "9d4e175e-bf9a-494a-b5fc-2619f78add3e",
+    "externalId": "683",
+    "name": "Ducray Kertyol P.S.O. - Koncentrat do stosowania miejscowego",
+    "ean": "3282770148480",
+    "liveStock": 4,
+    "csvStock": 3,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "8e67a98f-3962-4126-a00c-383081a6c32d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+  },
+  {
+    "id": "3a9f4522-56da-449f-bedb-eb5849c12ac7",
+    "externalId": "682",
+    "name": "Redness Calm Krem korygujący na dzień UV + IR",
+    "ean": "5901643176549",
+    "liveStock": 17,
+    "csvStock": 15,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "6db4d3f0-d93b-41f3-a133-fd7ee625ab13",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf"
+  },
+  {
+    "id": "c3add057-bd3e-4f3a-8d4c-2c3a1d15745f",
+    "externalId": "675",
+    "name": "Hydrian3 Hialuro nawilżający fizjotonik",
+    "ean": "5901643175382",
+    "liveStock": 3,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "808a3300-e255-4f0f-a89a-7da3c344c21d",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "7f096eb5-a9ae-5653-830f-e3e53d38f8df"
+  },
+  {
+    "id": "def5c953-cd6e-4ad4-b2e7-d09fd67cd69b",
+    "externalId": "640",
+    "name": "Hydrian3 Hialuro Serum nawadniające",
+    "ean": "5906739783199",
+    "liveStock": 2,
+    "csvStock": 2,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "c3d218cf-fd10-4c46-a371-3d732aa16b02",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+  },
+  {
+    "id": "c814b1c5-11f3-4770-82e7-aa962b1843d8",
+    "externalId": "637",
+    "name": "Aderma A-Derma - Exomega Control Żel emolient do mycia 2 w 1 - przeciw drapaniu",
+    "ean": "3282770144314",
+    "liveStock": 4,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "5e1d2d4c-76b6-48f3-9228-8bf6ce1d854b",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+  },
+  {
+    "id": "e4c0c13a-5570-4325-8876-4dea7aba0386",
+    "externalId": "604",
+    "name": "A--Derma Dermalibour+ CICA- Żel do mycia",
+    "ean": "3282770145021",
+    "liveStock": 7,
+    "csvStock": 7,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "25dd565c-5ea2-4219-b3b6-3698c8f161b0",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+  },
+  {
+    "id": "cdf05920-e06b-4684-af8f-8f23ba165990",
+    "externalId": "599",
+    "name": "A-Derma Exomega Control– Krem emolient",
+    "ean": "3282770149685",
+    "liveStock": 2,
+    "csvStock": 1,
+    "csvMatched": true,
+    "activeDuplicates": [
+      {
+        "id": "91237ba7-2c25-406e-b945-838680f5cf06",
+        "status": "PUBLISHED"
+      }
+    ],
+    "categoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+  }
+]

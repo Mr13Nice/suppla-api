@@ -1,0 +1,218 @@
+[
+  {
+    "offerId": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+    "externalId": "17256",
+    "ean": "3264680046803",
+    "weight": 650,
+    "before": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:36:58.146Z"
+      }
+    },
+    "patch": {
+      "metadata": {
+        "validationErrors": null,
+        "rejectionReasons": null
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "model": null,
+          "superModel": null,
+          "sku": "3264680046803",
+          "manufacturerProductNumber": null,
+          "ean": "3264680046803",
+          "dimension": {
+            "width": null,
+            "height": null,
+            "length": null,
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "promotionPrice": null,
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "deposits": []
+        },
+        "externalId": "17256",
+        "promotion": null,
+        "gpsr": null,
+        "shippingTime": null,
+        "affiliationProductUrl": null,
+        "images": null,
+        "postSale": null,
+        "features": {
+          "refundable": true
+        },
+        "priceProgram": null,
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:51:43.508637763Z"
+      }
+    },
+    "afterPatch": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:51:43.867Z"
+      }
+    },
+    "error": {
+      "detail": "Saved dimensions differ from requested fields"
+    },
+    "after": {
+      "metadata": {
+        "validationErrors": [
+          {
+            "validationCode": "DELIVERY_METHOD_NOT_VALID",
+            "validationMessage": "Produkt o podanych wymiarach nie może zostać dostarczony zgodnie z regulaminem platformy. Zweryfikuj wymiary."
+          }
+        ]
+      },
+      "offer": {
+        "id": "0a6aa1fc-08c7-4059-8043-80c34a0572d9",
+        "status": "PENDING",
+        "externalId": "17256",
+        "product": {
+          "name": "Zestaw Nuxe Merveillance Lift - Krem liftingujący do skóry mieszanej, Krem liftingujący na noc",
+          "description": "Marka: Zestaw. Kategoria produktu: Uroda &gt; Pielęgnacja &gt; Pielęgnacja twarzy &gt; Kremy do twarzy. Kod EAN: 3264680046803. SKU produktu: 3264680046803. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
+          "brand": "Zestaw",
+          "categoryId": "124ee985-1efd-543c-9205-24b6e61e332d",
+          "attributes": [],
+          "sku": "3264680046803",
+          "ean": "3264680046803",
+          "dimension": {
+            "width": 60,
+            "height": 50,
+            "length": 150,
+            "weight": 650
+          }
+        },
+        "stock": {
+          "quantity": 0,
+          "unit": "UNIT"
+        },
+        "price": {
+          "grossPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "finalPrice": {
+            "amount": 235.99,
+            "currency": "PLN"
+          },
+          "taxRateInfo": "23%",
+          "deposits": []
+        },
+        "features": {
+          "refundable": true
+        },
+        "createdAt": "2026-05-25T13:31:40.625Z",
+        "updatedAt": "2026-12-04T12:52:03.790Z"
+      }
+    }
+  }
+]

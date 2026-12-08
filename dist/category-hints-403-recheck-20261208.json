@@ -1,0 +1,3253 @@
+[
+  {
+    "ean": "5907718948844",
+    "externalId": "3188",
+    "name": "Seboradin Forte Maska - przeciw wypadaniu włosów",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fba41277-4198-5b45-aca6-cbc3c0f153b9"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fba41277-4198-5b45-aca6-cbc3c0f153b9"
+    ]
+  },
+  {
+    "ean": "3337875598767",
+    "externalId": "3256",
+    "name": "CeraVe Emulsja nawilżająca do mycia - 1l",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    ]
+  },
+  {
+    "ean": "3337875597395",
+    "externalId": "3302",
+    "name": "CeraVe Emulsja nawilżająca - 473ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "980dff7f-0c9f-5d05-a891-af73ba89084e",
+      "2253681c-571d-504c-9030-7463006b38b4",
+      "f27dab24-5fef-5096-8fde-0b40ca35cd19"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "980dff7f-0c9f-5d05-a891-af73ba89084e",
+      "2253681c-571d-504c-9030-7463006b38b4",
+      "f27dab24-5fef-5096-8fde-0b40ca35cd19"
+    ]
+  },
+  {
+    "ean": "3401397240531",
+    "externalId": "3340",
+    "name": "Sensibio DS+ Żel oczyszczający",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "45627b4f-05c1-56b6-b814-85b444014da1"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3337875814652",
+    "externalId": "3342",
+    "name": "CeraVe Krem nawilżający do twarzy SPF 50",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "7640114911255",
+    "externalId": "3391",
+    "name": "Mediket Versi Żel do mycia - 120ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    ],
+    "generatedCategoryId": "27059afd-df03-563f-96c8-9d83a825573f",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    ]
+  },
+  {
+    "ean": "7640114911538",
+    "externalId": "3398",
+    "name": "Vitella Ictamo Forte Krem łagodzący",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "2253681c-571d-504c-9030-7463006b38b4",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ],
+    "generatedCategoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "2253681c-571d-504c-9030-7463006b38b4",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ]
+  },
+  {
+    "ean": "7640114911095",
+    "externalId": "3405",
+    "name": "Vitella Zn Krem witaminowy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ],
+    "generatedCategoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ]
+  },
+  {
+    "ean": "3337875517300",
+    "externalId": "3420",
+    "name": "Cicaplast Baume B5 Balsam kojąco-regenerujący SPF 50",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5902802702289",
+    "externalId": "3471",
+    "name": "Aktywny kompres w masce do skóry wrażliwej i naczynkowej",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ]
+  },
+  {
+    "ean": "3337875722827",
+    "externalId": "3487",
+    "name": "Effaclar Skoncentrowane serum przeciw niedoskonałościom",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "3337872413025",
+    "externalId": "3511",
+    "name": "Effaclar Mat Seboregulujący krem przeciw błyszczeniu skóry",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "3337875731638",
+    "externalId": "3538",
+    "name": "Hydraphase Ha Light Krem intensywnie nawilżający",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "3337875731409",
+    "externalId": "3546",
+    "name": "Hydraphase Ha Rich Krem intensywnie nawilżający",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "3337872412646",
+    "externalId": "3551",
+    "name": "Hydraphase Ha Krem intensywnie nawilżający pod oczy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatedCategoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ]
+  },
+  {
+    "ean": "3401399373237",
+    "externalId": "3561",
+    "name": "Atoderm Gel Douche Żel pod prysznic i do kąpieli - 200ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "03232868-0a32-5c66-a17a-cd51fc9e1630"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "03232868-0a32-5c66-a17a-cd51fc9e1630"
+    ]
+  },
+  {
+    "ean": "3701129802014",
+    "externalId": "3576",
+    "name": "Atoderm Crème de douche - 200ml",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3701129805343",
+    "externalId": "3584",
+    "name": "Atoderm Creme Ultra Odżywczy i ochronny krem do ciała skóra normalna i sucha - 500ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+    ],
+    "generatedCategoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+    ]
+  },
+  {
+    "ean": "3401564695546",
+    "externalId": "3690",
+    "name": "Cicabio Creme SPF 50+",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "5bc600a1-9081-50dd-b3ee-e4697f1b74c0"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3337875537315",
+    "externalId": "3713",
+    "name": "Lipikar Syndet AP+ Krem myjący uzupełniający poziom lipidów - 400ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "f27dab24-5fef-5096-8fde-0b40ca35cd19"
+    ],
+    "generatedCategoryId": "3c405157-1f29-58e5-a3d2-adda328039ae",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "f27dab24-5fef-5096-8fde-0b40ca35cd19"
+    ]
+  },
+  {
+    "ean": "3337872418778",
+    "externalId": "3736",
+    "name": "Lipikar Gel Lavant Żel do mycia - 200ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8d5d68fa-99a8-5d69-9baa-5866677130e3"
+    ]
+  },
+  {
+    "ean": "3337872411595",
+    "externalId": "3747",
+    "name": "Ultra Płyn micelarny do skóry wrażliwej - 400ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "45627b4f-05c1-56b6-b814-85b444014da1"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "45627b4f-05c1-56b6-b814-85b444014da1"
+    ]
+  },
+  {
+    "ean": "3337872419621",
+    "externalId": "3748",
+    "name": "Ultra Płyn micelarny do skóry wrażliwej - 750ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ]
+  },
+  {
+    "ean": "3337875791885",
+    "externalId": "3755",
+    "name": "Pure Niacinamide 10 Serum skoncentrowane do twarzy przeciw przebarwieniom",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ]
+  },
+  {
+    "ean": "3337875693820",
+    "externalId": "3757",
+    "name": "Toleriane Ultra Dermallergo Serum kojąco-nawilżające",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "3401321549020",
+    "externalId": "3775",
+    "name": "Hydrabio H2O Nawilżający płyn micelarny do demakijażu skóra odwodniona - 500ml",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "45627b4f-05c1-56b6-b814-85b444014da1"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3401573697197",
+    "externalId": "3787",
+    "name": "Node Fluide Szampon do częstego stosowania wszystkie rodzaje włosów - 400ml",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "8f113915-61d7-5b63-82fc-0e3fc440296a"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3701129805367",
+    "externalId": "3810",
+    "name": "Sebium Kerato+ Żel-krem przeciw niedoskonałościom do cery trądzikowej",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "3337875807043",
+    "externalId": "3822",
+    "name": "Toleriane Rosaliac AR Concentre Krem korygujący przeciw zaczerwienieniom",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "3337875797467",
+    "externalId": "3869",
+    "name": "Anthelios Oil Correct Żel-krem przeciw starzeniu się skóry SPF 50+",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "3337875696838",
+    "externalId": "3900",
+    "name": "Anthelios Niewidoczny spray SPF 50+",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ]
+  },
+  {
+    "ean": "3701129804513",
+    "externalId": "3905",
+    "name": "Biphase Lipo alcoolique",
+    "inOfferFile": true,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatedCategoryId": "70828333-47ce-5e18-b966-92e08037e403"
+  },
+  {
+    "ean": "5904257045065",
+    "externalId": "3912",
+    "name": "Canaticann Olejek rozpuszczalny w wodzie CBD 10%",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5904257045119",
+    "externalId": "3931",
+    "name": "Vitamicann D3+K2 Witamina rozpuszczalna w wodzie",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5907377138914",
+    "externalId": "3941",
+    "name": "Koenzym Q10 Forte",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5903031285604",
+    "externalId": "3971",
+    "name": "Omega-3 z Alg",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5907377136866",
+    "externalId": "4010",
+    "name": "Witamina D3",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "3337875832724",
+    "externalId": "4041",
+    "name": "Liftactiv Specialist Krem B3 SPF50 redukujący przebarwienia",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5907377136934",
+    "externalId": "4057",
+    "name": "Cynk organiczny + C - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "5907377136767",
+    "externalId": "4060",
+    "name": "Czosnek Forte Bezzapachowy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5907377136729",
+    "externalId": "4074",
+    "name": "Potas organiczny",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5907377137429",
+    "externalId": "4100",
+    "name": "Żeń-szeń Forte",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "3337875773980",
+    "externalId": "4117",
+    "name": "Neovadiol Meno 5 Dwufazowe serum do twarzy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "3337875805025",
+    "externalId": "4123",
+    "name": "Homme Clinical Control Antyperspirant roll-on dla mężczyzn",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "71b2a65e-1d7c-53df-a72d-11f5b00a4c4c"
+    ],
+    "generatedCategoryId": "ba99ed57-c512-5ee3-8751-6372ca4bfa59",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "71b2a65e-1d7c-53df-a72d-11f5b00a4c4c"
+    ]
+  },
+  {
+    "ean": "5904960017427",
+    "externalId": "4128",
+    "name": "D-Vitum forte 2000 j.m. aerozol",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3337875795265",
+    "externalId": "4144",
+    "name": "Capital Soleil UV-Age Daily Koloryzujący fluid przeciw fotostarzeniu skóry SPF 50+",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ]
+  },
+  {
+    "ean": "5904960010688",
+    "externalId": "4150",
+    "name": "D-Vitum forte 1000 j.m. - 30szt",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3337875585231",
+    "externalId": "4170",
+    "name": "Capital Soleil Krem przeciwstarzeniowy do twarzy SPF50",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5904960011159",
+    "externalId": "4183",
+    "name": "D-Vitum forte 2000 j.m. - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5904960017403",
+    "externalId": "4191",
+    "name": "D-Vitum forte Max 4000 j.m. - 120 tabletek",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "5904960019575",
+    "externalId": "4194",
+    "name": "D-Vitum forte Max 4000 j.m. - 90szt",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5904960012088",
+    "externalId": "4202",
+    "name": "D-Vitum forte 2000 j.m. K2 - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5904960017441",
+    "externalId": "4238",
+    "name": "D-Vitum 800 j.m. dla dzieci - 90szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "06580ad5-4491-5e61-b375-0fe06d98b09e"
+    ],
+    "generatedCategoryId": "06580ad5-4491-5e61-b375-0fe06d98b09e",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "06580ad5-4491-5e61-b375-0fe06d98b09e"
+    ]
+  },
+  {
+    "ean": "5904960017861",
+    "externalId": "4267",
+    "name": "Collaflex Only 1",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5904960012828",
+    "externalId": "4274",
+    "name": "Collaflex Sport",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "5904960017489",
+    "externalId": "4278",
+    "name": "Destresan Max",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5904960017496",
+    "externalId": "4280",
+    "name": "Destresan noc z melatoniną",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "887c536f-35d0-51dc-801d-eb39dd13f7d7"
+    ],
+    "generatedCategoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "887c536f-35d0-51dc-801d-eb39dd13f7d7"
+    ]
+  },
+  {
+    "ean": "5904960015911",
+    "externalId": "4282",
+    "name": "Rekinol Extra",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5904960016734",
+    "externalId": "4302",
+    "name": "Rekinol Extra D3",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5904960018325",
+    "externalId": "4306",
+    "name": "C-Vitum Hot",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "5904960016123",
+    "externalId": "4309",
+    "name": "C-Vitum 1000mg - 30szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5904960018837",
+    "externalId": "4310",
+    "name": "C-Vitum 1000mg - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5904960017748",
+    "externalId": "4317",
+    "name": "Adek-Vitum - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5904960019278",
+    "externalId": "4345",
+    "name": "Omega-Vitum 3-6-9 Max",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c344a95f-6783-5189-983a-505ec3c77bd2",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "c344a95f-6783-5189-983a-505ec3c77bd2",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5907774335091",
+    "externalId": "4356",
+    "name": "Sanprobi IBS Krople",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+    ]
+  },
+  {
+    "ean": "5907774335077",
+    "externalId": "4369",
+    "name": "Sanprobi Stress",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "3337875678094",
+    "externalId": "4387",
+    "name": "Dercos Energising Wzmacniająca odżywka do włosów",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "26b93d9e-7926-5018-ba32-1ccfbe717288"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "26b93d9e-7926-5018-ba32-1ccfbe717288"
+    ]
+  },
+  {
+    "ean": "3337875796583",
+    "externalId": "4391",
+    "name": "Liftactiv Supreme Vitamin C Serum rozświetlające",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ]
+  },
+  {
+    "ean": "3337875734905",
+    "externalId": "4398",
+    "name": "Liftactiv Specialist B3 Serum redukujące przebarwienia i zmarszczki",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "5900558000307",
+    "externalId": "4447",
+    "name": "Linocomplex NNKT",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ]
+  },
+  {
+    "ean": "5900558001847",
+    "externalId": "4449",
+    "name": "Witamina C 1000mg",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3337875774017",
+    "externalId": "4458",
+    "name": "Neovadiol Post-Menopause Odbudowujący krem na noc przeciw wiotczeniu skóry",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5907698301622",
+    "externalId": "4479",
+    "name": "Debutir",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5903060616158",
+    "externalId": "4483",
+    "name": "Debutir Forte",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "94856222-e5d2-5c83-9a01-4f5ad5059821"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "94856222-e5d2-5c83-9a01-4f5ad5059821"
+    ]
+  },
+  {
+    "ean": "3337875736459",
+    "externalId": "4532",
+    "name": "Dercos Anti Dandruff K Szampon przeciwłupieżowy głęboko oczyszczający",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ],
+    "generatedCategoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ]
+  },
+  {
+    "ean": "8032472010227",
+    "externalId": "4603",
+    "name": "Coligas Fast Kapsułki",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "8032472015529",
+    "externalId": "4638",
+    "name": "Natura Mix Advanced Saszetki",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5907546536343",
+    "externalId": "4672",
+    "name": "Colostrum Genactiv Proszek i mleko klaczy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "8001841896489",
+    "externalId": "4696",
+    "name": "ZzzQuil Natura Żelki o smaku owoców leśnych - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "3662042003806",
+    "externalId": "4723",
+    "name": "Nutrof Total - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ],
+    "generatedCategoryId": "bb0fb27a-aee1-5686-97c8-f066b0d766e5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ]
+  },
+  {
+    "ean": "5702071502463",
+    "externalId": "4731",
+    "name": "Bodymax Plus - 30szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5702071501893",
+    "externalId": "4765",
+    "name": "Möller’s Eye Complex",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ],
+    "generatedCategoryId": "bb0fb27a-aee1-5686-97c8-f066b0d766e5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ]
+  },
+  {
+    "ean": "7070866024383",
+    "externalId": "4775",
+    "name": "Möller’s Gold Tran Norweski",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5907513003847",
+    "externalId": "4787",
+    "name": "Nucleox Pro",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "9e7a71ca-82b4-56ba-9840-37fcabb17c3e"
+    ],
+    "generatedCategoryId": "9e7a71ca-82b4-56ba-9840-37fcabb17c3e",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "9e7a71ca-82b4-56ba-9840-37fcabb17c3e"
+    ]
+  },
+  {
+    "ean": "5906716507770",
+    "externalId": "4806",
+    "name": "Ovarin",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "9e7a71ca-82b4-56ba-9840-37fcabb17c3e",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5901384806118",
+    "externalId": "4817",
+    "name": "Inofem - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "9e7a71ca-82b4-56ba-9840-37fcabb17c3e",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5702071358237",
+    "externalId": "4849",
+    "name": "Litozin Forte",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "7640153060495",
+    "externalId": "4862",
+    "name": "Flexus",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "8437002582821",
+    "externalId": "4872",
+    "name": "Artivit",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "5903031286533",
+    "externalId": "4882",
+    "name": "Remé Kolagenowa Formuła Piękna truskawka-opuncja figowa",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "4009932575309",
+    "externalId": "4886",
+    "name": "Doppelherz System Kollagen Beauty",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5902020661733",
+    "externalId": "4909",
+    "name": "LipiForma",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ],
+    "generatedCategoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ]
+  },
+  {
+    "ean": "5902020661719",
+    "externalId": "4913",
+    "name": "Lipiforma Bergamia",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5903031288384",
+    "externalId": "4923",
+    "name": "Berimal Forte - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5900161005331",
+    "externalId": "4931",
+    "name": "Maxi3Vena - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ],
+    "generatedCategoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ]
+  },
+  {
+    "ean": "5901549103137",
+    "externalId": "4935",
+    "name": "Venalex - 30szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ],
+    "generatedCategoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ]
+  },
+  {
+    "ean": "5902020661658",
+    "externalId": "4946",
+    "name": "Ruskolina",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5902020661634",
+    "externalId": "4956",
+    "name": "Fosydyna Plus",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5903031281811",
+    "externalId": "4977",
+    "name": "Miralo Sen",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "887c536f-35d0-51dc-801d-eb39dd13f7d7"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "887c536f-35d0-51dc-801d-eb39dd13f7d7"
+    ]
+  },
+  {
+    "ean": "5906071008448",
+    "externalId": "4987",
+    "name": "Liporedium",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "3ccc18b9-2ef8-557c-92aa-798b05f5575a",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5902802706041",
+    "externalId": "4989",
+    "name": "Liporedium 40+",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "3ccc18b9-2ef8-557c-92aa-798b05f5575a",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5907078675251",
+    "externalId": "5004",
+    "name": "Ligunin",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ],
+    "generatedCategoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ]
+  },
+  {
+    "ean": "5904960018479",
+    "externalId": "5006",
+    "name": "Ligunin Meno Comfort",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00",
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5711313006737",
+    "externalId": "5014",
+    "name": "Mbrace Good Night",
+    "inOfferFile": true,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatedCategoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270"
+  },
+  {
+    "ean": "5711313006751",
+    "externalId": "5028",
+    "name": "Mbrace Womens Complete",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ],
+    "generatedCategoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ]
+  },
+  {
+    "ean": "5903263900924",
+    "externalId": "5057",
+    "name": "Arthron Complex - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5903031286472",
+    "externalId": "5068",
+    "name": "Jasnum Comfort",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "980dff7f-0c9f-5d05-a891-af73ba89084e"
+    ],
+    "generatedCategoryId": "bc5fc414-0464-55f4-89b2-f62e2c5c3d12",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "980dff7f-0c9f-5d05-a891-af73ba89084e"
+    ]
+  },
+  {
+    "ean": "5903260905199",
+    "externalId": "5078",
+    "name": "StructuActiv Forte 600",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "5907377131922",
+    "externalId": "5088",
+    "name": "Artresan Optima",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5902891176343",
+    "externalId": "5092",
+    "name": "Duo Stawy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5901716993349",
+    "externalId": "5109",
+    "name": "Grinovita Junior",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "06580ad5-4491-5e61-b375-0fe06d98b09e"
+    ],
+    "generatedCategoryId": "06580ad5-4491-5e61-b375-0fe06d98b09e",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "06580ad5-4491-5e61-b375-0fe06d98b09e"
+    ]
+  },
+  {
+    "ean": "5901330003721",
+    "externalId": "5120",
+    "name": "Olimp Zielona Herbata",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "3ccc18b9-2ef8-557c-92aa-798b05f5575a"
+    ],
+    "generatedCategoryId": "43684d3f-c3c7-5a80-a5f2-023dc79cbd09",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "3ccc18b9-2ef8-557c-92aa-798b05f5575a"
+    ]
+  },
+  {
+    "ean": "5901330064203",
+    "externalId": "5136",
+    "name": "Olimp Perceptin",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5901330040245",
+    "externalId": "5149",
+    "name": "Olimp Essentix",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5901330030574",
+    "externalId": "5178",
+    "name": "Olimp Forsen",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "78710e8c-9d50-5af0-88f2-55e173dbc270",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5907636934073",
+    "externalId": "5203",
+    "name": "L'Biotica Home Spa Maska kolagenowa",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    ]
+  },
+  {
+    "ean": "5900116095547",
+    "externalId": "5225",
+    "name": "L'Biotica Lifting Strefy Y Maska do twarzy odżywczo-rozjaśniająca",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    ]
+  },
+  {
+    "ean": "5900116092478",
+    "externalId": "5239",
+    "name": "L'Biotica Maska hydrożelowa do twarzy z kolagenem",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ]
+  },
+  {
+    "ean": "5903246244250",
+    "externalId": "5244",
+    "name": "L’Biotica Dermomask Maseczka bąbelkowa Bubble mask aloes zielona herbata",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ]
+  },
+  {
+    "ean": "5905279070066",
+    "externalId": "5253",
+    "name": "L'Biotica Dermomask Night Active Eksfoliacja",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ]
+  },
+  {
+    "ean": "5905279070097",
+    "externalId": "5256",
+    "name": "L'Biotica Dermomask Night Active Mezoterapia",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ]
+  },
+  {
+    "ean": "5905279070110",
+    "externalId": "5262",
+    "name": "L'Biotica Dermomask Night Active Wypełnienie zmarszczek",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ],
+    "generatedCategoryId": "461288a1-9b48-5387-8a0e-00eef126099d",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3",
+      "461288a1-9b48-5387-8a0e-00eef126099d"
+    ]
+  },
+  {
+    "ean": "5907636934783",
+    "externalId": "5283",
+    "name": "L'Biotica Hialuronowe płatki pod oczy intensywnie nawilżające",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatedCategoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ]
+  },
+  {
+    "ean": "5900116092522",
+    "externalId": "5296",
+    "name": "L'Biotica PGA Hydro Fusion Hydrożelowe płatki pod oczy z kolagenem",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatedCategoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ]
+  },
+  {
+    "ean": "5902709522805",
+    "externalId": "5323",
+    "name": "Efime Kurkuma",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "49496570-e367-5cf8-b10d-31a786263c0c"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5902709521532",
+    "externalId": "5330",
+    "name": "Efime Morfeusz",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "887c536f-35d0-51dc-801d-eb39dd13f7d7"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5902709522140",
+    "externalId": "5332",
+    "name": "Efime Morwa biała",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "2209e67b-9c0a-514a-91bd-15af4128e35c"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5902709520504",
+    "externalId": "5336",
+    "name": "Efime Cynk + Witamina C",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5902709521907",
+    "externalId": "5344",
+    "name": "Efime Żeń-szeń",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5901330012556",
+    "externalId": "5346",
+    "name": "Olimp Stress Control",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5901330040429",
+    "externalId": "5357",
+    "name": "Olimp Osteoblock Forte",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "5901330004148",
+    "externalId": "5369",
+    "name": "Olimp Skrzyp Plus",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5901330026423",
+    "externalId": "5408",
+    "name": "Olimp Chela-Ferr Med",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5901330003936",
+    "externalId": "5410",
+    "name": "Olimp Luteina Bio-Complex",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ],
+    "generatedCategoryId": "bb0fb27a-aee1-5686-97c8-f066b0d766e5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "bb0fb27a-aee1-5686-97c8-f066b0d766e5"
+    ]
+  },
+  {
+    "ean": "5901330043505",
+    "externalId": "5444",
+    "name": "Olimp Gold Żeń-szeń Complex",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "0033984001503",
+    "externalId": "5462",
+    "name": "Solgar L-arginina 1000 mg",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d6498227-1474-58e2-a4cc-cfeaff56622d"
+    ],
+    "generatedCategoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d6498227-1474-58e2-a4cc-cfeaff56622d"
+    ]
+  },
+  {
+    "ean": "0033984005204",
+    "externalId": "5470",
+    "name": "Solgar Wapń Magnez Cynk",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "0033984007659",
+    "externalId": "5519",
+    "name": "Solgar Advanced Multi-Billion Dophilus",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "00fdccae-e9eb-5a00-a43c-0f32dd064258"
+    ]
+  },
+  {
+    "ean": "0033984017351",
+    "externalId": "5524",
+    "name": "Solgar Włosy Skóra Paznokcie - 60szt",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9"
+    ],
+    "generatedCategoryId": "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9"
+    ]
+  },
+  {
+    "ean": "0033984512863",
+    "externalId": "5532",
+    "name": "Solgar Botaniczny Kompleks dla Kobiet",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ],
+    "generatedCategoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "e8f03a8b-284f-5065-b098-f22bcec2893a"
+    ]
+  },
+  {
+    "ean": "0033984036031",
+    "externalId": "5536",
+    "name": "Solgar Witamina K2 100mcg",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "0033984004085",
+    "externalId": "5564",
+    "name": "Solgar Witamina C 500mg pastylki do ssania żurawinowo-malinowe",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "0033984004825",
+    "externalId": "5572",
+    "name": "Solgar Ultibio Immune",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "0033984013209",
+    "externalId": "5574",
+    "name": "Solgar L-Glutamina 500mg",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "0033984017870",
+    "externalId": "5623",
+    "name": "Solgar Błonnik",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5907529465981",
+    "externalId": "5644",
+    "name": "Ibuvit D3 2000 + K2 MK-7 Omega 3",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5903060616417",
+    "externalId": "5653",
+    "name": "Ibuvit Żelazo + C",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "5902020661405",
+    "externalId": "5668",
+    "name": "ApoD3 Max 4000 j.m.",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "5b62a9b5-90ce-53ea-8ffa-99767eb172a0"
+    ]
+  },
+  {
+    "ean": "5901720140258",
+    "externalId": "5692",
+    "name": "MultiUri",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "34c92fe8-b153-5814-b3ce-1688668dd190"
+    ],
+    "generatedCategoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "34c92fe8-b153-5814-b3ce-1688668dd190"
+    ]
+  },
+  {
+    "ean": "5903060621039",
+    "externalId": "5694",
+    "name": "Biotebal Plus",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9"
+    ],
+    "generatedCategoryId": "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "6eafbcd7-ebde-5121-9f42-6e5a1395ccd9"
+    ]
+  },
+  {
+    "ean": "5901720140043",
+    "externalId": "5696",
+    "name": "MultiProsti",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ],
+    "generatedCategoryId": "e8f03a8b-284f-5065-b098-f22bcec2893a",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "d902cafe-3f8c-52d5-a748-e9643a0d6b00"
+    ]
+  },
+  {
+    "ean": "5906071023083",
+    "externalId": "5748",
+    "name": "Bioliq Krem nawilżająco-regenerujący do cery suchej",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5906071022895",
+    "externalId": "5750",
+    "name": "Bioliq Krem nawilżający pod oczy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatedCategoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ]
+  },
+  {
+    "ean": "5906071022901",
+    "externalId": "5755",
+    "name": "Bioliq Krem pod oczy przeciwdziałający procesom starzenia",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatedCategoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ]
+  },
+  {
+    "ean": "5906071022918",
+    "externalId": "5764",
+    "name": "Bioliq Krem ujędrniająco-wygładzający do skóry oczu i ust",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5906071022970",
+    "externalId": "5766",
+    "name": "Bioliq Krem ujędrniająco-wygładzający na dzień",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "5902802702425",
+    "externalId": "5780",
+    "name": "Bioliq Krem intensywnie odbudowujący do skóry oczu, ust, szyi i dekoltu",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5902802700506",
+    "externalId": "5784",
+    "name": "Bioliq Intensywne serum nawilżające",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "5902802707420",
+    "externalId": "5797",
+    "name": "Bioliq Odmładzające serum z retinolem",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "5906071043784",
+    "externalId": "5808",
+    "name": "Bioliq Płyn micelarny do każdego typu cery",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ]
+  },
+  {
+    "ean": "5906071049366",
+    "externalId": "5813",
+    "name": "Bioliq Płyn tonizujący przeciw niedoskonałościom",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "853ab193-27c8-5fac-a5d7-5250066fe918"
+    ],
+    "generatedCategoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "853ab193-27c8-5fac-a5d7-5250066fe918"
+    ]
+  },
+  {
+    "ean": "5906071023021",
+    "externalId": "5831",
+    "name": "Bioliq Serum punktowe na trądzik",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2",
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "5906071029351",
+    "externalId": "5840",
+    "name": "Bioliq Detoksykacyjny krem na noc",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5906071029344",
+    "externalId": "5843",
+    "name": "Bioliq Przeciwzmarszczkowy krem na dzień",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "5906071009285",
+    "externalId": "5846",
+    "name": "Bioliq Peelingujący żel do mycia twarzy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "45627b4f-05c1-56b6-b814-85b444014da1",
+      "d9f63c88-5fd9-5b21-9aef-90d9420a2dd1"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "45627b4f-05c1-56b6-b814-85b444014da1",
+      "d9f63c88-5fd9-5b21-9aef-90d9420a2dd1"
+    ]
+  },
+  {
+    "ean": "5906071029443",
+    "externalId": "5848",
+    "name": "Bioliq Krem na noc redukujący zmiany potrądzikowe",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf",
+      "124ee985-1efd-543c-9205-24b6e61e332d"
+    ]
+  },
+  {
+    "ean": "5906071027098",
+    "externalId": "5854",
+    "name": "Bioliq Serum depigmentacyjne",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "5902802706294",
+    "externalId": "5858",
+    "name": "Bioliq Mineralna emulsja ochronna SPF",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "5bc600a1-9081-50dd-b3ee-e4697f1b74c0",
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "5bc600a1-9081-50dd-b3ee-e4697f1b74c0",
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ]
+  },
+  {
+    "ean": "5904386000669",
+    "externalId": "5866",
+    "name": "Tisane Balsam do ust w sztyfcie",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "1563b6f0-b584-57d4-a677-49cca69bddfb",
+      "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+    ],
+    "generatedCategoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "1563b6f0-b584-57d4-a677-49cca69bddfb",
+      "c81dbc41-d90b-5cea-ad55-511bc9cb23b4"
+    ]
+  },
+  {
+    "ean": "5904386000881",
+    "externalId": "5868",
+    "name": "Tisane Classic Tubka",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "1563b6f0-b584-57d4-a677-49cca69bddfb"
+    ],
+    "generatedCategoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "1563b6f0-b584-57d4-a677-49cca69bddfb"
+    ]
+  },
+  {
+    "ean": "5904386000706",
+    "externalId": "5871",
+    "name": "Tisane Balsam do paznokci 2x5",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8b27f4a7-6e81-5e2a-bebf-7b69d2cf3f5f",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ],
+    "generatedCategoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "8b27f4a7-6e81-5e2a-bebf-7b69d2cf3f5f",
+      "be442cf4-be3f-5165-a596-78a9c49eaabd"
+    ]
+  },
+  {
+    "ean": "5060072605898",
+    "externalId": "5904",
+    "name": "Equazen Płyn smak waniliowy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "5060072605904",
+    "externalId": "5906",
+    "name": "Equazen Płyn smak cytrynowym",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "8951af7a-0d44-52b4-a877-95d41cce7192",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "5907501110090",
+    "externalId": "5913",
+    "name": "Gal Tran - 100 tabletek",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5906681440003",
+    "externalId": "5927",
+    "name": "MagVit D3 Forte",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "887c536f-35d0-51dc-801d-eb39dd13f7d7",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5903060608351",
+    "externalId": "5948",
+    "name": "Biotebal Odżywka do włosów",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "26b93d9e-7926-5018-ba32-1ccfbe717288",
+      "f37f4f67-807b-5255-ad4a-7cdb98081931"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "26b93d9e-7926-5018-ba32-1ccfbe717288",
+      "f37f4f67-807b-5255-ad4a-7cdb98081931"
+    ]
+  },
+  {
+    "ean": "5902709520184",
+    "externalId": "5981",
+    "name": "Synergia Witamina A + E",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5902709520191",
+    "externalId": "5983",
+    "name": "Synergia Witamina A + D3 + E + K2Mk7 Junior",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "854749ea-9ce3-5d73-8826-5f37967fc334"
+    ]
+  },
+  {
+    "ean": "5902709520153",
+    "externalId": "5990",
+    "name": "Naturalna Witamina D3",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5902709520740",
+    "externalId": "5992",
+    "name": "Witamina B12",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3"
+    ]
+  },
+  {
+    "ean": "5902709521495",
+    "externalId": "5998",
+    "name": "Naturalna Witamina C",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5906204019655",
+    "externalId": "6073",
+    "name": "Ascorvita Max 1000mg",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ],
+    "generatedCategoryId": "854749ea-9ce3-5d73-8826-5f37967fc334",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "fb9bef23-03d6-5aa1-a053-bd9bd3ab25b3",
+      "8951af7a-0d44-52b4-a877-95d41cce7192"
+    ]
+  },
+  {
+    "ean": "5907734713730",
+    "externalId": "6110",
+    "name": "Age Lift Krem pod oczy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ],
+    "generatedCategoryId": "e4d0dca1-b497-517a-bf1b-8f0c5d393b94",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "65e3ce84-7c3f-564c-b549-b9f729fbca89",
+      "e4d0dca1-b497-517a-bf1b-8f0c5d393b94"
+    ]
+  },
+  {
+    "ean": "5903263249016",
+    "externalId": "6149",
+    "name": "Purritin Rehydrin Krem przywracający nawilżenie",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "5902502219728",
+    "externalId": "6155",
+    "name": "Purritin Pianka oczyszczająca",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ],
+    "generatedCategoryId": "45627b4f-05c1-56b6-b814-85b444014da1",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae"
+    ]
+  },
+  {
+    "ean": "5902502258628",
+    "externalId": "6184",
+    "name": "Capillin Forte Koncentrat na naczynka do twarzy i ciała",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5903263249184",
+    "externalId": "6192",
+    "name": "Rosacin Łagodzący Krem na dzień SPF 15",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "5902502182213",
+    "externalId": "6201",
+    "name": "Hydro Sensitia Krem aktywator nawilżenia",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "124ee985-1efd-543c-9205-24b6e61e332d",
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "5907734713617",
+    "externalId": "6231",
+    "name": "Hydro Sensitia Prebio Nawilżający Krem z prebiotykami",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "5902502173617",
+    "externalId": "6252",
+    "name": "Solecrin Nawilżający Krem ochronny SPF 50+",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ]
+  },
+  {
+    "ean": "8437015942292",
+    "externalId": "6409",
+    "name": "Black Diamond Epigence 145 Cream Krem przeciwstarzeniowy na dzień",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8437000435891",
+    "externalId": "6429",
+    "name": "Essentials Micellar Cleansing Gel Żel oczyszczający",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8437000435860",
+    "externalId": "6434",
+    "name": "Essentials Micellar Cleansing Solution 3in1 Woda micelarna",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "6c7d5941-7811-5e75-a9b4-684b247304ae",
+      "7f096eb5-a9ae-5653-830f-e3e53d38f8df"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8437000435334",
+    "externalId": "6439",
+    "name": "Pigment Zero DSP Korektor w sztyfcie SPF 50+",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8437000435372",
+    "externalId": "6478",
+    "name": "Platinum Photo Age Ampoules Serum nawilżająco-rozświetlające",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8436589051157",
+    "externalId": "6482",
+    "name": "Shots Arbutin Dark Spots Serum rozjaśniające",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8436589052161",
+    "externalId": "6487",
+    "name": "Shots Collagen Lift Serum ujędrniające",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "2a8471e1-0a53-5bbf-b356-bef89905acc2"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "8437015942636",
+    "externalId": "6535",
+    "name": "The Originals Moisturising Mask Maska nawilżająca",
+    "inOfferFile": false,
+    "status": 200,
+    "categories": [
+      "2c51605b-cab7-5f1e-99c5-4b2100f332b3"
+    ],
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "3282779003124",
+    "externalId": "6896",
+    "name": "Eau Thermale Avène - Woda termalna Avène",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "7f096eb5-a9ae-5653-830f-e3e53d38f8df"
+    ],
+    "generatedCategoryId": "853ab193-27c8-5fac-a5d7-5250066fe918",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "853ab193-27c8-5fac-a5d7-5250066fe918",
+      "7f096eb5-a9ae-5653-830f-e3e53d38f8df"
+    ]
+  },
+  {
+    "ean": "3282770393620",
+    "externalId": "8951",
+    "name": "Eau Thermale Avène Cicalfate+ - Serum intensywnie odbudowujące",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ],
+    "generatedCategoryId": "0946b5bd-bf47-583c-80f8-b7d63b9c6532",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "0946b5bd-bf47-583c-80f8-b7d63b9c6532"
+    ]
+  },
+  {
+    "ean": "5902751582949",
+    "externalId": "9307",
+    "name": "Seboradin Forte - Szampon przeciw wypadaniu włosów Refill",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8f113915-61d7-5b63-82fc-0e3fc440296a",
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ],
+    "generatedCategoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "8f113915-61d7-5b63-82fc-0e3fc440296a",
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ]
+  },
+  {
+    "ean": "5907718948820",
+    "externalId": "9343",
+    "name": "Seboradin Forte - Lotion przeciw wypadaniu włosów - 200ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "2cc600df-24c6-5e5a-a35f-10fa2528b776"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "2cc600df-24c6-5e5a-a35f-10fa2528b776"
+    ]
+  },
+  {
+    "ean": "3522931003723",
+    "externalId": "9495",
+    "name": "Caudalie Vinosun Protect - Fluid o bardzo wysokiej ochronie",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ],
+    "generatedCategoryId": "68f5ca30-cd76-5c87-bea6-20d280bd1dd5",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "68f5ca30-cd76-5c87-bea6-20d280bd1dd5"
+    ]
+  },
+  {
+    "ean": "3522931003228",
+    "externalId": "12352",
+    "name": "Caudalie Vinoperfect - Krem Rozjaśniający Przebarwienia",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ],
+    "generatedCategoryId": "c061bf7e-8005-5e33-a58b-1105183a66cf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c061bf7e-8005-5e33-a58b-1105183a66cf"
+    ]
+  },
+  {
+    "ean": "3522930003274",
+    "externalId": "12380",
+    "name": "CaudalieVinoperfect - Krem do Rąk przeciw Przebarwienom",
+    "inOfferFile": false,
+    "status": 404,
+    "errorCode": "RESOURCE_NOT_FOUND",
+    "message": "No results found",
+    "generatorErrors": [
+      "Brak Cena / Cena promocyjna"
+    ]
+  },
+  {
+    "ean": "5900717157033",
+    "externalId": "13441",
+    "name": "H H-Sebopurin Specjalistyczny szampon normalizujący - 400ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ],
+    "generatedCategoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ]
+  },
+  {
+    "ean": "5903263242178",
+    "externalId": "13826",
+    "name": "Dermocare Emulsja do ciała - 400ml",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+    ],
+    "generatedCategoryId": "c8093ba7-6846-59c6-afb9-3cc9364b3d16",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "c8093ba7-6846-59c6-afb9-3cc9364b3d16"
+    ]
+  },
+  {
+    "ean": "5900116100791",
+    "externalId": "14316",
+    "name": "Biovax Trychologic Advanced Detox - Maska",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "26b93d9e-7926-5018-ba32-1ccfbe717288"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931",
+      "26b93d9e-7926-5018-ba32-1ccfbe717288"
+    ]
+  },
+  {
+    "ean": "5905279070189",
+    "externalId": "14328",
+    "name": "Biovax bambus i olej awokado - Maska intensywnie regenerująca",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931"
+    ]
+  },
+  {
+    "ean": "5902596711238",
+    "externalId": "14344",
+    "name": "Biovax Naturalne Oleje - Szampon intensywnie regenerujący",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "8f113915-61d7-5b63-82fc-0e3fc440296a",
+      "7c471324-4e1a-530c-b21f-9d76e62ddebf"
+    ],
+    "generatedCategoryId": "7c471324-4e1a-530c-b21f-9d76e62ddebf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "8f113915-61d7-5b63-82fc-0e3fc440296a",
+      "7c471324-4e1a-530c-b21f-9d76e62ddebf"
+    ]
+  },
+  {
+    "ean": "5900116092577",
+    "externalId": "14399",
+    "name": "Biovax Trychologic Łupież - Serum do skóry głowy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "7c471324-4e1a-530c-b21f-9d76e62ddebf"
+    ],
+    "generatedCategoryId": "7c471324-4e1a-530c-b21f-9d76e62ddebf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "7c471324-4e1a-530c-b21f-9d76e62ddebf"
+    ]
+  },
+  {
+    "ean": "5907467544519",
+    "externalId": "14412",
+    "name": "Biovax - Szampon intensywnie regenerujący",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ],
+    "generatedCategoryId": "30bb2b20-69c1-531d-900b-46a4ffc0443b",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "30bb2b20-69c1-531d-900b-46a4ffc0443b"
+    ]
+  },
+  {
+    "ean": "5900116092676",
+    "externalId": "14445",
+    "name": "Biovax Trychologic Wypadanie - Maska do włosów i skóry głowy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "f37f4f67-807b-5255-ad4a-7cdb98081931"
+    ]
+  },
+  {
+    "ean": "5900116092614",
+    "externalId": "14486",
+    "name": "Biovax Trychologic Przesuszenie i Łamliwość - Serum do skóry głowy",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "7c471324-4e1a-530c-b21f-9d76e62ddebf"
+    ],
+    "generatedCategoryId": "7c471324-4e1a-530c-b21f-9d76e62ddebf",
+    "hintCategoryMatchesGenerated": true,
+    "hintCategoriesInMap": [
+      "7c471324-4e1a-530c-b21f-9d76e62ddebf"
+    ]
+  },
+  {
+    "ean": "5903246241907",
+    "externalId": "14531",
+    "name": "Biovax kreatyna & jedwab - Jedwab w płynie",
+    "inOfferFile": true,
+    "status": 200,
+    "categories": [
+      "816065e5-f4ad-506f-93cf-a96a279d8abd"
+    ],
+    "generatedCategoryId": "f37f4f67-807b-5255-ad4a-7cdb98081931",
+    "hintCategoryMatchesGenerated": false,
+    "hintCategoriesInMap": [
+      "816065e5-f4ad-506f-93cf-a96a279d8abd"
+    ]
+  }
+]

@@ -182,6 +182,11 @@ dist/csv-generation-errors.json -> generatedDescriptions
 
 ## 6. Generator ofert
 
+Przed pelna aktualizacja uruchom `node server.js` w osobnym terminalu, jesli
+lokalny serwer Suppla jeszcze nie dziala. W Windows PowerShell, gdy polityka
+wykonywania blokuje `npm.ps1`, wpisz `npm.cmd run inpost:update-after-csv`
+lub `npm.cmd run inpost:update-after-csv:dry-run`.
+
 Pelny proces po podmianie `suppla-oferta.csv`:
 
 ```bash

@@ -1,71 +1,5 @@
 [
   {
-    "externalId": "3405",
-    "product": {
-      "name": "Vitella Zn Krem witaminowy",
-      "description": "Marka: Vitella. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do ciała > Kremy do rąk i stóp. Kod EAN: 7640114911095. SKU produktu: 7640114911095. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "Vitella",
-      "categoryId": "be442cf4-be3f-5165-a596-78a9c49eaabd",
-      "sku": "7640114911095",
-      "ean": "7640114911095"
-    },
-    "stock": {
-      "quantity": 2,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 72.59,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
-  },
-  {
-    "externalId": "4226",
-    "product": {
-      "name": "D-Vitum 400 j.m. dla dzieci - 30szt",
-      "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017113. SKU produktu: 5904960017113. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "D-Vitum",
-      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
-      "sku": "5904960017113",
-      "ean": "5904960017113"
-    },
-    "stock": {
-      "quantity": 0,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 19.79,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
-  },
-  {
-    "externalId": "4242",
-    "product": {
-      "name": "D-Vitum 1000 j.m. dla dzieci - 30szt",
-      "description": "Marka: D-Vitum. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Mięśnie, kości i stawy. Kod EAN: 5904960017120. SKU produktu: 5904960017120. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "D-Vitum",
-      "categoryId": "5b62a9b5-90ce-53ea-8ffa-99767eb172a0",
-      "sku": "5904960017120",
-      "ean": "5904960017120"
-    },
-    "stock": {
-      "quantity": 0,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 23.65,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
-  },
-  {
     "externalId": "4614",
     "product": {
       "name": "Immunomix Plus Kapsułki",
@@ -88,28 +22,6 @@
     }
   },
   {
-    "externalId": "4943",
-    "product": {
-      "name": "Detramax Plus - 60szt",
-      "description": "Marka: Detramax. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ krążenia. Kod EAN: 5903111410643. SKU produktu: 5903111410643. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "Detramax",
-      "categoryId": "2209e67b-9c0a-514a-91bd-15af4128e35c",
-      "sku": "5903111410643",
-      "ean": "5903111410643"
-    },
-    "stock": {
-      "quantity": 1,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 38.23,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
-  },
-  {
     "externalId": "5103",
     "product": {
       "name": "Artresan Optima 1 a Day - 36szt",
@@ -126,50 +38,6 @@
     "price": {
       "grossPrice": {
         "amount": 79.19,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
-  },
-  {
-    "externalId": "5866",
-    "product": {
-      "name": "Tisane Balsam do ust w sztyfcie",
-      "description": "Marka: Tisane. Kategoria produktu: Zdrowie > Dermokosmetyki > Dermokosmetyki do twarzy > Makijaż > Pomadki. Kod EAN: 5904386000669. SKU produktu: 5904386000669. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "Tisane",
-      "categoryId": "c81dbc41-d90b-5cea-ad55-511bc9cb23b4",
-      "sku": "5904386000669",
-      "ean": "5904386000669"
-    },
-    "stock": {
-      "quantity": 0,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 21.99,
-        "currency": "PLN"
-      },
-      "taxRateInfo": "23%"
-    }
-  },
-  {
-    "externalId": "16358",
-    "product": {
-      "name": "Multilac Baby - Synbiotyk w kroplach dla niemowląt i dzieci - 5ml",
-      "description": "Marka: Multilac. Kategoria produktu: Zdrowie > Domowa apteczka > Suplementy diety > Układ pokarmowy. Kod EAN: 5907377138464. SKU produktu: 5907377138464. Opis uzupelniony automatycznie na podstawie danych katalogowych produktu z eksportu WooCommerce.",
-      "brand": "Multilac",
-      "categoryId": "00fdccae-e9eb-5a00-a43c-0f32dd064258",
-      "sku": "5907377138464",
-      "ean": "5907377138464"
-    },
-    "stock": {
-      "quantity": 0,
-      "unit": "UNIT"
-    },
-    "price": {
-      "grossPrice": {
-        "amount": 38.49,
         "currency": "PLN"
       },
       "taxRateInfo": "23%"

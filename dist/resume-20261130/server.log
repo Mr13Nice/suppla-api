@@ -1,0 +1,21 @@
+◇ injected env (7) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Serwer działa na porcie 3000
+Client ID: app-...5jbm
+API base: https://api.inpost-group.com/inpsa
+Scope: api:categories:read api:offers:read api:offers:write api:orders:read api:orders:write
+Token pobrany poprawnie
+Token type: Bearer
+Scope: api:offers:read api:categories:read api:orders:read api:offers:write api:orders:write
+Ważny do: 2026-11-30T10:46:31.558Z
+Token pobrany poprawnie
+Token type: Bearer
+Scope: api:offers:read api:categories:read api:orders:read api:offers:write api:orders:write
+Ważny do: 2026-11-30T10:56:00.810Z
+Token pobrany poprawnie
+Token type: Bearer
+Scope: api:offers:read api:categories:read api:orders:read api:offers:write api:orders:write
+Ważny do: 2026-11-30T11:05:30.282Z
+Token pobrany poprawnie
+Token type: Bearer
+Scope: api:offers:read api:categories:read api:orders:read api:offers:write api:orders:write
+Ważny do: 2026-11-30T11:14:59.581Z
