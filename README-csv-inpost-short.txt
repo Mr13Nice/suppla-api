@@ -1,6 +1,6 @@
 ﻿# Szybka instrukcja: CSV WooCommerce -> InPost Buy
 
-Ostatnia aktualizacja: 2026-07-13.
+Ostatnia aktualizacja: 2026-12-08.
 
 Pelny opis jest w `README-csv-inpost.txt`.
 
@@ -8,8 +8,10 @@ Pelny opis jest w `README-csv-inpost.txt`.
 
 ## 1. Instalacja i `.env`
 
-```bash
-npm install
+W Windows PowerShell uruchamiaj ponizsze polecenia przez `npm.cmd`.
+
+```powershell
+npm.cmd install
 ```
 
 Minimalny `.env`:
@@ -63,10 +65,11 @@ Dla istniejacych ofert w sync:
 ```
 
 Po zmianach w CSV wystarczy zaczac od ponownego wygenerowania synca. Ta komenda
-odswieza `dist/category-hints.json` z InPost, a potem buduje pelny plik ofert:
+odswieza drzewo kategorii i `dist/category-hints.json` z InPost, a potem
+buduje pelny plik ofert:
 
-```bash
-npm run inpost:generate-sync
+```powershell
+npm.cmd run inpost:generate-sync
 ```
 
 ---
@@ -79,33 +82,25 @@ serwer Suppla jeszcze nie dziala. Zostaw go uruchomionego na czas aktualizacji.
 Pelny proces po podmianie `suppla-oferta.csv`, z uzyciem istniejacej mapy marek
 offline, wysylka glownego synca i rescue na koncu:
 
-```bash
-npm run inpost:update-after-csv
+```powershell
+npm.cmd run inpost:update-after-csv
 ```
 
 Wariant kontrolny bez realnej wysylki do InPost:
 
-```bash
-npm run inpost:update-after-csv:dry-run
-```
-
-W Windows PowerShell uzyj `npm.cmd`, jesli polityka wykonywania blokuje
-`npm.ps1`:
-
 ```powershell
-npm.cmd run inpost:update-after-csv
 npm.cmd run inpost:update-after-csv:dry-run
 ```
 
 Ten sam proces rozbity na etapy:
 
-```bash
-npm run inpost:prepare-after-csv
-npm run inpost:publish-after-csv
-npm run inpost:rescue-after-csv
+```powershell
+npm.cmd run inpost:prepare-after-csv
+npm.cmd run inpost:publish-after-csv
+npm.cmd run inpost:rescue-after-csv
 ```
 
-`npm run inpost:generate-sync` robi dwa kroki:
+`npm.cmd run inpost:generate-sync` wykonuje trzy kroki:
 
 ```text
 1. odswieza dist/category-tree.json z InPost
@@ -117,8 +112,8 @@ Opcjonalnie po wygenerowaniu ofert mozna uzupelnic prefiksy marek w nazwach.
 Ten krok nie zmienia `suppla-oferta.csv` ani `csv-to-inpost-json.js`; aktualizuje
 tylko `dist/inpost-offers.json`, `brand-map.json` i raport.
 
-```bash
-npm run inpost:enrich-brands
+```powershell
+npm.cmd run inpost:enrich-brands
 ```
 
 Skrypt pokazuje postep w konsoli, odswieza raport w trakcie pracy i zapisuje
@@ -127,33 +122,33 @@ dopiero po zakonczeniu przebiegu.
 
 Przed zapisem mozna sprawdzic wynik:
 
-```bash
-npm run inpost:enrich-brands:dry-run
+```powershell
+npm.cmd run inpost:enrich-brands:dry-run
 ```
 
 Bez internetu, tylko z juz zapisanej mapy:
 
-```bash
-npm run inpost:enrich-brands:offline
+```powershell
+npm.cmd run inpost:enrich-brands:offline
 ```
 
 Diagnostyka jednego EAN:
 
-```bash
+```powershell
 node enrich-inpost-brands.js suppla-oferta.csv dist/inpost-offers.json brand-map.json dist/brand-enrichment-report.json --dry-run --only-code=3264680003561 --lookup-limit=1
 ```
 
 Pelny krok generowania i marek:
 
-```bash
-npm run inpost:generate-sync-brands
+```powershell
+npm.cmd run inpost:generate-sync-brands
 ```
 
 Opcjonalnie, przed wysylka synca mozna sprawdzic zamkniete oferty, ktore w
 aktualnym CSV maja stan magazynowy wiekszy niz 0. Domyslnie to tylko dry-run:
 
-```bash
-npm run inpost:reopen-closed-instock
+```powershell
+npm.cmd run inpost:reopen-closed-instock
 ```
 
 Raporty:
@@ -166,8 +161,8 @@ dist/reopen-closed-instock-skipped.json
 
 Po sprawdzeniu kandydatow mozna wykonac realne otwarcie:
 
-```bash
-npm run inpost:reopen-closed-instock:execute
+```powershell
+npm.cmd run inpost:reopen-closed-instock:execute
 ```
 
 Skrypt pomija zamknieta oferte, jezeli dla tego samego `externalId`, EAN albo
@@ -180,13 +175,14 @@ SKU istnieje juz aktywny duplikat w InPost.
 Po aktualizacji CSV uzyj pelnego eksportu, zeby istniejace oferty tez trafily
 do `dist/inpost-offers.json` i mogly zostac porownane z InPost.
 
-```bash
-npm run inpost:generate-sync
+```powershell
+npm.cmd run inpost:generate-sync
 ```
 
-Bez skrotu npm:
+Te same etapy uruchamiane osobno:
 
-```bash
+```powershell
+npm.cmd run inpost:categories
 node generate-category-hints.js suppla-oferta.csv dist/category-hints.json category-map.json
 node csv-to-inpost-json.js suppla-oferta.csv category-map.json dist category-overrides.json dist/category-hints.json --include-existing
 ```
@@ -208,10 +204,10 @@ Jezeli glowny generator odrzucil hint po EAN albo sync zwrocil
 `CATEGORY_INCORRECT`, mozna przygotowac osobny plik ratunkowy tylko z recznych
 override'ow:
 
-```bash
-npm run inpost:rescue-overrides
-npm run inpost:rescue-overrides:dry-run
-npm run inpost:rescue-overrides:sync
+```powershell
+npm.cmd run inpost:rescue-overrides
+npm.cmd run inpost:rescue-overrides:dry-run
+npm.cmd run inpost:rescue-overrides:sync
 ```
 
 Rescue zapisuje osobne pliki i nie nadpisuje glownego synca:
@@ -250,13 +246,13 @@ csv-generation-errors.json -> existingDuplicateGroups
 
 Plan duplikatow pojawia sie w raporcie generatora. Wykonanie zmian:
 
-```bash
+```powershell
 node csv-to-inpost-json.js suppla-oferta.csv category-map.json dist category-overrides.json dist/category-hints.json --cleanup-duplicates --execute
 ```
 
 Tylko zamykanie, bez proby `DELETE`:
 
-```bash
+```powershell
 node csv-to-inpost-json.js suppla-oferta.csv category-map.json dist category-overrides.json dist/category-hints.json --cleanup-duplicates --execute --close-only
 ```
 
@@ -266,20 +262,20 @@ node csv-to-inpost-json.js suppla-oferta.csv category-map.json dist category-ove
 
 Terminal 1:
 
-```bash
+```powershell
 node server.js
 ```
 
 Terminal 2, opcjonalny dry-run:
 
-```bash
-npm run inpost:sync:dry-run
+```powershell
+npm.cmd run inpost:sync:dry-run
 ```
 
 Wlasciwy sync:
 
-```bash
-npm run inpost:sync
+```powershell
+npm.cmd run inpost:sync
 ```
 
 `send-inpost-offers.js --sync` pobiera aktualne oferty z InPost, porownuje
@@ -307,13 +303,13 @@ dist/send-sync-errors.json
 
 Dry run:
 
-```bash
+```powershell
 node patch-inpost-offers-from-csv.js suppla-oferta.csv dist/category-hints.json category-overrides.json dist --dry-run
 ```
 
 Wykonanie:
 
-```bash
+```powershell
 node patch-inpost-offers-from-csv.js suppla-oferta.csv dist/category-hints.json category-overrides.json dist
 ```
 

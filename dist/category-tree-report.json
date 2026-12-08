@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "generatedAt": "2026-12-08T09:10:11.292Z",
-=======
-  "generatedAt": "2026-11-24T11:36:15.915Z",
->>>>>>> 7684e60fceb0005db2e4bfc086be3f5420d9edae
+  "generatedAt": "2026-12-08T14:56:29.165Z",
   "outputTreeFile": "dist/category-tree.json",
   "depth": 4,
   "summary": {
